@@ -691,5 +691,167 @@
     "corresponding": "未核实；不以末位作者推定",
     "date_note": "Crossref与Europe PMC在线日一致",
     "note": "NO生成与内源金属代谢联合策略。非铜AZORHP包含精氨酸稳定ZnO₂、MT2A siRNA和MMP-2可切抗PD-L1肽。作者提出NO降低CCS、MT2A沉默及ATP7B抑制共同建立铜释放/滞留网络；不是NO推进证据。"
+  },
+  {
+    "id": "R03-01",
+    "title": "Tuning microswimmer motility by liposome encapsulation: A membrane clutch enables controlled swimming and cargo transport",
+    "zh": "脂质膜作为可逆离合器：把内部鞭毛运动转成可控载物",
+    "journal": "Science advances",
+    "date": "2026-11-25",
+    "doi": "10.1126/sciadv.aeh2994",
+    "url": "https://doi.org/10.1126/sciadv.aeh2994",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "生物鞭毛/膜形变",
+    "no_role": "无NO",
+    "therapy": "无",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-01",
+    "status": "增量",
+    "authors": "Akiyama K, Hamaguchi S, Shiraiwa H, Shiomi S, Kaneko T, Hayashi M, Matsunaga D.",
+    "note": "机制定量化与运动控制。不是首次把藻装入脂质体；新增的是形变—速度关系及膜力学可逆开关。光调膜面积，内部鞭毛仍拍动，外部位移可开停，为分离“发动机活动”与“力传递”提供实验工具。"
+  },
+  {
+    "id": "R03-02",
+    "title": "Trypanosomes Maintain Propulsion in Confined Environments by Modulating Rotational Motility from Swimming to Network-Threading Propulsion",
+    "zh": "锥虫如何在黏弹网络中保持推进：从旋转游动到穿网",
+    "journal": "Nature communications",
+    "date": "2026-11-19",
+    "doi": "10.1038/s41467-026-79874-y",
+    "url": "https://doi.org/10.1038/s41467-026-79874-y",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "生物鞭毛",
+    "no_role": "无NO",
+    "therapy": "无",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-02",
+    "status": "增量",
+    "authors": "Jamshidi Khameneh N, Krüger T, Nienaltowski P, Kater M, Emery Y, Fedosov DA, Polin M, Engstler M.",
+    "note": "基础机制拓展。以三维全息追踪连接鞭毛波形、细胞体扭曲、旋转和前进，而不是仅测“黏度越高越慢”。对象是天然寄生虫微游泳体；价值在受限运动物理，不应直接作为肿瘤载体建议。"
+  },
+  {
+    "id": "R03-03",
+    "title": "A urea-powered platelet micromotor initiates self-amplifying ECM remodeling to potentiate BCG immunotherapy in bladder cancer",
+    "zh": "尿素驱动血小板马达递送BCG，并触发基质重塑反馈",
+    "journal": "Biomaterials",
+    "date": "2026-11-17",
+    "doi": "10.1016/j.biomaterials.2026.124784",
+    "url": "https://doi.org/10.1016/j.biomaterials.2026.124784",
+    "tags": [
+      "马达肿瘤治疗"
+    ],
+    "drive": "尿素酶",
+    "no_role": "无NO",
+    "therapy": "BCG免疫治疗",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-03",
+    "status": "增量",
+    "authors": "Gao M, Tian J, Guo H, Xu H, Zhu J, Xia D, Hu Y, Wang X.",
+    "note": "生物混合递送与治疗机制组合：尿素酶提供运动、血小板提供识别、BCG可能启动DAPL1–FN1/ITGA11相关ECM反馈。摘要支持该链条为作者解释；“自放大持久免疫”尚不能仅由终点抑瘤认定。"
+  },
+  {
+    "id": "R03-04",
+    "title": "Thiol-activated furoxan nitric oxide donor-tyrosine kinase inhibitor hybrids exploit NRF2-dependent redox vulnerability in triple-negative breast cancer cells",
+    "zh": "巯基激活furoxan–TKI杂合物暴露NRF2抗氧化缓冲依赖",
+    "journal": "Bioorganic chemistry",
+    "date": "2026-11-19",
+    "doi": "10.1016/j.bioorg.2026.110769",
+    "url": "https://doi.org/10.1016/j.bioorg.2026.110769",
+    "tags": [
+      "NO化学/生物学",
+      "NO肿瘤治疗"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：供体/氧化还原增敏",
+    "therapy": "药物/氧化还原治疗",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-04",
+    "status": "增量",
+    "authors": "Singh AK, Jacob M, Oladosu T, Ronayne CT, Slattery M, Mereddy VR.",
+    "note": "NO供体与药效骨架的化学杂合及耐受机制分析。把phenylsulfonylfuroxan装到dasatinib/sunitinib来源骨架，补上NRF2抑制和敲除证据。属既有NO杂合策略拓展；本作不是NO马达，也未验证杂合后仍保持原TKI靶点谱。"
+  },
+  {
+    "id": "R03-05",
+    "title": "Chimeric antigen receptor macrophage-derived extracellular vesicles engage neutrophils to suppress tumors in preclinical cancer models",
+    "zh": "CAR巨噬细胞囊泡借中性粒细胞发挥抗肿瘤作用：Nos2部分必需",
+    "journal": "Science translational medicine",
+    "date": "2026-11-25",
+    "doi": "10.1126/scitranslmed.aee2583",
+    "url": "https://doi.org/10.1126/scitranslmed.aee2583",
+    "tags": [
+      "NO肿瘤治疗"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：内源NOS2免疫效应",
+    "therapy": "囊泡免疫治疗/CD47阻断",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-05",
+    "status": "增量",
+    "authors": "Xia P, Liu J, Zhang M, Xu K, Zhou J, Gongye X, Li H, Ju CW, Ji Y, Zhu X, Pan Y, Qu C, Ma W, Yuan Y.",
+    "note": "细胞外囊泡递送与免疫机制拓展：靶GPC3的nanobody-CAR巨噬细胞来源囊泡，将TRAIL—细胞应激/ICD—中性粒细胞募集连到抗肿瘤效应。重点是中性粒细胞特异Nos2删除，而不是用iNOS染色替代功能证据。"
+  },
+  {
+    "id": "R03-06",
+    "title": "Microwave Triggered NO/O2 Dual Gas Release Nano Synergistic System for Overcoming Tumor Thermotherapy Resistance and Activating Immunotherapy",
+    "zh": "微波触发NO/O₂双气体纳米体系：需拆分热、氧与RNS作用",
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "date": "2026-11-13",
+    "doi": "10.1002/smll.76695",
+    "url": "https://doi.org/10.1002/smll.76695",
+    "tags": [
+      "NO肿瘤治疗"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：热疗增敏/免疫",
+    "therapy": "微波热疗/气体/免疫",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-06",
+    "status": "补充发现（11-13首发）",
+    "authors": "Guo W, Chen Z, Wu Q, Hang L, Fang L, Fu C, Ren X, Li W, Diao Y, Tan L, Gong M, Meng X, Jiang G.",
+    "note": "材料递送与治疗组合：Co–Ga片层负载S-nitrosocysteine并用L-menthol温控层门控；微波增敏、H2O2产氧与NO释放整合。未涉及主动运动，应归非马达NO技术。"
+  },
+  {
+    "id": "R03-07",
+    "title": "Self-calibrated SERS nanoprobe with an α-ketoamide caged switch for tracking peroxynitrite dynamics in living cells",
+    "zh": "内标比率SERS检测ONOO−：对NO体系的价值与边界",
+    "journal": "Talanta",
+    "date": "2026-11-25",
+    "doi": "10.1016/j.talanta.2026.131027",
+    "url": "https://doi.org/10.1016/j.talanta.2026.131027",
+    "tags": [
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：RNS检测",
+    "therapy": "无（检测技术）",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-07",
+    "status": "增量",
+    "authors": "Suo J, Wang Z, Cai M, Ma Y, Chen S, Zhang S.",
+    "note": "检测方法优化：α-ketoamide响应单元DPNO与4-MBN内标共接60 nm金球；以谱峰比率缓解探针量/热点差异。属于已有比率SERS/α-ketoamide策略拓展，不宜称第一次检测ONOO−。"
   }
 ]

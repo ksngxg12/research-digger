@@ -1,0 +1,376 @@
+[
+  {
+    "doi": "10.1126/sciadv.aeh2994",
+    "zh": "脂质膜作为可逆离合器：把内部鞭毛运动转成可控载物",
+    "deep": true,
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "生物鞭毛/膜形变",
+    "no_role": "无NO",
+    "therapy": "无",
+    "status": "增量",
+    "innovation": "机制定量化与运动控制。不是首次把藻装入脂质体；新增的是形变—速度关系及膜力学可逆开关。光调膜面积，内部鞭毛仍拍动，外部位移可开停，为分离“发动机活动”与“力传递”提供实验工具。",
+    "problem": "此前Chlamylipo已能游动，但决定速度的几何变量未厘清。作者改变渗透压与鞭毛突变株，以半径R、频率f、凸起幅度p描述速度；小形变区U约随fp²/R变化。膜包裹同时降低自由藻的原生速度，控制能力以输运效率和载物体积为代价。无肿瘤或NO实验。",
+    "results": "原文Fig.1：六条件共487个不同囊泡、7个实验日，U=2.10±2.55 μm/s，R=7.73±1.75 μm，f=23.6±13.8 Hz（均值±SD）；WT等渗子集n=79，U=1.43±1.42 μm/s。Fig.3/Methods：365/465 nm、每次约500 ms脉冲、间隔20 s，可逆开关超过7次，示例开启约2 μm/s。Fig.4载0.5 μm聚苯乙烯珠，1 μm磁珠经NIR破膜释放；未给总体释放效率。不是体内递送数据。",
+    "limits": "作者明示：UV/蓝光适合光学可达环境，长期重复UV影响未系统评价；更快需更紧包裹、可用货舱变小。分析：渗透压改变不只影响膜张力；排除难分割样本可能形成选择偏倚。小形变标度与全范围经验修正应分开，不能把拟合关系当普适新推进定律。正文图注已读，SI下载返回HTML，独立补充图/视频及原始轨迹未复核。",
+    "experiment": "最小实验：同一囊泡按UV/蓝光顺序交叉切换，同步测f、p、R、温度及无AzoPC膜对照；在盐/血清梯度中检查标度和开停比。用游离藻及惰性示踪粒子扣除直接光响应、漂移和热流，再比较停驻误差与载物泄漏。",
+    "inherit": "直接继承同组Chlamylipo；与细菌内包膜管推进相比，新增可逆调节膜传力。不同生物驱动方式、载荷和介质不可按绝对速度排名。",
+    "neighbors": [
+      {
+        "doi": "10.2142/biophysico.bppb-v23.0019",
+        "title": "Chlamylipo, a <i>Chlamydomonas</i>-in-liposome microswimmer: Self-propelled swimming and associated lipid membrane flow",
+        "year": "2026-05-26",
+        "system": "Chlamydomonas置于巨型脂质体",
+        "mechanism": "周期形变和膜内外黏性耦合",
+        "conditions": "高帧率形变/流场；前作正文样本量本次未复核",
+        "result": "原始摘要支持游动、趋光及四涡流场；本期正文记前作N=10",
+        "strength": "本期引用29+原始摘要；前作全文未审",
+        "limit": "缺本期广参数标度和膜开停"
+      },
+      {
+        "doi": "10.1073/pnas.2206096119",
+        "title": "Encapsulated bacteria deform lipid vesicles into flagellated swimmers",
+        "year": "2022-08-15",
+        "system": "脂质体内E. coli",
+        "mechanism": "细菌挤出膜管，鞭毛—膜管耦合",
+        "conditions": "巨型囊泡、活细菌",
+        "result": "膜管成为螺旋推进器；此处不补造速度",
+        "strength": "原始摘要与DOI；全文未审",
+        "limit": "与藻周期形变不同；不能比较效率数值"
+      }
+    ],
+    "id": "R03-01",
+    "title": "Tuning microswimmer motility by liposome encapsulation: A membrane clutch enables controlled swimming and cargo transport",
+    "authors": "Akiyama K, Hamaguchi S, Shiraiwa H, Shiomi S, Kaneko T, Hayashi M, Matsunaga D.",
+    "journal": "Science advances",
+    "date": "2026-11-25",
+    "url": "https://doi.org/10.1126/sciadv.aeh2994",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-01",
+    "paper_type": "原创研究",
+    "date_note": "全文XML电子日11-25；Crossref仅登记11-27卷期，取11-25首发",
+    "institution": "Graduate School of Science and Engineering, Hosei University, 3-7-2 Kajino, Koganei, 1848584, Japan.；Graduate School of Engineering Science, The University of Osaka, 1-3 Machikaneyama, Toyonaka, 5608531, Japan.；Department of Biotechnology and Life Science, Tokyo University of Agriculture and Technology, 2-24-16 Naka-Cho, Koganei 1848588, Japan.",
+    "corresponding": "Masahito Hayashi；Daiki Matsunaga（全文星号标注）",
+    "evidence": "全文XML及图注；独立SI/视频未审"
+  },
+  {
+    "doi": "10.1038/s41467-026-79874-y",
+    "zh": "锥虫如何在黏弹网络中保持推进：从旋转游动到穿网",
+    "deep": false,
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "生物鞭毛",
+    "no_role": "无NO",
+    "therapy": "无",
+    "status": "增量",
+    "innovation": "基础机制拓展。以三维全息追踪连接鞭毛波形、细胞体扭曲、旋转和前进，而不是仅测“黏度越高越慢”。对象是天然寄生虫微游泳体；价值在受限运动物理，不应直接作为肿瘤载体建议。",
+    "problem": "二维波幅/频率下降为何未对应同量速度下降？研究用甲基纤维素改变黏性及网络约束，发现更伸展的螺旋形态和每圈前进量可补偿波形衰减。极强约束转为反向拍动和探路，说明“能动”不等于持续净前进。",
+    "results": "正文Fig.2：1、5、250、1000 mPa·s的平均直线速度分别28.6、34.7、32.7、22.6 μm/s；5→250 mPa·s时前端波幅1.5→0.8 μm，拍频22→12.9 Hz，波长8.9→5.5 μm。波幅n=21/22，波长n=11；各相邻速度检验未显著，不等于统计等效。Fig.5的3D分析为1 mPa·s下6细胞/25圈、250下7细胞/14圈。4000 mPa·s及胶原中出现频繁反向，未据此计算组织渗透效率。",
+    "limits": "作者说明1000 mPa·s的部分体液并非锥虫天然栖息地；甲基纤维素不是肿瘤ECM。分析：增加聚合物同时改变黏度、弹性和孔隙，未独立操纵三者；3D细胞数小，且持续前进者分析不代表所有运动状态。已读全文及图注，独立SI/视频未审核，不从图像描述自行读数。",
+    "experiment": "最小实验：在剪切黏度匹配而弹性/网孔不同的介质中追踪3D质心和完整波形，报告所有细胞的驻留、反转和净位移；采用可变孔距微柱与壁面距离对照，区分体黏性、接触与边界锁转。",
+    "inherit": "继承2012年血细胞尺度障碍提高定向性与反转逃逸的发现；新增从流体到网络条件的波形—扭转定量与3D证据，不能将“穿网”写成首次发现反向游动。",
+    "neighbors": [
+      {
+        "doi": "10.1371/journal.ppat.1003023",
+        "title": "Trypanosome Motion Represents an Adaptation to the Crowded Environment of the Vertebrate Bloodstream",
+        "year": "2012-11-15",
+        "system": "血流锥虫与微柱阵列",
+        "mechanism": "非对称细胞旋转/反向拍动",
+        "conditions": "血细胞尺度/间距障碍；高速显微+模拟",
+        "result": "血细胞式拥挤促进前进；更密障碍引起后退",
+        "strength": "原始摘要；本期原文引用11",
+        "limit": "没有本期黏弹连续梯度/3D波形量化"
+      }
+    ],
+    "id": "R03-02",
+    "title": "Trypanosomes Maintain Propulsion in Confined Environments by Modulating Rotational Motility from Swimming to Network-Threading Propulsion",
+    "authors": "Jamshidi Khameneh N, Krüger T, Nienaltowski P, Kater M, Emery Y, Fedosov DA, Polin M, Engstler M.",
+    "journal": "Nature communications",
+    "date": "2026-11-19",
+    "url": "https://doi.org/10.1038/s41467-026-79874-y",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-02",
+    "paper_type": "原创研究",
+    "date_note": "Crossref与全文电子日一致：2026-11-19",
+    "institution": "Department of Cell and Developmental Biology, Biocenter, Julius-Maximilians-Universität of Würzburg, Würzburg, Germany.；Lyncée Tec SA, Lausanne, Switzerland.；Institute of Environmental Engineering, ETH Zürich, Zürich, Switzerland.；Theoretical Physics of Living Matter, Institute for Advanced Simulation, Forschungszentrum Jülich, Jülich, Germany.；Mediterranean Institute for Advanced Studies, IMEDEA, UIB-CSIC, Esporles, Spain.；Department of Cell and Developmental Biology, Biocenter, Julius-Maximilians-Universität of Würzburg, Würzburg, Germany. markus.engstler@uni-wuerzburg.de.",
+    "corresponding": "Markus Engstler（全文通讯符号标注）",
+    "evidence": "出版社HTML与全文XML/图注；独立SI/视频未审"
+  },
+  {
+    "doi": "10.1016/j.biomaterials.2026.124784",
+    "zh": "尿素驱动血小板马达递送BCG，并触发基质重塑反馈",
+    "deep": true,
+    "tags": [
+      "马达肿瘤治疗"
+    ],
+    "drive": "尿素酶",
+    "no_role": "无NO",
+    "therapy": "BCG免疫治疗",
+    "status": "增量",
+    "innovation": "生物混合递送与治疗机制组合：尿素酶提供运动、血小板提供识别、BCG可能启动DAPL1–FN1/ITGA11相关ECM反馈。摘要支持该链条为作者解释；“自放大持久免疫”尚不能仅由终点抑瘤认定。",
+    "problem": "膀胱基质阻挡BCG深入、免疫排斥限制反应。作者提出初始深部递送后，基质变松使后续BCG和免疫细胞进一步进入。运动的必要性需在等BCG、等血小板及等尿素酶反应背景下证明，不能把血小板黏附、氨/pH和免疫激活都归给推进。",
+    "results": "原始摘要报告原位及远端皮下膀胱肿瘤模型、CD8 T细胞/辅助T细胞/巨噬细胞/DC浸润增加、抑瘤和生存改善；未提供粒径、速度/扩散、尿素浓度、BCG活菌数、给药途径/频次、n、误差、观察期或具体生存数值。本次这些值均未核实，不计算增益倍数或药效排名；未见可核验NO生成/推进实验。",
+    "limits": "获取限制：Elsevier DOI 200为跳转页，ScienceDirect正文未取得，SI未读。分析待核：DAPL1必要性是否有敲低/恢复；FN1/ITGA11改变是因果还是肿瘤缩小后的结果；运动组是否与失活酶组在BCG活性和pH上匹配。血小板的促凝、原位炎症、尿液条件和长期清除需原始数据，不能当作已证明的安全性。",
+    "experiment": "最小实验：等BCG活菌量下做运动/对称酶载体×DAPL1干预，并设置游离BCG+等酶产物组；同步测尿素、pH、运动、活菌与基质孔隙。先用早期时间序列判断递送是否先于ECM改变，再在DAPL1恢复组检验反馈；分开分析首剂运动收益与后续基质收益。",
+    "inherit": "与2024年同场景尿素酶/STING马达比较，重点转到BCG的ECM反馈；与早期尿素酶球体研究比较，保留尿素产物和识别配体混杂的警惕。",
+    "neighbors": [
+      {
+        "doi": "10.1038/s41467-024-54293-z",
+        "title": "Urease-powered nanomotor containing STING agonist for bladder cancer immunotherapy",
+        "year": "2024-11-15",
+        "system": "尿素酶马达+STING激动剂",
+        "mechanism": "尿素反应/膀胱内递送/免疫",
+        "conditions": "雌鼠膀胱癌；膀胱灌注",
+        "result": "摘要：94.2%抑制；CD8浸润为PBS的11.2倍；条件不能与本期直接比",
+        "strength": "原始摘要/参考表回溯；全文未复审",
+        "limit": "药物、模型和对照不同；不支持BCG反馈"
+      },
+      {
+        "doi": "10.1021/acsnano.8b06610",
+        "title": "Targeting 3D Bladder Cancer Spheroids with Urease-Powered Nanomotors",
+        "year": "2018-12-31",
+        "system": "介孔SiO₂/尿素酶/抗FGFR3",
+        "mechanism": "底物依赖增强扩散与配体识别",
+        "conditions": "膀胱癌3D球体；模拟/真实尿液",
+        "result": "摄取和增殖抑制改善；作者亦指出氨/抗体可能贡献",
+        "strength": "原始摘要；2018在线/2019卷期",
+        "limit": "体外球体；不是本期体内反馈机制"
+      }
+    ],
+    "id": "R03-03",
+    "title": "A urea-powered platelet micromotor initiates self-amplifying ECM remodeling to potentiate BCG immunotherapy in bladder cancer",
+    "authors": "Gao M, Tian J, Guo H, Xu H, Zhu J, Xia D, Hu Y, Wang X.",
+    "journal": "Biomaterials",
+    "date": "2026-11-17",
+    "url": "https://doi.org/10.1016/j.biomaterials.2026.124784",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-03",
+    "paper_type": "原创研究",
+    "date_note": "首次在线日按Europe PMC电子日；Crossref卷期/注册日不替代在线日",
+    "institution": "Department of Urology, Affiliated Tumor Hospital of Nantong University & Nantong Tumor Hospital, Nantong, 226001, China.；Institute for Applied Research in Public Health, School of Public Health of Nantong University, Nantong, 226019, China. Electronic address: xiadonglin@ntu.edu.cn.；College of Engineering and Applied Sciences, Nanjing University, Nanjing, Jiangsu, 210023, China. Electronic address: hvyong@nju.edu.cn.；Department of Urology, Affiliated Tumor Hospital of Nantong University & Nantong Tumor Hospital, Nantong, 226001, China. Electronic address: cxhwyc2010@ntu.edu.cn.",
+    "corresponding": "通讯身份未从全文核实；不以末位/邮箱直接推定",
+    "evidence": "仅原始摘要与元数据；全文及SI未取得"
+  },
+  {
+    "doi": "10.1016/j.bioorg.2026.110769",
+    "zh": "巯基激活furoxan–TKI杂合物暴露NRF2抗氧化缓冲依赖",
+    "deep": true,
+    "tags": [
+      "NO化学/生物学",
+      "NO肿瘤治疗"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：供体/氧化还原增敏",
+    "therapy": "药物/氧化还原治疗",
+    "status": "增量",
+    "innovation": "NO供体与药效骨架的化学杂合及耐受机制分析。把phenylsulfonylfuroxan装到dasatinib/sunitinib来源骨架，补上NRF2抑制和敲除证据。属既有NO杂合策略拓展；本作不是NO马达，也未验证杂合后仍保持原TKI靶点谱。",
+    "problem": "三阴乳腺癌以抗氧化程序缓冲药物压力。作者提出巯基激活NO相关应激，NRF2成为适应性保护。NAC/GSH既可改变供体化学又可清除/缓冲氧化还原压力，救援不能单独证明NO为唯一致死物种；基因敲除支持缓冲依赖，但不等于NO剂量已被定量。",
+    "results": "原始摘要：MDA-MB-231细胞中化合物10/11分别较dasatinib/sunitinib提高抗增殖活性约11/3倍；ML385使11的IC50变化约9倍。NRF2敲除后NQO1、SLC7A11、GCLC、GCLM下调，ATF4、XBP1s升高；ISRIB与抗氧化转录反应部分可分。未提供绝对IC50、NO释放量/通量/持续时间、巯基浓度、测NO方法、n或误差；这些倍数只对应特定细胞和药物比较。",
+    "limits": "仅原始摘要与元数据，全文/SI未获取。分析：需核非释放等构体、NO捕获/正交测量、TKI靶点抑制及NRF2恢复；单一TNBC细胞不代表肿瘤异质性或体内安全窗。可迁移到马达的是巯基激活供体/抗应激联合设计，成立条件是固定后仍有可控释放且不耗尽生理巯基，尚未验证推进。",
+    "experiment": "最小实验：10/11与不释NO等构体在等药物摄取条件下，比较野生型、NRF2敲除、恢复株；用NO电极/化学发光配合NOx、硫醇消耗及细胞活性时间曲线。再在载体上测盐/血清中的释放；只有建立局部梯度和严格运动对照后才讨论NO推进。",
+    "inherit": "与coumarin–furoxan前作比较，化学杂合不是新概念；新增问题是TKI来源骨架与NRF2/ISR适应。与RSNO稳定性工作并列提醒：不同供体类别必须重新测释放，不互换动力学参数。",
+    "neighbors": [
+      {
+        "doi": "10.1021/jm500613m",
+        "title": "Hybrids of Phenylsulfonylfuroxan and Coumarin as Potent Antitumor Agents",
+        "year": "2014-11-10",
+        "system": "phenylsulfonylfuroxan–coumarin",
+        "mechanism": "NO释放/ERK-MAPK相关抗肿瘤",
+        "conditions": "多细胞系、A2780动物实验",
+        "result": "8b部分细胞IC50 14–53 nM；耐药系62–140 nM；不与本期倍数排名",
+        "strength": "原始摘要；本期参考回溯",
+        "limit": "不同骨架/细胞；NO与骨架贡献未充分分离"
+      },
+      {
+        "doi": "10.1016/j.niox.2025.05.006",
+        "title": "Comprehensive evaluation of S-nitrosoglutathione and S-nitroso-N-acetylpenicillamine stability in biomedical contexts",
+        "year": "2025-05-27",
+        "system": "GSNO/SNAP",
+        "mechanism": "环境依赖RSNO稳定性/NO释放",
+        "conditions": "缓冲液、pH、温度、培养基和血清；电化学/Griess/质谱",
+        "result": "建立供体与实际释放分开测的分析框架；摘要无可移用绝对动力学",
+        "strength": "原始摘要；方法近邻",
+        "limit": "RSNO非furoxan，不可套用释放速率"
+      }
+    ],
+    "id": "R03-04",
+    "title": "Thiol-activated furoxan nitric oxide donor-tyrosine kinase inhibitor hybrids exploit NRF2-dependent redox vulnerability in triple-negative breast cancer cells",
+    "authors": "Singh AK, Jacob M, Oladosu T, Ronayne CT, Slattery M, Mereddy VR.",
+    "journal": "Bioorganic chemistry",
+    "date": "2026-11-19",
+    "url": "https://doi.org/10.1016/j.bioorg.2026.110769",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-04",
+    "paper_type": "原创研究",
+    "date_note": "首次在线日按Europe PMC电子日；Crossref卷期/注册日不替代在线日",
+    "institution": "Integrated Biosciences Graduate Program, University of Minnesota, Duluth, United States.；Department of Chemistry and Biochemistry, University of Minnesota Duluth, Duluth, United States.；Department of Chemistry and Biochemistry, University of Minnesota Duluth, Duluth, United States; Department of Pharmacy Practice & Pharmaceutical Sciences, University of Minnesota, Duluth, United States. Electronic address: ronay013@d.umn.edu.；Integrated Biosciences Graduate Program, University of Minnesota, Duluth, United States; Department of Biomedical Science, University of Minnesota Medical School, Duluth, United States.；Integrated Biosciences Graduate Program, University of Minnesota, Duluth, United States; Department of Chemistry and Biochemistry, University of Minnesota Duluth, Duluth, United States; Department of Pharmacy Practice & Pharmaceutical Sciences, University of Minnesota, Duluth, United States.",
+    "corresponding": "通讯身份未从全文核实；不以末位/邮箱直接推定",
+    "evidence": "仅原始摘要与元数据；全文及SI未取得"
+  },
+  {
+    "doi": "10.1126/scitranslmed.aee2583",
+    "zh": "CAR巨噬细胞囊泡借中性粒细胞发挥抗肿瘤作用：Nos2部分必需",
+    "deep": true,
+    "tags": [
+      "NO肿瘤治疗"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：内源NOS2免疫效应",
+    "therapy": "囊泡免疫治疗/CD47阻断",
+    "status": "增量",
+    "innovation": "细胞外囊泡递送与免疫机制拓展：靶GPC3的nanobody-CAR巨噬细胞来源囊泡，将TRAIL—细胞应激/ICD—中性粒细胞募集连到抗肿瘤效应。重点是中性粒细胞特异Nos2删除，而不是用iNOS染色替代功能证据。",
+    "problem": "CAR巨噬细胞可能受系统毒性及肿瘤免疫抑制限制；无细胞CAR-MEVs试图保留识别并改变效应细胞。摘要支持TRAIL/caspase-8/BAP31/ER应激链条和中性粒细胞主导，Nos2只解释部分药效。没有运动驱动证据；不能把肿瘤富集称主动运动或主动导航。",
+    "results": "原始摘要报告多小鼠肿瘤及人源化PDX中抑瘤/生存改善、较CAR巨噬细胞耐受性好；去除中性粒细胞和中性粒细胞特异Nos2删除削弱疗效，CD47阻断联用产生持久控制/记忆。摘要未给EV粒径、剂量/途径/频次、效应量、n、误差或观察期，也未给游离NO浓度/通量、直接NO测法；不虚填。",
+    "limits": "Science正文403，SI未取得。分析：细胞特异敲除的效率、其他细胞Nos2补偿、EV批次/杂质、GPC3阴性病灶和免疫背景需核实。Nos2遗传效应不直接说明何处、多少NO，亦不能由此预测外源供体是否有同样免疫效应。作者摘要中的较好耐受仅限所测小鼠条件。",
+    "experiment": "最小实验：野生型和中性粒细胞Nos2条件敲除模型接受等量EV；同时记录局部NO/RNS、肿瘤细胞损伤与中性粒细胞状态，加入细胞回输恢复和TRAIL阻断。用同暴露时程外源NO对照测试能否替代内源信号；若转到马达载体，先检验运动是否改变免疫空间分布。",
+    "inherit": "双线最近邻：CAR囊泡继承CAR-T exosome的无细胞识别/毒性分离；中性粒细胞/iNOS部分必需在2023年T细胞治疗中已有先例。本期新增的是CAR-MEV触发路径，不能把中性粒细胞抗瘤现象称首次。",
+    "neighbors": [
+      {
+        "doi": "10.1038/s41467-019-12321-3",
+        "title": "CAR exosomes derived from effector CAR-T cells have potent antitumour effects and low toxicity",
+        "year": "2019-09-25",
+        "system": "CAR-T来源exosome",
+        "mechanism": "表面CAR和细胞毒分子",
+        "conditions": "细胞/小鼠及细胞因子释放相关模型",
+        "result": "保留抑瘤活性，较CAR-T相对低毒；无本期TRAIL-Nos2链",
+        "strength": "原始摘要；本期参考24",
+        "limit": "来源/抗原/载荷不同；非临床安全结论"
+      },
+      {
+        "doi": "10.1016/j.cell.2023.03.007",
+        "title": "T cell immunotherapies engage neutrophils to eliminate tumor antigen escape variants",
+        "year": "2023-03-01",
+        "system": "T细胞治疗+OX40或CTLA-4调节",
+        "mechanism": "中性粒细胞清除抗原逃逸；部分依赖iNOS",
+        "conditions": "黑色素瘤小鼠及患者活检观察",
+        "result": "抗原逃逸清除依赖中性粒细胞，iNOS贡献部分",
+        "strength": "原始摘要；本期参考41",
+        "limit": "非CAR-MEV，也没有等外源NO通量比较"
+      }
+    ],
+    "id": "R03-05",
+    "title": "Chimeric antigen receptor macrophage-derived extracellular vesicles engage neutrophils to suppress tumors in preclinical cancer models",
+    "authors": "Xia P, Liu J, Zhang M, Xu K, Zhou J, Gongye X, Li H, Ju CW, Ji Y, Zhu X, Pan Y, Qu C, Ma W, Yuan Y.",
+    "journal": "Science translational medicine",
+    "date": "2026-11-25",
+    "url": "https://doi.org/10.1126/scitranslmed.aee2583",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-05",
+    "paper_type": "原创研究",
+    "date_note": "首次在线日按Europe PMC电子日；Crossref卷期/注册日不替代在线日",
+    "institution": "Zhongnan Hospital of Wuhan University, Clinical Medicine Research Center for Minimally Invasive Procedure of Hepatobiliary & Pancreatic Diseases of Hubei Province, Wuhan University, Wuhan, Hubei 430071, P. R. China.；Department of Chemistry, Department of Biochemistry and Molecular Biology, University of Chicago, Chicago, IL 60637, USA.；Howard Hughes Medical Institute, University of Chicago, Chicago, IL 60637, USA.；Department of Chemistry and Molecular Biology, Sahlgrenska Akademin, Göteborg Universitet, Gothenburg, Vastra Gotalands 40530, Sweden.；Department of Medicine, Duke University School of Medicine, Duke University, Durham, NC 27710, USA.；TaiKang Center for Life and Medical Sciences, Wuhan University, Wuhan, Hubei 430071, P. R. China.",
+    "corresponding": "通讯身份未从全文核实；不以末位/邮箱直接推定",
+    "evidence": "仅原始摘要与元数据；全文及SI未取得"
+  },
+  {
+    "doi": "10.1002/smll.76695",
+    "zh": "微波触发NO/O₂双气体纳米体系：需拆分热、氧与RNS作用",
+    "deep": false,
+    "tags": [
+      "NO肿瘤治疗"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：热疗增敏/免疫",
+    "therapy": "微波热疗/气体/免疫",
+    "status": "补充发现（11-13首发）",
+    "innovation": "材料递送与治疗组合：Co–Ga片层负载S-nitrosocysteine并用L-menthol温控层门控；微波增敏、H2O2产氧与NO释放整合。未涉及主动运动，应归非马达NO技术。",
+    "problem": "低氧及血管异常可能限制热疗。作者把O₂/NO、血管功能和免疫连接起来；摘要称生成ONOO−，但O₂与NO本身不能被简化为直接生成ONOO−，仍需超氧阴离子来源及物种证据。相邻迁移价值在热门控供体，需先确认生理底物/局部热史。",
+    "results": "原始摘要描述双侧肿瘤和肺转移模型、ICD及远端抑制/免疫记忆；未给NO量/通量/时程、S-nitrosocysteine装载、微波功率/频率、温升、H2O2条件、给药量/途径、n或具体抑制率。不能仅凭这些定性结果判断低剂量NO血管正常化或长期安全。",
+    "limits": "仅摘要，Wiley403，SI未读；NO与O₂定量方法、自由基鉴别、温度匹配对照未核实。分析：无NO同构载体和等温热处理才能区分供体/材料/热收益；Co/Ga长期分布清除和不同氧水平的NO效应待核。这些是待验证问题，不断言原文没有做。",
+    "experiment": "最小实验：等温热史下做NO供体有/无×催化产氧有/无，正交测NO、O₂、超氧及ONOO−，再比较灌注与ICD；先匹配热剂量，避免把增敏造成的更高温误认为NO协同。",
+    "inherit": "2024微波纳米框架已能诱发系统免疫与远端抑制；本期增加NO/O₂与热门控，须证明超出单纯更高热剂量的收益。",
+    "neighbors": [
+      {
+        "doi": "10.1021/acsnano.4c10603",
+        "title": "A Tumor-Homing Nanoframework for Synergistic Microwave Tumor Ablation and Provoking Strong Anticancer Immunity Against Metastasis",
+        "year": "2024-10-10",
+        "system": "fucoidan修饰Zr/Mn纳米框架",
+        "mechanism": "微波热/动力效应，P-selectin相关富集",
+        "conditions": "原位TNBC与Hepa1-6肝瘤；远端/转移模型",
+        "result": "摘要支持原位消融及系统免疫/远端抑制，无NO供体",
+        "strength": "原始摘要；本期参考5",
+        "limit": "与本期材料/热史不同，不作跨文疗效排名"
+      }
+    ],
+    "id": "R03-06",
+    "title": "Microwave Triggered NO/O2 Dual Gas Release Nano Synergistic System for Overcoming Tumor Thermotherapy Resistance and Activating Immunotherapy",
+    "authors": "Guo W, Chen Z, Wu Q, Hang L, Fang L, Fu C, Ren X, Li W, Diao Y, Tan L, Gong M, Meng X, Jiang G.",
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "date": "2026-11-13",
+    "url": "https://doi.org/10.1002/smll.76695",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-06",
+    "paper_type": "原创研究",
+    "date_note": "首次在线日按Europe PMC电子日；Crossref卷期/注册日不替代在线日",
+    "institution": "The Department of Medical Imaging, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, People's Republic of China.；State Key Laboratory of Cryogenics Science and Technology, Technical Institute of Physics and Chemistry, Chinese Academy of Sciences, Beijing, People's Republic of China.；Laboratory of Controllable Preparation and Application of Nanoparticles, Technical Institute of Physics and Chemistry, Chinese Academy of Sciences, Beijing, People's Republic of China.；School of Mechanical and Electrical Engineering, Lingnan Normal University, Zhanjiang, Guangdong, People's Republic of China.",
+    "corresponding": "通讯身份未从全文核实；不以末位/邮箱直接推定",
+    "evidence": "仅原始摘要与元数据；全文及SI未取得"
+  },
+  {
+    "doi": "10.1016/j.talanta.2026.131027",
+    "zh": "内标比率SERS检测ONOO−：对NO体系的价值与边界",
+    "deep": false,
+    "tags": [
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：RNS检测",
+    "therapy": "无（检测技术）",
+    "status": "增量",
+    "innovation": "检测方法优化：α-ketoamide响应单元DPNO与4-MBN内标共接60 nm金球；以谱峰比率缓解探针量/热点差异。属于已有比率SERS/α-ketoamide策略拓展，不宜称第一次检测ONOO−。",
+    "problem": "NO疗法常把RNS探针增强当NO浓度。此法检测对象是ONOO−而不是NO，可用于比较给定NO暴露下氧化还原分流；比率并不自动解决细胞内标定、摄取和反应不可逆造成的累积效应。",
+    "results": "原始摘要：响应峰1150 cm−1下降、内标2224 cm−1保持，用I1150/I2224定量；溶液检出限89.2 nM，细胞级成像用于APAP肝细胞损伤。未给响应时间、线性区间、细胞内校准、n、误差或组织时空分辨率。89.2 nM是所测分析条件检出限，不是肿瘤内NO阈值。",
+    "limits": "仅摘要，Elsevier跳转页不算全文；SI未取得。分析：金表面双配体重排/脱附、巯基竞争、蛋白冠和生物背景1150 cm−1可能影响比率，需原始选择性和产物鉴定。单细胞空间分辨不等于时间分辨或真实瞬时ONOO−浓度。",
+    "experiment": "最小实验：在含血清/生理巯基和NO供体的介质中校准，LC-MS确认切割产物；联合SOD/过氧亚硝酸盐调节和独立NO电极，区分NO增加、超氧变化及探针摄取。同步标记金量/内标稳定性，不用外加ONOO−标线直接换算胞内自由浓度。",
+    "inherit": "同为α-ketoamide与内标比率的前作是更严格近邻；本期改用响应峰/内标方案，89.2与21.5 nM不能在介质、标定和信号条件不同下直接判优。",
+    "neighbors": [
+      {
+        "doi": "10.1016/j.bios.2025.118276",
+        "title": "Endogenous peroxynitrite-responsive bioorthogonal SERS nanoprobe for ratiometric Raman imaging assessment of drug-induced liver injury",
+        "year": "2025-11-29在线（Europe PMC） / 2026-03卷期（Crossref）",
+        "system": "DPCO+4-TEB比率SERS",
+        "mechanism": "α-ketoamide切割；静默区双峰",
+        "conditions": "细胞及DILI小鼠肝成像",
+        "result": "I2233/I2153；摘要LOD21.5 nM；APAP相关应用",
+        "strength": "原始摘要与Crossref参考；2025电子日见元数据",
+        "limit": "不同报告单元/条件；检出限不等于胞内准确度"
+      }
+    ],
+    "id": "R03-07",
+    "title": "Self-calibrated SERS nanoprobe with an α-ketoamide caged switch for tracking peroxynitrite dynamics in living cells",
+    "authors": "Suo J, Wang Z, Cai M, Ma Y, Chen S, Zhang S.",
+    "journal": "Talanta",
+    "date": "2026-11-25",
+    "url": "https://doi.org/10.1016/j.talanta.2026.131027",
+    "version": [
+      "正式发表"
+    ],
+    "report": "0003",
+    "report_url": "reports/2026-11-30.html#R03-07",
+    "paper_type": "原创研究",
+    "date_note": "首次在线日按Europe PMC电子日；Crossref卷期/注册日不替代在线日",
+    "institution": "College of Chemistry, Zhengzhou University, Zhengzhou, 450001, China.；School of Ecology and Environment, Zhengzhou University, Zhengzhou, 450001, China.；College of Chemistry, Zhengzhou University, Zhengzhou, 450001, China; School of Ecology and Environment, Zhengzhou University, Zhengzhou, 450001, China. Electronic address: chensheng@zzu.edu.cn.",
+    "corresponding": "通讯身份未从全文核实；不以末位/邮箱直接推定",
+    "evidence": "仅原始摘要与元数据；全文及SI未取得"
+  }
+]

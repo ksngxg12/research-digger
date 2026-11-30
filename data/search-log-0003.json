@@ -1,0 +1,921 @@
+[
+  {
+    "source": "Europe PMC",
+    "route": "A",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28propulsion+OR+self-diffusiophoresis+OR+self-electrophoresis+OR+hydrodynamics+OR+%22Brownian+motion%22+OR+chemotaxis+OR+confinement+OR+%22complex+fluid%22+OR+%22collective+behavior%22+OR+%22active+matter%22+OR+navigation%29%29+AND+FIRST_PDATE%3A%5B2026-10-31+TO+2026-11-30%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (propulsion OR self-diffusiophoresis OR self-electrophoresis OR hydrodynamics OR \"Brownian motion\" OR chemotaxis OR confinement OR \"complex fluid\" OR \"collective behavior\" OR \"active matter\" OR navigation)) AND FIRST_PDATE:[2026-10-31 TO 2026-11-30]",
+    "time": "2026-11-30T09:02:06.394684+08:00",
+    "completed": "2026-11-30T09:02:09.094455+08:00",
+    "count": 19,
+    "retrieved": 19,
+    "status": "success",
+    "included": 3,
+    "scope": "首次发表日期30天回查，含增量；原始摘要/元数据，不等同全文检索"
+  },
+  {
+    "source": "Europe PMC",
+    "route": "B",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29+AND+FIRST_PDATE%3A%5B2026-10-31+TO+2026-11-30%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (cancer OR tumor OR tumour OR neoplasm OR oncology)) AND FIRST_PDATE:[2026-10-31 TO 2026-11-30]",
+    "time": "2026-11-30T09:02:06.395700+08:00",
+    "completed": "2026-11-30T09:02:08.212100+08:00",
+    "count": 4,
+    "retrieved": 4,
+    "status": "success",
+    "included": 1,
+    "scope": "首次发表日期30天回查，含增量；原始摘要/元数据，不等同全文检索"
+  },
+  {
+    "source": "Europe PMC",
+    "route": "C1",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29%29+AND+FIRST_PDATE%3A%5B2026-10-31+TO+2026-11-30%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite)) AND FIRST_PDATE:[2026-10-31 TO 2026-11-30]",
+    "time": "2026-11-30T09:02:06.395700+08:00",
+    "completed": "2026-11-30T09:02:09.245030+08:00",
+    "count": 0,
+    "retrieved": 0,
+    "status": "success",
+    "included": 0,
+    "scope": "首次发表日期30天回查，含增量；原始摘要/元数据，不等同全文检索"
+  },
+  {
+    "source": "Europe PMC",
+    "route": "C2",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29+AND+FIRST_PDATE%3A%5B2026-10-31+TO+2026-11-30%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (cancer OR tumor OR tumour OR neoplasm OR oncology)) AND FIRST_PDATE:[2026-10-31 TO 2026-11-30]",
+    "time": "2026-11-30T09:02:06.395700+08:00",
+    "completed": "2026-11-30T09:02:14.100818+08:00",
+    "count": 70,
+    "retrieved": 70,
+    "status": "success",
+    "included": 3,
+    "scope": "首次发表日期30天回查，含增量；原始摘要/元数据，不等同全文检索"
+  },
+  {
+    "source": "Europe PMC",
+    "route": "C3",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29+AND+%28donor+OR+generation+OR+release+OR+detection+OR+flux+OR+sensor%29+AND+%28%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29+OR+physiological+OR+serum+OR+plasma%29%29+AND+FIRST_PDATE%3A%5B2026-10-31+TO+2026-11-30%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (donor OR generation OR release OR detection OR flux OR sensor) AND ((cancer OR tumor OR tumour OR neoplasm OR oncology) OR physiological OR serum OR plasma)) AND FIRST_PDATE:[2026-10-31 TO 2026-11-30]",
+    "time": "2026-11-30T09:02:06.395700+08:00",
+    "completed": "2026-11-30T09:02:09.822133+08:00",
+    "count": 33,
+    "retrieved": 33,
+    "status": "success",
+    "included": 3,
+    "scope": "首次发表日期30天回查，含增量；原始摘要/元数据，不等同全文检索"
+  },
+  {
+    "source": "OpenAlex-seed-10_1126_sciadv_aeh2994",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1126/sciadv.aeh2994",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1126/sciadv.aeh2994",
+    "time": "2026-11-30T09:04:07.284537+08:00",
+    "status": 200,
+    "included": 0,
+    "count": null,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "PubMed-MeSH",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+    "query": {
+      "db": "pubmed",
+      "term": "(\"Nitric Oxide\"[MeSH Terms] AND \"Neoplasms\"[MeSH Terms]) AND 2026/10/31:2026/11/30[EPDAT]",
+      "retmode": "json",
+      "retmax": 200
+    },
+    "time": "2026-11-30T09:04:07.283543+08:00",
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22Nitric+Oxide%22%5BMeSH+Terms%5D+AND+%22Neoplasms%22%5BMeSH+Terms%5D%29+AND+2026%2F10%2F31%3A2026%2F11%2F30%5BEPDAT%5D&retmode=json&retmax=200 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))",
+    "included": 0,
+    "count": null,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "OpenAlex-cites-W7140213377",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7140213377%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "cites:W7140213377,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:08.970815+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 0
+  },
+  {
+    "source": "OpenAlex-author-A5082552147",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5082552147%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "author.id:A5082552147,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:11.483524+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 2,
+    "identity_note": "末位作者追踪线索，不以此认定通讯作者；未验证作者消歧",
+    "author": {
+      "id": "https://openalex.org/A5082552147",
+      "display_name": "Daiki E. Matsunaga",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-6407-7766",
+      "observed_orcids": [
+        "https://orcid.org/0000-0002-6407-7766"
+      ]
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 2
+  },
+  {
+    "source": "OpenAlex-seed-10_1016_j_biomaterials_2026_124784",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.biomaterials.2026.124784",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1016/j.biomaterials.2026.124784",
+    "time": "2026-11-30T09:04:15.900307+08:00",
+    "status": 200,
+    "included": 0,
+    "count": null,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "OpenAlex-cites-W7235740729",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7235740729%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "cites:W7235740729,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:19.290582+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 0
+  },
+  {
+    "source": "OpenAlex-author-A5100395158",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5100395158%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "author.id:A5100395158,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:23.083190+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 1,
+    "identity_note": "末位作者追踪线索，不以此认定通讯作者；未验证作者消歧",
+    "author": {
+      "id": "https://openalex.org/A5100395158",
+      "display_name": "Xiaolin Wang",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8057-9547",
+      "observed_orcids": [
+        "https://orcid.org/0000-0002-8057-9547"
+      ]
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "OpenAlex-seed-10_1016_j_bioorg_2026_110769",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.bioorg.2026.110769",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1016/j.bioorg.2026.110769",
+    "time": "2026-11-30T09:04:26.277627+08:00",
+    "status": 200,
+    "included": 0,
+    "count": null,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "OpenAlex-cites-W7204858714",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7204858714%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "cites:W7204858714,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:29.136848+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 0
+  },
+  {
+    "source": "OpenAlex-author-A5049153988",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5049153988%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "author.id:A5049153988,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:31.911820+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 1,
+    "identity_note": "末位作者追踪线索，不以此认定通讯作者；未验证作者消歧",
+    "author": {
+      "id": "https://openalex.org/A5049153988",
+      "display_name": "Venkatram R. Mereddy",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9481-5934",
+      "observed_orcids": [
+        "https://orcid.org/0000-0002-9481-5934"
+      ]
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "OpenAlex-seed-10_1126_scitranslmed_aee2583",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1126/scitranslmed.aee2583",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1126/scitranslmed.aee2583",
+    "time": "2026-11-30T09:04:33.780606+08:00",
+    "status": 200,
+    "included": 0,
+    "count": null,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "OpenAlex-cites-W7239775721",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7239775721%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "cites:W7239775721,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:35.209540+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 0
+  },
+  {
+    "source": "OpenAlex-author-A5014384556",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5014384556%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "author.id:A5014384556,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:37.419289+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 1,
+    "identity_note": "末位作者追踪线索，不以此认定通讯作者；未验证作者消歧",
+    "author": {
+      "id": "https://openalex.org/A5014384556",
+      "display_name": "Yufeng Yuan",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-3924-3803",
+      "observed_orcids": [
+        "https://orcid.org/0000-0003-3924-3803"
+      ]
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "OpenAlex-seed-10_1002_advs_77848",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1002/advs.77848",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1002/advs.77848",
+    "time": "2026-11-30T09:04:40.427666+08:00",
+    "status": 200,
+    "included": 0,
+    "count": null,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "arXiv",
+    "url": "https://export.arxiv.org/api/query",
+    "query": {
+      "search_query": "(all:microswimmer OR all:\"active colloid\" OR all:microrobot OR all:nanomotor) AND submittedDate:[202610310000 TO 202611300110]",
+      "max_results": 200,
+      "sortBy": "submittedDate",
+      "sortOrder": "descending"
+    },
+    "time": "2026-11-30T09:04:11.058635+08:00",
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=30)",
+    "included": 0,
+    "count": null,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "OpenAlex-cites-W7214538299",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7214538299%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "cites:W7214538299,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:42.564808+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 0
+  },
+  {
+    "source": "Europe-PMC-preprints",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3APPR+AND+FIRST_PDATE%3A%5B2026-10-31+TO+2026-11-30%5D+AND+TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+OR+%28%22nitric+oxide%22+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29%29&format=json&resultType=core&pageSize=1000",
+    "query": {
+      "query": "SRC:PPR AND FIRST_PDATE:[2026-10-31 TO 2026-11-30] AND TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") OR (\"nitric oxide\" AND (cancer OR tumor OR tumour OR neoplasm OR oncology)))",
+      "format": "json",
+      "resultType": "core",
+      "pageSize": 1000
+    },
+    "time": "2026-11-30T09:04:43.460190+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 5,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 5
+  },
+  {
+    "source": "ChemRxiv",
+    "url": "https://chemrxiv.org/engage/chemrxiv/search-dashboard?query=nitric%20oxide",
+    "query": "https://chemrxiv.org/engage/chemrxiv/search-dashboard?query=nitric%20oxide",
+    "time": "2026-11-30T09:04:45.237153+08:00",
+    "status": 403,
+    "included": 0,
+    "count": null,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "OpenAlex-author-A5100461088",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5100461088%2Cfrom_publication_date%3A2026-10-31%2Cto_publication_date%3A2026-11-30&per-page=100",
+    "query": {
+      "filter": "author.id:A5100461088,from_publication_date:2026-10-31,to_publication_date:2026-11-30",
+      "per-page": 100
+    },
+    "time": "2026-11-30T09:04:44.191509+08:00",
+    "status": 200,
+    "included": 0,
+    "count": 0,
+    "identity_note": "末位作者追踪线索，不以此认定通讯作者；未验证作者消歧",
+    "author": {
+      "id": "https://openalex.org/A5100461088",
+      "display_name": "Hongbo Zhang",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1071-4416",
+      "observed_orcids": [
+        "https://orcid.org/0000-0002-1071-4416",
+        "https://orcid.org/0009-0005-9320-6829",
+        "https://orcid.org/0009-0008-4735-0872"
+      ]
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 0
+  },
+  {
+    "source": "EPMC-NO-motor-expanded",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22nitric-oxide%22+OR+%22NO-releasing%22+OR+BNN6+OR+NONOate+OR+RSNO%29+AND+%28%22self-propelled%22+OR+motor+OR+robot+OR+nanomachine+OR+%22active+particle%22%29%29+AND+FIRST_PDATE%3A%5B2026-10-31+TO+2026-11-30%5D&format=json&resultType=core&pageSize=1000",
+    "query": {
+      "query": "TITLE_ABS:((\"nitric oxide\" OR \"nitric-oxide\" OR \"NO-releasing\" OR BNN6 OR NONOate OR RSNO) AND (\"self-propelled\" OR motor OR robot OR nanomachine OR \"active particle\")) AND FIRST_PDATE:[2026-10-31 TO 2026-11-30]",
+      "format": "json",
+      "resultType": "core",
+      "pageSize": 1000
+    },
+    "time": "2026-11-30T09:06:28.147215+08:00",
+    "included": 0,
+    "count": 13,
+    "status": 200,
+    "scope": "宽化motor/robot会命中神经/胃肠运动；13条筛查，无符合NO马达项；CO nanomachine不作为NO/推进证据",
+    "retrieved": 13
+  },
+  {
+    "source": "EPMC-MeSH-retry",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MESH%3A%22Nitric+Oxide%22+AND+MESH%3A%22Neoplasms%22%29+AND+FIRST_PDATE%3A%5B2026-10-31+TO+2026-11-30%5D&format=json&resultType=core&pageSize=1000",
+    "query": {
+      "query": "(MESH:\"Nitric Oxide\" AND MESH:\"Neoplasms\") AND FIRST_PDATE:[2026-10-31 TO 2026-11-30]",
+      "format": "json",
+      "resultType": "core",
+      "pageSize": 1000
+    },
+    "time": "2026-11-30T09:06:28.147215+08:00",
+    "included": 0,
+    "count": 12,
+    "status": 200,
+    "scope": "Europe PMC主题词扩展较宽，12条题名初筛无新增主选；不能视作PubMed原始MeSH接口成功",
+    "retrieved": 12
+  },
+  {
+    "source": "arXiv-retry",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3Amicroswimmer+OR+all%3A%22active+colloid%22+OR+all%3Amicrorobot+OR+all%3Ananomotor%29+AND+submittedDate%3A%5B202610310000+TO+202611300110%5D&max_results=200&sortBy=submittedDate&sortOrder=descending",
+    "query": {
+      "search_query": "(all:microswimmer OR all:\"active colloid\" OR all:microrobot OR all:nanomotor) AND submittedDate:[202610310000 TO 202611300110]",
+      "max_results": 200,
+      "sortBy": "submittedDate",
+      "sortOrder": "descending"
+    },
+    "time": "2026-11-30T09:06:28.147215+08:00",
+    "included": 0,
+    "count": 6,
+    "status": 200,
+    "scope": "六条v1题名/摘要筛查；候补未当已完成原创解读；未核后续正式版本",
+    "retrieved": 6
+  },
+  {
+    "source": "membrane-SI",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/13801708/bin/sciadv.aeh2994_sm.pdf",
+    "query": "https://pmc.ncbi.nlm.nih.gov/articles/instance/13801708/bin/sciadv.aeh2994_sm.pdf",
+    "time": "2026-11-30T09:06:28.147215+08:00",
+    "included": 0,
+    "count": null,
+    "status": 200,
+    "scope": "HTTP200实际为HTML机器人检查页，未取得PDF/SI",
+    "retrieved": 0
+  },
+  {
+    "source": "trypanosome-SI",
+    "url": "https://static-content.springer-cdn.com/esm/art%3A10.1038%2Fs41467-026-79874-y/MediaObjects/41467_2026_79874_MOESM1_ESM.pdf",
+    "query": "https://static-content.springer-cdn.com/esm/art%3A10.1038%2Fs41467-026-79874-y/MediaObjects/41467_2026_79874_MOESM1_ESM.pdf",
+    "time": "2026-11-30T09:06:28.148220+08:00",
+    "included": 0,
+    "count": null,
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='static-content.springer-cdn.com', port=443): Max retries exceeded with url: /esm/art%3A10.1038%2Fs41467-026-79874-y/MediaObjects/41467_2026_79874_MOESM1_ESM.pdf (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))",
+    "scope": "请求超时，独立SI未取得",
+    "retrieved": 0
+  },
+  {
+    "source": "ScienceDirect-platelet",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0142961226008082",
+    "query": "https://www.sciencedirect.com/science/article/pii/S0142961226008082",
+    "time": "2026-11-30T09:06:29.340451+08:00",
+    "included": 0,
+    "count": null,
+    "status": 403,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "ScienceDirect-furoxan",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0045206826013052",
+    "query": "https://www.sciencedirect.com/science/article/pii/S0045206826013052",
+    "time": "2026-11-30T09:06:29.805575+08:00",
+    "included": 0,
+    "count": null,
+    "status": 403,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "ScienceDirect-SERS",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0039914026016838",
+    "query": "https://www.sciencedirect.com/science/article/pii/S0039914026016838",
+    "time": "2026-11-30T09:06:31.194899+08:00",
+    "included": 0,
+    "count": null,
+    "status": 403,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "Crossref-discovery-motor",
+    "url": "https://api.crossref.org/works?query=microswimmer+propulsion&filter=from-created-date%3A2026-10-31%2Cuntil-created-date%3A2026-11-30&rows=40&sort=relevance",
+    "query": {
+      "query": "microswimmer propulsion",
+      "filter": "from-created-date:2026-10-31,until-created-date:2026-11-30",
+      "rows": 40,
+      "sort": "relevance"
+    },
+    "time": "2026-11-30T09:06:31.561990+08:00",
+    "included": 0,
+    "count": 295,
+    "status": 200,
+    "scope": "注册日期发现式，按相关性仅取前40条；OR式语义不适用，噪声高，不代表全量筛查；首发另核",
+    "retrieved": 40
+  },
+  {
+    "source": "Crossref-discovery-NO-motor",
+    "url": "https://api.crossref.org/works?query=nitric+oxide+nanomotor&filter=from-created-date%3A2026-10-31%2Cuntil-created-date%3A2026-11-30&rows=40&sort=relevance",
+    "query": {
+      "query": "nitric oxide nanomotor",
+      "filter": "from-created-date:2026-10-31,until-created-date:2026-11-30",
+      "rows": 40,
+      "sort": "relevance"
+    },
+    "time": "2026-11-30T09:06:33.677148+08:00",
+    "included": 0,
+    "count": 2281,
+    "status": 200,
+    "scope": "注册日期发现式，按相关性仅取前40条；OR式语义不适用，噪声高，不代表全量筛查；首发另核",
+    "retrieved": 40
+  },
+  {
+    "source": "Crossref-discovery-NO-cancer",
+    "url": "https://api.crossref.org/works?query=nitric+oxide+cancer+controlled+release&filter=from-created-date%3A2026-10-31%2Cuntil-created-date%3A2026-11-30&rows=40&sort=relevance",
+    "query": {
+      "query": "nitric oxide cancer controlled release",
+      "filter": "from-created-date:2026-10-31,until-created-date:2026-11-30",
+      "rows": 40,
+      "sort": "relevance"
+    },
+    "time": "2026-11-30T09:06:35.804506+08:00",
+    "included": 0,
+    "count": 30132,
+    "status": 200,
+    "scope": "注册日期发现式，按相关性仅取前40条；OR式语义不适用，噪声高，不代表全量筛查；首发另核",
+    "retrieved": 40
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.2142/biophysico.bppb-v23.0019",
+    "url": "https://doi.org/10.2142/biophysico.bppb-v23.0019",
+    "query": "DOI:10.2142/biophysico.bppb-v23.0019",
+    "time": "2026-11-30T09:05:29.732040+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1073/pnas.2206096119",
+    "url": "https://doi.org/10.1073/pnas.2206096119",
+    "query": "DOI:10.1073/pnas.2206096119",
+    "time": "2026-11-30T09:05:29.732040+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1371/journal.ppat.1003023",
+    "url": "https://doi.org/10.1371/journal.ppat.1003023",
+    "query": "DOI:10.1371/journal.ppat.1003023",
+    "time": "2026-11-30T09:05:29.732579+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1038/s41467-024-54293-z",
+    "url": "https://doi.org/10.1038/s41467-024-54293-z",
+    "query": "DOI:10.1038/s41467-024-54293-z",
+    "time": "2026-11-30T09:05:29.732579+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1021/acsnano.8b06610",
+    "url": "https://doi.org/10.1021/acsnano.8b06610",
+    "query": "DOI:10.1021/acsnano.8b06610",
+    "time": "2026-11-30T09:05:32.496799+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1021/jm500613m",
+    "url": "https://doi.org/10.1021/jm500613m",
+    "query": "DOI:10.1021/jm500613m",
+    "time": "2026-11-30T09:05:33.490252+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1016/j.niox.2025.05.006",
+    "url": "https://doi.org/10.1016/j.niox.2025.05.006",
+    "query": "DOI:10.1016/j.niox.2025.05.006",
+    "time": "2026-11-30T09:05:36.147898+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1038/s41467-019-12321-3",
+    "url": "https://doi.org/10.1038/s41467-019-12321-3",
+    "query": "DOI:10.1038/s41467-019-12321-3",
+    "time": "2026-11-30T09:05:36.419046+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1016/j.cell.2023.03.007",
+    "url": "https://doi.org/10.1016/j.cell.2023.03.007",
+    "query": "DOI:10.1016/j.cell.2023.03.007",
+    "time": "2026-11-30T09:05:36.607297+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1021/acsnano.4c10603",
+    "url": "https://doi.org/10.1021/acsnano.4c10603",
+    "query": "DOI:10.1021/acsnano.4c10603",
+    "time": "2026-11-30T09:05:39.019627+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref/Europe PMC最近邻核验",
+    "doi": "10.1016/j.bios.2025.118276",
+    "url": "https://doi.org/10.1016/j.bios.2025.118276",
+    "query": "DOI:10.1016/j.bios.2025.118276",
+    "time": "2026-11-30T09:05:40.538205+08:00",
+    "included": 0,
+    "crossref_status": 200,
+    "epmc_status": 200,
+    "count": 1,
+    "status": {
+      "Crossref": 200,
+      "Europe PMC": 200
+    },
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": 1
+  },
+  {
+    "source": "Crossref-RSC-candidate",
+    "url": "https://api.crossref.org/works/10.1039/d6tb01273f",
+    "query": "10.1039/d6tb01273f",
+    "time": "2026-11-30T09:10:03.384609+08:00",
+    "status": 200,
+    "included": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "RSC-candidate",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2026/tb/d6tb01273f",
+    "query": "10.1039/d6tb01273f",
+    "time": "2026-11-30T09:10:03.737993+08:00",
+    "status": 403,
+    "included": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "Crossref-RSC-candidate",
+    "url": "https://api.crossref.org/works/10.1039/d6sc05854j",
+    "query": "10.1039/d6sc05854j",
+    "time": "2026-11-30T09:10:04.660349+08:00",
+    "status": 200,
+    "included": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "RSC-candidate",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2026/sc/d6sc05854j",
+    "query": "10.1039/d6sc05854j",
+    "time": "2026-11-30T09:10:05.795026+08:00",
+    "status": 403,
+    "included": 0,
+    "scope": "单项访问范围以实际检索式为准；不代表穷尽",
+    "retrieved": null
+  },
+  {
+    "source": "Crossref/出版社核验",
+    "url": "https://doi.org/10.1126/sciadv.aeh2994",
+    "query": "10.1126/sciadv.aeh2994",
+    "time": "2026-11-30T09:03:06.232683+08:00",
+    "status": {
+      "Crossref": 200,
+      "publisher": {
+        "url": "https://www.science.org/doi/10.1126/sciadv.aeh2994",
+        "status": 403,
+        "bytes": 5558
+      },
+      "XML": 200
+    },
+    "count": 1,
+    "retrieved": 1,
+    "included": 1,
+    "scope": "Crossref参考列表/出版日期；原始摘要见Europe PMC。Elsevier短跳转页不计全文；两篇XML200已读正文及图注。"
+  },
+  {
+    "source": "Crossref/出版社核验",
+    "url": "https://doi.org/10.1038/s41467-026-79874-y",
+    "query": "10.1038/s41467-026-79874-y",
+    "time": "2026-11-30T09:03:06.233682+08:00",
+    "status": {
+      "Crossref": 200,
+      "publisher": {
+        "url": "https://www.nature.com/articles/s41467-026-79874-y",
+        "status": 200,
+        "bytes": 448791
+      },
+      "XML": 200
+    },
+    "count": 1,
+    "retrieved": 1,
+    "included": 1,
+    "scope": "Crossref参考列表/出版日期；原始摘要见Europe PMC。Elsevier短跳转页不计全文；两篇XML200已读正文及图注。"
+  },
+  {
+    "source": "Crossref/出版社核验",
+    "url": "https://doi.org/10.1021/acsami.6c19045",
+    "query": "10.1021/acsami.6c19045",
+    "time": "2026-11-30T09:03:06.233682+08:00",
+    "status": {
+      "Crossref": 200,
+      "publisher": {
+        "url": "https://pubs.acs.org/aamick/article/18/43/59794/5455765/Visible-Light-Driven-Hematite-Titania-Janus",
+        "status": 403,
+        "bytes": 5733
+      },
+      "XML": null
+    },
+    "count": 1,
+    "retrieved": 1,
+    "included": 0,
+    "scope": "Crossref参考列表/出版日期；原始摘要见Europe PMC。Elsevier短跳转页不计全文；两篇XML200已读正文及图注。"
+  },
+  {
+    "source": "Crossref/出版社核验",
+    "url": "https://doi.org/10.1016/j.biomaterials.2026.124784",
+    "query": "10.1016/j.biomaterials.2026.124784",
+    "time": "2026-11-30T09:03:06.233682+08:00",
+    "status": {
+      "Crossref": 200,
+      "publisher": {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0142961226008082",
+        "status": 200,
+        "bytes": 2763
+      },
+      "XML": null
+    },
+    "count": 1,
+    "retrieved": 1,
+    "included": 1,
+    "scope": "Crossref参考列表/出版日期；原始摘要见Europe PMC。Elsevier短跳转页不计全文；两篇XML200已读正文及图注。"
+  },
+  {
+    "source": "Crossref/出版社核验",
+    "url": "https://doi.org/10.1016/j.bioorg.2026.110769",
+    "query": "10.1016/j.bioorg.2026.110769",
+    "time": "2026-11-30T09:03:09.632556+08:00",
+    "status": {
+      "Crossref": 200,
+      "publisher": {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0045206826013052",
+        "status": 200,
+        "bytes": 2780
+      },
+      "XML": null
+    },
+    "count": 1,
+    "retrieved": 1,
+    "included": 1,
+    "scope": "Crossref参考列表/出版日期；原始摘要见Europe PMC。Elsevier短跳转页不计全文；两篇XML200已读正文及图注。"
+  },
+  {
+    "source": "Crossref/出版社核验",
+    "url": "https://doi.org/10.1126/scitranslmed.aee2583",
+    "query": "10.1126/scitranslmed.aee2583",
+    "time": "2026-11-30T09:03:11.482235+08:00",
+    "status": {
+      "Crossref": 200,
+      "publisher": {
+        "url": "https://www.science.org/doi/10.1126/scitranslmed.aee2583",
+        "status": 403,
+        "bytes": 5576
+      },
+      "XML": null
+    },
+    "count": 1,
+    "retrieved": 1,
+    "included": 1,
+    "scope": "Crossref参考列表/出版日期；原始摘要见Europe PMC。Elsevier短跳转页不计全文；两篇XML200已读正文及图注。"
+  },
+  {
+    "source": "Crossref/出版社核验",
+    "url": "https://doi.org/10.1002/smll.76695",
+    "query": "10.1002/smll.76695",
+    "time": "2026-11-30T09:03:16.110703+08:00",
+    "status": {
+      "Crossref": 200,
+      "publisher": {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76695",
+        "status": 403,
+        "bytes": 5554
+      },
+      "XML": null
+    },
+    "count": 1,
+    "retrieved": 1,
+    "included": 1,
+    "scope": "Crossref参考列表/出版日期；原始摘要见Europe PMC。Elsevier短跳转页不计全文；两篇XML200已读正文及图注。"
+  },
+  {
+    "source": "Crossref/出版社核验",
+    "url": "https://doi.org/10.1016/j.talanta.2026.131027",
+    "query": "10.1016/j.talanta.2026.131027",
+    "time": "2026-11-30T09:03:17.985108+08:00",
+    "status": {
+      "Crossref": 200,
+      "publisher": {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0039914026016838",
+        "status": 200,
+        "bytes": 2737
+      },
+      "XML": null
+    },
+    "count": 1,
+    "retrieved": 1,
+    "included": 1,
+    "scope": "Crossref参考列表/出版日期；原始摘要见Europe PMC。Elsevier短跳转页不计全文；两篇XML200已读正文及图注。"
+  },
+  {
+    "source": "Web search",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2590006426007520",
+    "query": [
+      "microswimmer nanomotor propulsion November 2026 membrane clutch",
+      "\"nitric oxide\" nanomotor cancer November 2026",
+      "\"nitric oxide\" cancer November 2026 furoxan"
+    ],
+    "time": "2026-11-30T09:03+08:00",
+    "status": "success",
+    "count": "工具显示17条一般结果及1条新闻；非精确总数",
+    "retrieved": 18,
+    "included": 0,
+    "scope": "发现线索，主要返回旧作；不把新闻/摘要搜索片段作为本期重要结论证据；URL为实际返回的原刊入口之一"
+  }
+]

@@ -1,0 +1,1244 @@
+[
+  {
+    "doi": "10.1063/5.0352284",
+    "title": "Light-activated Janus particles in geometrically confined binary solvent.",
+    "date": "2026-11-01",
+    "routes": [
+      "A"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/smtd.71200",
+    "title": "Faceted Photocatalytic Microswimmers for Adaptive Navigation and Cargo Transport via Structured Illumination.",
+    "date": "2026-11-09",
+    "routes": [
+      "A"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-11230753/v1",
+    "title": "A Wireless Microrobot for Deep Brain Navigation at the Human Head Scale",
+    "date": "2026-11-09",
+    "routes": [
+      "A"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1038/s41467-026-79874-y",
+    "title": "Trypanosomes Maintain Propulsion in Confined Environments by Modulating Rotational Motility from Swimming to Network-Threading Propulsion.",
+    "date": "2026-11-19",
+    "routes": [
+      "A"
+    ],
+    "decision": "入选",
+    "reason": "增量"
+  },
+  {
+    "doi": "10.1016/j.jcis.2026.141933",
+    "title": "Size-tunable bidirectional manipulation of photothermal Marangoni surfers under confinement.",
+    "date": "2026-11-06",
+    "routes": [
+      "A"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.1039/d6sm00517a",
+    "title": "Wall detection for a microswimmer in Stokesian flows by using hydrodynamic signals.",
+    "date": "2026-11-04",
+    "routes": [
+      "A"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1021/acsami.6c14486",
+    "title": "Enzyme-Powered Nanomotor as a Mobile Immobilization Carrier for Facilitating the Enzymatic Degradation of Chitin.",
+    "date": "2026-11-01",
+    "routes": [
+      "A"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.1021/acsami.6c19045",
+    "title": "Visible-Light-Driven Hematite-Titania Janus Micromotors for Programmable Cargo Manipulation with Magnetically Triggered Release.",
+    "date": "2026-11-01",
+    "routes": [
+      "A"
+    ],
+    "decision": "超出本期回查窗",
+    "reason": "Crossref在线2026-10-21，早于10-31；Europe PMC的11-01不能替代首发"
+  },
+  {
+    "doi": "10.1021/acsnano.6c16760",
+    "title": "Supramolecular Engineering of Polymeric Semiconductor Nanomotors with Phototactic Motion and Antimicrobial Function.",
+    "date": "2026-11-01",
+    "routes": [
+      "A"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1126/sciadv.aeh2994",
+    "title": "Tuning microswimmer motility by liposome encapsulation: A membrane clutch enables controlled swimming and cargo transport.",
+    "date": "2026-11-25",
+    "routes": [
+      "A"
+    ],
+    "decision": "入选",
+    "reason": "增量"
+  },
+  {
+    "doi": "10.1016/j.jconrel.2026.115523",
+    "title": "Enzyme-driven Janus nanomotor for enhanced diabetic wound healing via deep penetration-mediated biofilm eradication and hypoxia alleviation.",
+    "date": "2026-11-04",
+    "routes": [
+      "A"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1126/sciadv.aej7353",
+    "title": "Light-guided photophosphorylation nanorobot rescues injured cardiomyocytes via in situ bioenergetic restoration.",
+    "date": "2026-11-20",
+    "routes": [
+      "A"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1126/sciadv.aej0289",
+    "title": "NIR-enzymatic dual-engine nanomotors overcome cartilage matrix barriers and reprogram the osteoarthritic microenvironment.",
+    "date": "2026-11-13",
+    "routes": [
+      "A"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1021/acsami.6c19596",
+    "title": "Self-Propelled Magnesium-Based Janus Micromotors Enabling Enhanced Drug Delivery into Cartilage for Osteoarthritis Therapy.",
+    "date": "2026-11-25",
+    "routes": [
+      "A"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1002/adma.75590",
+    "title": "Re(I)-Based Molecular Actuator-Equipped Nanomotors for Integrated Photodynamic and Photomechanical Therapy of Solid Tumor.",
+    "date": "2026-11-01",
+    "routes": [
+      "A",
+      "B"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1016/j.jcis.2026.141914",
+    "title": "Morphology-dependent light-triggered assembly of azobenzene-functionalized gold colloids and their intracellular retention.",
+    "date": "2026-11-04",
+    "routes": [
+      "A"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1016/j.jcis.2026.141923",
+    "title": "Combined effects of aspect ratio and catalytic coating location on active-rod dynamics.",
+    "date": "2026-11-04",
+    "routes": [
+      "A"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.biomaterials.2026.124784",
+    "title": "A urea-powered platelet micromotor initiates self-amplifying ECM remodeling to potentiate BCG immunotherapy in bladder cancer.",
+    "date": "2026-11-17",
+    "routes": [
+      "A",
+      "B"
+    ],
+    "decision": "入选",
+    "reason": "增量"
+  },
+  {
+    "doi": "10.1021/acsami.6c18132",
+    "title": "Food-Grade Hyaluronidase-Driven Janus Zein Nanomotors for Targeted Curcumin Delivery in Colorectal Microenvironments.",
+    "date": "2026-11-01",
+    "routes": [
+      "A",
+      "B"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.1002/smll.76629",
+    "title": "A Scale-up DNA Network-Driven Autophagy Trap Gated by Cascade Logic Circuits to Program Cancer Cell Death.",
+    "date": "2026-11-09",
+    "routes": [
+      "B"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.niox.2026.10.012",
+    "title": "Nitric oxide at the crossroads of inflammation, immunity and metastasis in colorectal cancer: Therapeutic implication.",
+    "date": "2026-11-04",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.1177/1096620x261507503",
+    "title": "Picropodophyllotoxin Attenuates LPS-Induced Pulmonary Endothelial Inflammation and Lung Injury via the Nrf2/HO-1 Signaling Axis.",
+    "date": "2026-11-17",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1126/scitranslmed.aee2583",
+    "title": "Chimeric antigen receptor macrophage-derived extracellular vesicles engage neutrophils to suppress tumors in preclinical cancer models.",
+    "date": "2026-11-25",
+    "routes": [
+      "C2"
+    ],
+    "decision": "入选",
+    "reason": "增量"
+  },
+  {
+    "doi": "10.4103/ijp.ijp_247_26",
+    "title": "Chemoprotective effect of pinoresinol diglucoside against 1,2-dimethylhydrazine-induced colorectal cancer through regulation of nuclear factor-kappa B/inducible nitric oxide synthase/cyclooxygenase-2 signaling and gut dysbiosis.",
+    "date": "2026-11-02",
+    "routes": [
+      "C2"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1007/s12032-026-03538-6",
+    "title": "Nitric oxide-centered redox regulation of immune evasion in colorectal cancer.",
+    "date": "2026-11-24",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.1016/j.phytochem.2026.115149",
+    "title": "Chemical constituents of the deep-sea-derived Aspergillus nomiae ZEN-14 and their anti-inflammatory activity.",
+    "date": "2026-11-19",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.redox.2026.104475",
+    "title": "The influence of oxygen levels in the cellular formation of superoxide radical, nitric oxide and peroxynitrite.",
+    "date": "2026-11-06",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-11399583/v1",
+    "title": "Spirulina platensis Polysaccharides: Evaluation of Immunomodulatory Activity and Mechanism via NF-κB Signaling Pathway Activation in RAW264.7 Cells",
+    "date": "2026-11-11",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/cbdv.71885",
+    "title": "Comparison of Chemical Components, Anti-Inflammatory Effect and Cytotoxicity to Cancer Cells of Essential Oils From Different Parts of Celosia argentea.",
+    "date": "2026-11-01",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.20944/preprints202611.2917.v1",
+    "title": "Tetrahydrobiopterin and Sepiapterin: Molecular Mechanisms of Nitric Oxide Synthase Regulation and Emerging Roles in Mitochondrial and Immune Function",
+    "date": "2026-11-27",
+    "routes": [
+      "C2"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "",
+    "title": "[Effect of the IL-33/ST2 signaling pathway on microglia polarization].",
+    "date": "2026-11-01",
+    "routes": [
+      "C2"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.1080/01913123.2026.2762754",
+    "title": "Fisetin attenuates alpha-cypermethrin-induced cerebellar neurotoxicity in male rats through immunohistochemical, ultrastructural, and biochemical study.",
+    "date": "2026-11-24",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1126/sciadv.aeg8936",
+    "title": "Carrier-free Arg-CpG augments antitumor efficacy by triggering specific immune activation.",
+    "date": "2026-11-13",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.1007/s12602-026-11317-y",
+    "title": "Immunomodulatory Effects of Lactiplantibacillus plantarum and Bacteroides fragilis Cell-Free Supernatants Favor Apoptosis with Limited Necrosis in A549 Lung Cancer Cells.",
+    "date": "2026-11-25",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1007/s00210-026-06079-x",
+    "title": "Protective effect of hordenine on paracetamol-induced acute liver injury.",
+    "date": "2026-11-27",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.3390/ijms272210440",
+    "title": "Network Pharmacology, Molecular Modeling, and Surface Plasmon Resonance Combined with In Vitro Validation to Elucidate the Anti-Inflammatory Effects of Delphinidin in LPS-Stimulated Macrophages: Potential Relevance to Vascular Disease.",
+    "date": "2026-11-19",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.3390/biology15222064",
+    "title": "Oenothein B: Chemistry, Natural Occurrence, Pharmacology, Metabolism and Therapeutic Prospects of a Macrocyclic Ellagitannin.",
+    "date": "2026-11-11",
+    "routes": [
+      "C2"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.3389/fimmu.2026.2000061",
+    "title": "From gut entry to hepatic defense: spatial and temporal coordination of host immunity to <i>Listeria</i> infection.",
+    "date": "2026-11-06",
+    "routes": [
+      "C2"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.1111/vco.70120",
+    "title": "Comparative Immunoreactivity of iNOS, PCNA and p53 in Stable and Progressive Canine Transmissible Venereal Tumours.",
+    "date": "2026-11-08",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/jbt.71131",
+    "title": "Theranekron Attenuates Inflammation, Oxidative Stress Index, and Apoptosis in Lipopolysaccharide-Induced Cardiovascular Toxicity: Association With Hypoxia-Inducible Factor-1 Alpha-Related Gene Expression.",
+    "date": "2026-11-01",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.neuro.2026.103600",
+    "title": "Maropitant Attenuates Oxaliplatin-Induced Neurobehavioral Impairments and Hippocampal Molecular Alterations in Rats.",
+    "date": "2026-11-11",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.31083/jin52110",
+    "title": "Estrogen Modulates the Bidirectional Interplay Between Microglial Inflammation and the Tryptophan-Kynurenine Pathway in Ovariectomy-Induced Depression.",
+    "date": "2026-11-01",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/adma.75722",
+    "title": "Materials Control of Nitric Oxide in Cancer Immunotherapy.",
+    "date": "2026-11-14",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.3390/biomedicines14112560",
+    "title": "Biological Activities and Molecular Targets of <i>Orostachys japonica</i> (Maxim.) A.Berger: A Systematic Review and Evidence Map of Preclinical Studies.",
+    "date": "2026-11-06",
+    "routes": [
+      "C2"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.1016/j.expneurol.2026.116115",
+    "title": "Effects of exercise preconditioning on neuroinflammatory and neuroprotective markers in animal models of stroke: A systematic review and meta-analysis.",
+    "date": "2026-11-09",
+    "routes": [
+      "C2"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.3389/fonc.2026.1905983",
+    "title": "Prognostic role of macrophage phenotypes, spatial distribution and differential iNOS expression in NSCLC.",
+    "date": "2026-11-11",
+    "routes": [
+      "C2"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.3389/fphar.2026.1984019",
+    "title": "A combination of <i>Psidium guajava</i> leaf and <i>Inula japonica</i> flower extracts attenuates monosodium iodoacetate-induced osteoarthritis in rats.",
+    "date": "2026-11-10",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.4103/ijp.ijp_133_26",
+    "title": "Protective effect of glyburide on wound healing in streptozotocin-induced diabetic rats via alteration of NF-κB/transforming growth factor-β and cellular jun/platelet-derived growth factor-vascular endothelial growth factor signaling pathways.",
+    "date": "2026-11-02",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-11499602/v1",
+    "title": "Plasma-treated L-arginine alters breast cancer cell-derived small extracellular vesicles (sEVs) miR-21 and selectively suppresses cancer cell viability",
+    "date": "2026-11-20",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/cbdv.71926",
+    "title": "Biological and In Silico Evaluation of Two Nitrogen-Sulfur Heterocycles: Limited Cytotoxic, Antioxidant, and Antimicrobial Activities With Preliminary Anti-Inflammatory Effects.",
+    "date": "2026-11-01",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1007/s13659-026-00657-5",
+    "title": "Isolation, structural characterization, immunomodulatory and indirect tumoricidal activities of an inulin-type fructan from Platycodon grandiflorus via macrophage M1 polarization through the TLR4/NF-κB pathway.",
+    "date": "2026-11-02",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.64898/2026.11.17.767318",
+    "title": "PD-1 inhibition drives CD8 T cell recruitment and T cell-dependent myeloid remodeling in responsive tumors",
+    "date": "2026-11-24",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1007/s00066-026-02619-9",
+    "title": "Assessment of systemic redox status in breast cancer patients receiving radiotherapy: a thiol/disulfide and nitrosative stress perspective.",
+    "date": "2026-11-16",
+    "routes": [
+      "C2"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.1007/s12032-026-03498-x",
+    "title": "Mineralocorticoid receptor antagonists for VEGF-pathway inhibitor-associated hypertension and proteinuria: biological rationale, clinical evidence, and a hypothesis-generating framework.",
+    "date": "2026-11-09",
+    "routes": [
+      "C2"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.1002/hsr2.73563",
+    "title": "Associations of Nitric Oxide and C-Reactive Protein With Oxidative Stress Markers, Inflammatory Cytokines, and Trace Elements in Bangladeshi Patients With Acute Myocardial Infarction: A Case-Control Study.",
+    "date": "2026-11-24",
+    "routes": [
+      "C2"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.3389/fimmu.2026.1964442",
+    "title": "Molecular mechanism of USP15-mediated post-transcriptional regulation of CXCR4 via PTBP1 ubiquitination in macrophage M2 polarization and immune evasion in colorectal cancer.",
+    "date": "2026-11-05",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.3390/antiox15111501",
+    "title": "Elesclomol and Luminespib Modulate Redox-Related Gene Expression, <i>c-MYC</i> and Apoptosis in Triple-Negative MDA-MB-231 Breast Cancer Cells.",
+    "date": "2026-11-18",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/smll.76603",
+    "title": "Self-Activated Nitric Oxide Nanogenerators Induce Cuproptosis via Regulating the Endogenous Copper Metabolism for Anti-PD-L1 Blockade Therapy.",
+    "date": "2026-11-05",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-11347404/v1",
+    "title": "Tumor-Induced Systemic Immune Modulation Protects Against Experimental Colitis",
+    "date": "2026-11-24",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1039/d6ra08121e",
+    "title": "Discovery of new polyacetylenes from the rhizomes of <i>Adenia cardiophylla</i> through activity-directed phytochemical investigation and evaluation of their anti-inflammatory properties.",
+    "date": "2026-11-11",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/adma.75668",
+    "title": "A Dual-Locked and H<sub>2</sub>S-NO Tandem-Activatable NIR-II Nanoagent for Colon Cancer Theranostics.",
+    "date": "2026-11-09",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/smll.76695",
+    "title": "Microwave Triggered NO/O<sub>2</sub> Dual Gas Release Nano Synergistic System for Overcoming Tumor Thermotherapy Resistance and Activating Immunotherapy.",
+    "date": "2026-11-13",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "入选",
+    "reason": "补充发现（11-13首发）"
+  },
+  {
+    "doi": "10.3390/cancers18223651",
+    "title": "Reprogramming Immunologically Cold Tumors with Bioactive Gases: A Translational Perspective on Gasotransmitters and Cancer Immunotherapy.",
+    "date": "2026-11-15",
+    "routes": [
+      "C2"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-11504552/v1",
+    "title": "Targeting Arginine Metabolism via ARG2 Inhibition Improves Hypoxic CAR-T Cell Anti-Tumor Efficacy",
+    "date": "2026-11-19",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1021/acsomega.6c09651",
+    "title": "Annoglabrins D-F, Three New <i>ent</i>-Kaurane Diterpenoids from the <i>Annona glabra</i> Fruit Pulp.",
+    "date": "2026-11-05",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1021/acssensors.6c02839",
+    "title": "Optimized Activatable Fluorescent and Photoacoustic Imaging Platform toward Precision Detection of Multi-stage Liver Disease.",
+    "date": "2026-11-26",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1039/d6sc06834k",
+    "title": "Super-resolution gated-phosphorus-rhodamines for glioblastoma accurate diagnosis.",
+    "date": "2026-11-17",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-11314663/v1",
+    "title": "MMP3-PKM2 axis controls loading of the glycolytic system in extracellular vesicles and macrophage polarity in oral cancer",
+    "date": "2026-11-03",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.bioorg.2026.110769",
+    "title": "Thiol-activated furoxan nitric oxide donor-tyrosine kinase inhibitor hybrids exploit NRF2-dependent redox vulnerability in triple-negative breast cancer cells.",
+    "date": "2026-11-19",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "入选",
+    "reason": "增量"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-10895839/v1",
+    "title": "Changes in Metabolic, Inflammatory, and Vascular Markers During a 4-Week Residential Exercise and Dietary Intervention in Adolescents With Obesity: An Exploratory Pre-Post Study",
+    "date": "2026-11-01",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1039/d6ay01756h",
+    "title": "Evaluation of a boronate-masked naphthalimide probe for peroxynitrite-responsive fluorescence imaging in experimental acute liver injury.",
+    "date": "2026-11-26",
+    "routes": [
+      "C2"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1007/s00210-026-06047-5",
+    "title": "Lipid-lowering, antioxidant, and anti-inflammatory effects of Erythrina speciosa and its triterpenoids in acute dyslipidemia.",
+    "date": "2026-11-18",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.jare.2026.10.062",
+    "title": "Yeast protein-derived methionine alleviates ethanol-induced acute gastric mucosal injury by targeting TNF-α/NOS2 and modulating the NOD-like receptor signaling pathway.",
+    "date": "2026-11-01",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.3390/ijms272210138",
+    "title": "Genetics of the Leading Causes of Death in Human Aging.",
+    "date": "2026-11-12",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1080/14786419.2026.2759276",
+    "title": "Immunomodulatory effect of neem leaf glycoprotein (NLGP) through T<sub>H</sub>1 polarisation and regulatory Treg-associated gene modulation in non-small cell lung cancer (NSCLC).",
+    "date": "2026-11-20",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.4149/neo_2026_260421n126",
+    "title": "METTL14 promotes the malignant proliferation of Ewing sarcoma cells and induces the M2 polarization of tumor-associated macrophages via the FOXP4-AS1/miR-107/FAM98A axis.",
+    "date": "2026-11-06",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1186/s12896-026-01233-y",
+    "title": "Hematopoietic role of naringin phytosome against phenylhydrazine-induced hemolytic anemia in rats.",
+    "date": "2026-11-25",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1177/15578100261505563",
+    "title": "Integrative Computational Analysis of the Putative Molecular Crosstalk Between Diabetes Mellitus and Pancreatic Cancer: A Network Pharmacology Study of Nisha-Amalaki.",
+    "date": "2026-11-17",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.3390/ijms27219925",
+    "title": "Chemical Characterization and In Vitro Biological Activity of Edible Desert Truffle <i>Tirmania pinoyi</i> CCASU-TP-03.",
+    "date": "2026-11-05",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.3389/fnut.2026.1940096",
+    "title": "Short-term plant-based diet in recreational male runners and its associations with body composition and exercise-related physiological responses.",
+    "date": "2026-11-02",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1371/journal.pntd.0014868",
+    "title": "Molecular mechanisms of Schistosoma haematobium-associated bladder carcinogenesis and urinary biomarkers for early diagnosis: A review.",
+    "date": "2026-11-19",
+    "routes": [
+      "C2"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.1016/j.ejphar.2026.179582",
+    "title": "Immunomodulatory effects of Dodelate C against plasmodium by reshaping macrophage function.",
+    "date": "2026-11-17",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.jep.2026.122665",
+    "title": "Xihuang pill-induced reprogramming of tumor-associated macrophages to suppress glioblastoma progression is associated with the mTOR/autophagy-DAMP axis.",
+    "date": "2026-11-18",
+    "routes": [
+      "C2",
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1007/s11684-026-1235-x",
+    "title": "Single-cell transcriptomic atlas of Kidney-Yang and Kidney-Yin deficiency syndromes reveals distinct osteoimmune-stromal programs underlying osteopenia and osteoporosis.",
+    "date": "2026-11-05",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.22541/authorea.15011872/v1",
+    "title": "Collaboration, Citation Impact, and Thematic Evolution in Pharmacology: Evidence from a 76-year Bibliometric Analysis of Q1 Journals",
+    "date": "2026-11-09",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1007/s11259-026-11601-w",
+    "title": "Dose-response effects of dietary luteolin-loaded chitosan nanoparticles on growth and physiological responses of post-weaning rabbits reared under summer heat stress.",
+    "date": "2026-11-03",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.4103/ijp.ijp_170_26",
+    "title": "Aromadendrin attenuates isoproterenol-induced myocardial injury via modulation of oxidative stress, apoptosis, and mitogen-activated protein kinase/nuclear factor erythroid 2-related factor 2 signaling pathways.",
+    "date": "2026-11-02",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.4103/ijp.ijp_156_26",
+    "title": "Protective effect of gossypin against high-fat diet-induced atherosclerosis in rats: Role of the phosphoinositide 3-kinase/AKT/mechanistic target of rapamycin pathway and gut microbiota.",
+    "date": "2026-11-02",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.bbrep.2026.102886",
+    "title": "Effects of Anethum and <i>Ocimum basilicum</i> on TNF-α signaling in heart tissue of hypercholesterolemic rats.",
+    "date": "2026-11-13",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1007/s13205-026-05098-y",
+    "title": "Exploring the therapeutic potential of <i>Erycibe paniculata</i> (Roxb.): metabolite profiling and antimalarial, anticancer, and modulation of NF-κB signaling pathway for anti-inflammatory activities.",
+    "date": "2026-10-31",
+    "routes": [
+      "C2"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1002/arch.70238",
+    "title": "From Receptor to Reproduction: Molecular and Functional Characterization of NMDA Receptor Signaling in Bemisia tabaci Asia II-1.",
+    "date": "2026-11-01",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1039/d6mh01455k",
+    "title": "Hydrolysable arginine diesters enhance tendon rupture healing <i>via</i> intramuscular injection and modulation of macrophage arginine metabolism.",
+    "date": "2026-11-12",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.3390/ani16223640",
+    "title": "Integrated Serum Biochemistry and Blood Transcriptomics Reveal Post-Release Immunometabolic, Redox, and Reproductive Remodeling in Wild-Recaptured Male Yangtze Sturgeon (<i>Acipenser dabryanus</i>).",
+    "date": "2026-11-17",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1021/acs.analchem.6c04334",
+    "title": "Self-Reporting Fluorescent Prodrug for Esterase-Guided Drug Release and Inflammation-Triggered Bioimaging.",
+    "date": "2026-11-01",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.talanta.2026.131027",
+    "title": "Self-calibrated SERS nanoprobe with an α-ketoamide caged switch for tracking peroxynitrite dynamics in living cells.",
+    "date": "2026-11-25",
+    "routes": [
+      "C3"
+    ],
+    "decision": "入选",
+    "reason": "增量"
+  },
+  {
+    "doi": "10.1016/j.niox.2026.11.001",
+    "title": "Mitochondrial signaling: Nitric oxide synthesis by cytochrome c oxidase and its oxygen sensitivity are modulated by adenine nucleotides.",
+    "date": "2026-11-13",
+    "routes": [
+      "C3"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-11452799/v1",
+    "title": "Sulfonated Quinoline-Malononitrile-Phenothiazine Hybrid Fluorescent Probe with D–π–A Motif: Design, Synthesis and Specific Peroxynitrite Imaging in Living Cells",
+    "date": "2026-11-19",
+    "routes": [
+      "C3"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1016/j.saa.2026.129130",
+    "title": "A water-soluble near-infrared fluorescent probe for spatiotemporal imaging of nitric oxide in Arabidopsis thaliana under abiotic stress.",
+    "date": "2026-11-11",
+    "routes": [
+      "C3"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.4196/kjpp.26.098",
+    "title": "Dual regulation of intracellular Ca<sup>2+</sup> oscillations by cyclic AMP and cyclic GMP in colonic interstitial cells of Cajal.",
+    "date": "2026-11-25",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "",
+    "title": "Piezo1: A Novel Factor in Regulating the Growth of Skeletal Muscle.",
+    "date": "2026-11-01",
+    "routes": [
+      "C3"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.1016/j.ab.2026.116292",
+    "title": "Development of a photocleavable PEG-maleimide band-shift assay for S-nitrosylated apolipoprotein E in human cerebrospinal fluid.",
+    "date": "2026-11-09",
+    "routes": [
+      "C3"
+    ],
+    "decision": "候补未完成分析",
+    "reason": "主题相关；本次未完成首发/全文机制或最近邻核查，不降低证据标准凑数；下次不得当已完成去重"
+  },
+  {
+    "doi": "10.1016/j.isci.2026.118208",
+    "title": "Neutral pH plasma-activated water eliminates ESKAPE pathogens via reactive nitrogen species enabling surface sanitation and wound care.",
+    "date": "2026-11-12",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.3892/ijmm.2026.6060",
+    "title": "Calycosin attenuates diabetic vascular injury through anti‑glycation, anti‑inflammatory and endothelial metabolic effects.",
+    "date": "2026-11-27",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "",
+    "title": "Septic Shock",
+    "date": "2026-11-02",
+    "routes": [
+      "C3"
+    ],
+    "decision": "正式历史重复",
+    "reason": "仅正式索引去重；不基于11-09草稿排除"
+  },
+  {
+    "doi": "10.1007/s00299-026-04037-8",
+    "title": "Decoding plant responses to herbivory: the emerging role of extracellular ATP and purinergic receptors.",
+    "date": "2026-11-05",
+    "routes": [
+      "C3"
+    ],
+    "decision": "综述/框架",
+    "reason": "仅用于框架和追溯，不计原创新作"
+  },
+  {
+    "doi": "10.1096/fj.202602403r",
+    "title": "Myeloid-Specific PLA2G6 Deficiency Aggravates Systemic Inflammaging and Female-Predominant Multi-Organ Fibrosis in Aged Mice.",
+    "date": "2026-11-01",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1016/j.intimp.2026.117600",
+    "title": "Bulleyaconitine A alleviates experimental autoimmune myocarditis by suppressing macrophage inflammatory activation and ACSL4-associated lipid peroxidation.",
+    "date": "2026-11-24",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.7759/cureus.120155",
+    "title": "Comparison of Bronchodilator Responsiveness and Agreement Between the 2005 and 2021 Spirometric Criteria With the Incorporation of Airwave Oscillometry in Asthma.",
+    "date": "2026-11-23",
+    "routes": [
+      "C3"
+    ],
+    "decision": "题名初筛：不纳入",
+    "reason": "未直接回答本期推进、肿瘤马达或NO设计/肿瘤机制问题；多为非肿瘤炎症/毒理应用"
+  },
+  {
+    "doi": "10.1212/wnl.0000000000218811",
+    "title": "What Are Recent Insights Into Pontomedullary Circuits Controlling in REM Sleep?",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.1016/j.ejphar.2026.179528",
+    "title": "Motor patterns and neuromuscular transmission in different colonic segments of patients with Hirschsprung's disease studied ex vivo.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.20944/preprints202611.1567.v1",
+    "title": "Thymosin β4 and BPC-157 as Candidate Regenerative Peptide Therapies for Spinal Cord Injury: Mechanisms, Preclinical Evidence, and First Clinical Signals",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.1007/s11259-026-11580-y",
+    "title": "Characterization of Myosin 11 in Echinococcus granulosus: implications for host-parasite interactions and immune evasion.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.1002/cne.70219",
+    "title": "A Species-Dependent Spatial Patterning of FOXP1 and nNOS Protein Expression in the Adult Mammalian Subthalamic Nucleus.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.1177/07482337261500537",
+    "title": "Comparative and combined neurotoxic effects of lithium carbonate and lead acetate in rats: From clinical alterations to molecular insights.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-10677352/v1",
+    "title": "Whole-body photobiomodulation therapy in Parkinson's disease: a single-arm feasibility and safety pilot trial with exploratory cognitive signals",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.1002/adhm.72001",
+    "title": "A Biomimetic Photocatalytic Nanomachine With Core-Shell Architecture for Synergistic CO Gas Therapy and STING Activation in Triple-Negative Breast Cancer.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.3389/fpain.2026.1898579",
+    "title": "Peripheral effector functions of sensory axons.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-11242292/v1",
+    "title": "Preoperative Uterine Weight Estimation Using UroNav in Robot-Assisted Total Laparoscopic Hysterectomy: An Exploratory Study",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.3390/cells15222106",
+    "title": "Vagal Cholinergic Anti-Inflammatory Pathway and Gastrointestinal Microenvironment Remodeling Mediate Electroacupuncture Restoration of Gastric Motility in Functional Dyspepsia.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.1177/09645284261493528",
+    "title": "Electroacupuncture regulates colonic motility in a rat model of stress.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.1016/j.neuropharm.2026.111260",
+    "title": "Prelimbic cortex CRHR1 regulates Parkinson's disease-related anxiety through a PrL<sup>Glu</sup>-avBNST<sup>GABA</sup>-VTA<sup>DA</sup> pathway.",
+    "decision": "扩展式排除",
+    "reason": "神经/胃肠运动或非NO、非运动纳米机器；不以nanomachine名称认定推进"
+  },
+  {
+    "doi": "10.1039/d6tb01273f",
+    "title": "S -Nitrosoglutathione nanosuspension in alkanediols for controlled release of nitric oxide",
+    "decision": "日期/证据待核候补",
+    "reason": "Crossref首发只有2026年；11月注册不是在线首发，RSC403，只有短图文摘要，不计新作"
+  },
+  {
+    "doi": "10.1039/d6sc05854j",
+    "title": "Kinetic control of nitric oxide delivery from cobalt–nitrosyl complexes reveals vessel-type-specific vasodilation",
+    "decision": "日期/证据待核候补",
+    "reason": "Crossref首发只有2026年；11月注册不是在线首发，RSC403，只有短图文摘要，不计新作"
+  },
+  {
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.34761v1",
+    "title": "Time-optimal travel driven by two vector fields on a Riemannian manifold",
+    "date": "2026-11-25T17:30:05Z",
+    "version": "v1 未经同行评审",
+    "decision": "预印本候补",
+    "reason": "题名/摘要已筛；正式版本关联及原文对照未完成；不计入本期七篇"
+  },
+  {
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.27948v1",
+    "title": "Minkowski Correlation Functions (MCF): Long-range, robust shape descriptors for point patterns",
+    "date": "2026-11-20T18:20:35Z",
+    "version": "v1 未经同行评审",
+    "decision": "预印本候补",
+    "reason": "题名/摘要已筛；正式版本关联及原文对照未完成；不计入本期七篇"
+  },
+  {
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.26049v1",
+    "title": "Swimming formula in a linearly viscous fluid with anisotropic and odd viscosity tensors at low Reynolds number",
+    "date": "2026-11-19T12:55:49Z",
+    "version": "v1 未经同行评审",
+    "decision": "预印本候补",
+    "reason": "题名/摘要已筛；正式版本关联及原文对照未完成；不计入本期七篇"
+  },
+  {
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.18341v1",
+    "title": "Delay-induced current reversal in traveling activity waves",
+    "date": "2026-11-13T15:52:52Z",
+    "version": "v1 未经同行评审",
+    "decision": "预印本候补",
+    "reason": "题名/摘要已筛；正式版本关联及原文对照未完成；不计入本期七篇"
+  },
+  {
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.11924v1",
+    "title": "Crowding limits relative bacterial surface accumulation with density-induced effective heating",
+    "date": "2026-11-09T05:51:18Z",
+    "version": "v1 未经同行评审",
+    "decision": "预印本候补",
+    "reason": "题名/摘要已筛；正式版本关联及原文对照未完成；不计入本期七篇"
+  },
+  {
+    "doi": "",
+    "url": "https://arxiv.org/abs/2611.03243v1",
+    "title": "Dynamics of a two-dimensional microswimmer near a slippery boundary",
+    "date": "2026-11-02T14:52:55Z",
+    "version": "v1 未经同行评审",
+    "decision": "预印本候补",
+    "reason": "题名/摘要已筛；正式版本关联及原文对照未完成；不计入本期七篇"
+  }
+]
