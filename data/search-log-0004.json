@@ -1,0 +1,527 @@
+[
+  {
+    "source": "Europe PMC",
+    "route": "A",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28propulsion+OR+self-diffusiophoresis+OR+self-electrophoresis+OR+hydrodynamics+OR+%22Brownian+motion%22+OR+chemotaxis+OR+confinement+OR+%22complex+fluid%22+OR+%22collective+behavior%22+OR+%22active+matter%22+OR+navigation%29%29+AND+FIRST_PDATE%3A%5B2026-11-07+TO+2026-12-07%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (propulsion OR self-diffusiophoresis OR self-electrophoresis OR hydrodynamics OR \"Brownian motion\" OR chemotaxis OR confinement OR \"complex fluid\" OR \"collective behavior\" OR \"active matter\" OR navigation)) AND FIRST_PDATE:[2026-11-07 TO 2026-12-07]",
+    "time": "2026-12-07T09:00:07.077153+08:00",
+    "completed": "2026-12-07T09:00:08.852314+08:00",
+    "count": 12,
+    "retrieved": 12,
+    "status": "success",
+    "included": 3,
+    "scope": "首次发表日期回查11-07至12-07；题名摘要检索，不代表全文/逐刊穷尽"
+  },
+  {
+    "source": "Europe PMC",
+    "route": "B",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29+AND+FIRST_PDATE%3A%5B2026-11-07+TO+2026-12-07%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (cancer OR tumor OR tumour OR neoplasm OR oncology)) AND FIRST_PDATE:[2026-11-07 TO 2026-12-07]",
+    "time": "2026-12-07T09:00:07.078151+08:00",
+    "completed": "2026-12-07T09:00:08.689669+08:00",
+    "count": 2,
+    "retrieved": 2,
+    "status": "success",
+    "included": 0,
+    "scope": "首次发表日期回查11-07至12-07；题名摘要检索，不代表全文/逐刊穷尽"
+  },
+  {
+    "source": "Europe PMC",
+    "route": "C1",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29%29+AND+FIRST_PDATE%3A%5B2026-11-07+TO+2026-12-07%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite)) AND FIRST_PDATE:[2026-11-07 TO 2026-12-07]",
+    "time": "2026-12-07T09:00:07.078151+08:00",
+    "completed": "2026-12-07T09:00:16.857990+08:00",
+    "count": 0,
+    "retrieved": 0,
+    "status": "success",
+    "included": 0,
+    "scope": "首次发表日期回查11-07至12-07；题名摘要检索，不代表全文/逐刊穷尽"
+  },
+  {
+    "source": "Europe PMC",
+    "route": "C2",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29+AND+FIRST_PDATE%3A%5B2026-11-07+TO+2026-12-07%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (cancer OR tumor OR tumour OR neoplasm OR oncology)) AND FIRST_PDATE:[2026-11-07 TO 2026-12-07]",
+    "time": "2026-12-07T09:00:07.079144+08:00",
+    "completed": "2026-12-07T09:00:10.247120+08:00",
+    "count": 65,
+    "retrieved": 65,
+    "status": "success",
+    "included": 1,
+    "scope": "首次发表日期回查11-07至12-07；题名摘要检索，不代表全文/逐刊穷尽"
+  },
+  {
+    "source": "Europe PMC",
+    "route": "C3",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29+AND+%28donor+OR+generation+OR+release+OR+detection+OR+flux+OR+sensor%29+AND+%28%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29+OR+physiological+OR+serum+OR+plasma%29%29+AND+FIRST_PDATE%3A%5B2026-11-07+TO+2026-12-07%5D&format=json&resultType=core&pageSize=1000&cursorMark=%2A",
+    "query": "TITLE_ABS:((\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (donor OR generation OR release OR detection OR flux OR sensor) AND ((cancer OR tumor OR tumour OR neoplasm OR oncology) OR physiological OR serum OR plasma)) AND FIRST_PDATE:[2026-11-07 TO 2026-12-07]",
+    "time": "2026-12-07T09:00:07.079144+08:00",
+    "completed": "2026-12-07T09:00:10.248252+08:00",
+    "count": 30,
+    "retrieved": 30,
+    "status": "success",
+    "included": 0,
+    "scope": "首次发表日期回查11-07至12-07；题名摘要检索，不代表全文/逐刊穷尽"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1021/acsami.6c19328",
+    "time": "2026-12-07T09:01:01.243881+08:00",
+    "status": 200,
+    "file": "10_1021_acsami_6c19328-cr.json",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://api.crossref.org/works/10.1021/acsami.6c19328",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1016/j.celrep.2026.118403",
+    "time": "2026-12-07T09:01:01.458103+08:00",
+    "status": 200,
+    "file": "10_1016_j_celrep_2026_118403-cr.json",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://api.crossref.org/works/10.1016/j.celrep.2026.118403",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1002/adma.75893",
+    "time": "2026-12-07T09:01:01.566791+08:00",
+    "status": 200,
+    "file": "10_1002_adma_75893-cr.json",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://api.crossref.org/works/10.1002/adma.75893",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1126/sciadv.aej7778",
+    "time": "2026-12-07T09:01:01.615968+08:00",
+    "status": 200,
+    "file": "10_1126_sciadv_aej7778-cr.json",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://api.crossref.org/works/10.1126/sciadv.aej7778",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1002/smll.76980",
+    "time": "2026-12-07T09:01:02.486087+08:00",
+    "status": 200,
+    "file": "10_1002_smll_76980-cr.json",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://api.crossref.org/works/10.1002/smll.76980",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://www.science.org/doi/10.1126/sciadv.aej7778",
+    "time": "2026-12-07T09:01:02.995664+08:00",
+    "status": 403,
+    "file": "10_1126_sciadv_aej7778-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://www.science.org/doi/10.1126/sciadv.aej7778",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://pubs.acs.org/aamick/article/doi/10.1021/acsami.6c19328/5481509/SpiroSperm-Magnetically-Controlled-Autofluorescent",
+    "time": "2026-12-07T09:01:03.323233+08:00",
+    "status": 403,
+    "file": "10_1021_acsami_6c19328-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://pubs.acs.org/aamick/article/doi/10.1021/acsami.6c19328/5481509/SpiroSperm-Magnetically-Controlled-Autofluorescent",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75893",
+    "time": "2026-12-07T09:01:04.098263+08:00",
+    "status": 403,
+    "file": "10_1002_adma_75893-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75893",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S2211124726014828",
+    "time": "2026-12-07T09:01:04.766683+08:00",
+    "status": 200,
+    "file": "10_1016_j_celrep_2026_118403-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://linkinghub.elsevier.com/retrieve/pii/S2211124726014828",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76980",
+    "time": "2026-12-07T09:01:05.288526+08:00",
+    "status": 403,
+    "file": "10_1002_smll_76980-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76980",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://www.science.org/doi/10.1126/sciadv.aej7778",
+    "time": "2026-12-07T09:01:06.504817+08:00",
+    "status": 403,
+    "file": "10_1126_sciadv_aej7778-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://www.science.org/doi/10.1126/sciadv.aej7778",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75893",
+    "time": "2026-12-07T09:01:07.203318+08:00",
+    "status": 403,
+    "file": "10_1002_adma_75893-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75893",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://pubs.acs.org/aamick/article/doi/10.1021/acsami.6c19328/5481509/SpiroSperm-Magnetically-Controlled-Autofluorescent",
+    "time": "2026-12-07T09:01:07.372874+08:00",
+    "status": 403,
+    "file": "10_1021_acsami_6c19328-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://pubs.acs.org/aamick/article/doi/10.1021/acsami.6c19328/5481509/SpiroSperm-Magnetically-Controlled-Autofluorescent",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76980",
+    "time": "2026-12-07T09:01:08.887492+08:00",
+    "status": 403,
+    "file": "10_1002_smll_76980-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76980",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://www.science.org/doi/10.1126/sciadv.aej7778",
+    "time": "2026-12-07T09:01:09.534374+08:00",
+    "status": 403,
+    "file": "10_1126_sciadv_aej7778-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://www.science.org/doi/10.1126/sciadv.aej7778",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://pubs.acs.org/aamick/article/doi/10.1021/acsami.6c19328/5481509/SpiroSperm-Magnetically-Controlled-Autofluorescent",
+    "time": "2026-12-07T09:01:10.617028+08:00",
+    "status": 403,
+    "file": "10_1021_acsami_6c19328-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://pubs.acs.org/aamick/article/doi/10.1021/acsami.6c19328/5481509/SpiroSperm-Magnetically-Controlled-Autofluorescent",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75893",
+    "time": "2026-12-07T09:01:11.298502+08:00",
+    "status": 403,
+    "file": "10_1002_adma_75893-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.75893",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76980",
+    "time": "2026-12-07T09:01:11.979538+08:00",
+    "status": 403,
+    "file": "10_1002_smll_76980-publisher.html",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://onlinelibrary.wiley.com/doi/10.1002/smll.76980",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13826977/fullTextXML",
+    "time": "2026-12-07T09:01:37.675305+08:00",
+    "status": 200,
+    "file": "10_1126_sciadv_aej7778.xml",
+    "source": "Crossref/DOI/原刊",
+    "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13826977/fullTextXML",
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "source": "neighbors-ARG2.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28arginase+NOS2+Th17+cancer+metastasis%29&format=json&resultType=core&pageSize=10",
+    "query": {
+      "query": "TITLE_ABS:(arginase NOS2 Th17 cancer metastasis)",
+      "format": "json",
+      "resultType": "core",
+      "pageSize": 10
+    },
+    "time": "2026-12-07T09:02:28.752243+08:00",
+    "status": 200,
+    "count": 2,
+    "included": "见候选决定",
+    "scope": "最近邻发现，按相关性最多取前10条；不等于全部阅读。",
+    "retrieved": 2
+  },
+  {
+    "source": "expanded-NO.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28motor+OR+robot+OR+nanomachine%29+AND+%28%22nitric+oxide%22+OR+BNN6+OR+GSNO%29%29+AND+FIRST_PDATE%3A%5B2026-11-07+TO+2026-12-07%5D&format=json&resultType=core&pageSize=10",
+    "query": {
+      "query": "TITLE_ABS:((motor OR robot OR nanomachine) AND (\"nitric oxide\" OR BNN6 OR GSNO)) AND FIRST_PDATE:[2026-11-07 TO 2026-12-07]",
+      "format": "json",
+      "resultType": "core",
+      "pageSize": 10
+    },
+    "time": "2026-12-07T09:02:28.753242+08:00",
+    "status": 200,
+    "count": 3,
+    "included": 0,
+    "scope": "3条均为神经/运动症状相关噪声，无NO推进证据。",
+    "retrieved": 3
+  },
+  {
+    "source": "neighbors-MTB.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28magnetotactic+bacteria+tumor+targeting%29&format=json&resultType=core&pageSize=10",
+    "query": {
+      "query": "TITLE_ABS:(magnetotactic bacteria tumor targeting)",
+      "format": "json",
+      "resultType": "core",
+      "pageSize": 10
+    },
+    "time": "2026-12-07T09:02:28.753242+08:00",
+    "status": 200,
+    "count": 29,
+    "included": "见候选决定",
+    "scope": "最近邻发现，按相关性最多取前10条；不等于全部阅读。",
+    "retrieved": 10
+  },
+  {
+    "source": "neighbors-sperm.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28algae+sperm+microrobot+flexible%29&format=json&resultType=core&pageSize=10",
+    "query": {
+      "query": "TITLE_ABS:(algae sperm microrobot flexible)",
+      "format": "json",
+      "resultType": "core",
+      "pageSize": 10
+    },
+    "time": "2026-12-07T09:02:28.753242+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "最近邻发现，按相关性最多取前10条；不等于全部阅读。",
+    "retrieved": 1
+  },
+  {
+    "source": "neighbors-ANT.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28urease+Janus+mucus+retention+inflammation%29&format=json&resultType=core&pageSize=10",
+    "query": {
+      "query": "TITLE_ABS:(urease Janus mucus retention inflammation)",
+      "format": "json",
+      "resultType": "core",
+      "pageSize": 10
+    },
+    "time": "2026-12-07T09:02:28.753242+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "最近邻发现，按相关性最多取前10条；不等于全部阅读。",
+    "retrieved": 1
+  },
+  {
+    "source": "oa-smll.76980.json",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1002/smll.76980",
+    "query": null,
+    "time": "2026-12-07T09:02:45.318710+08:00",
+    "status": 200,
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "source": "cites-W7241982047.json",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7241982047%2Cfrom_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-07&per-page=20",
+    "query": {
+      "filter": "cites:W7241982047,from_publication_date:2026-11-30,to_publication_date:2026-12-07",
+      "per-page": 20
+    },
+    "time": "2026-12-07T09:02:46.955124+08:00",
+    "status": 200,
+    "count": 0,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。",
+    "retrieved": 0
+  },
+  {
+    "source": "author-W7241982047.json",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5046539174%2Cfrom_publication_date%3A2026-11-07%2Cto_publication_date%3A2026-12-07&per-page=20",
+    "query": {
+      "filter": "author.id:A5046539174,from_publication_date:2026-11-07,to_publication_date:2026-12-07",
+      "per-page": 20
+    },
+    "time": "2026-12-07T09:02:48.114589+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。",
+    "retrieved": 1
+  },
+  {
+    "source": "oa-j.celrep.2026.118403.json",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.celrep.2026.118403",
+    "query": null,
+    "time": "2026-12-07T09:02:49.419769+08:00",
+    "status": 200,
+    "count": "单项请求；未统计或不适用",
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "source": "cites-W7167100165.json",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7167100165%2Cfrom_publication_date%3A2026-11-30%2Cto_publication_date%3A2026-12-07&per-page=20",
+    "query": {
+      "filter": "cites:W7167100165,from_publication_date:2026-11-30,to_publication_date:2026-12-07",
+      "per-page": 20
+    },
+    "time": "2026-12-07T09:02:50.627400+08:00",
+    "status": 200,
+    "count": 0,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。",
+    "retrieved": 0
+  },
+  {
+    "source": "author-W7167100165.json",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5020742692%2Cfrom_publication_date%3A2026-11-07%2Cto_publication_date%3A2026-12-07&per-page=20",
+    "query": {
+      "filter": "author.id:A5020742692,from_publication_date:2026-11-07,to_publication_date:2026-12-07",
+      "per-page": 20
+    },
+    "time": "2026-12-07T09:02:51.848695+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。",
+    "retrieved": 1
+  },
+  {
+    "source": "arxiv.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3Amicroswimmer+OR+all%3Amicromotor+OR+all%3A%22active+colloid%22%29+AND+submittedDate%3A%5B202611070000+TO+202612072359%5D&max_results=50&sortBy=submittedDate&sortOrder=descending",
+    "query": {
+      "search_query": "(all:microswimmer OR all:micromotor OR all:\"active colloid\") AND submittedDate:[202611070000 TO 202612072359]",
+      "max_results": 50,
+      "sortBy": "submittedDate",
+      "sortOrder": "descending"
+    },
+    "time": "2026-12-07T09:02:53.167120+08:00",
+    "status": 200,
+    "count": 7,
+    "included": 0,
+    "scope": "取得Atom XML，7条v1题名/摘要初筛；未完成全文及版本关联。",
+    "retrieved": 7
+  },
+  {
+    "source": "chemrxiv.html",
+    "url": "https://chemrxiv.org/engage/chemrxiv/search-dashboard?search=nitric+oxide",
+    "query": {
+      "search": "nitric oxide"
+    },
+    "time": "2026-12-07T09:02:59.888276+08:00",
+    "status": 403,
+    "count": "未知，访问受限",
+    "included": 0,
+    "scope": "HTTP403，不能称已检索",
+    "retrieved": 0
+  },
+  {
+    "source": "Europe PMC最近邻/版本核验",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cmet.2018.04.009&format=json&resultType=core&pageSize=5",
+    "query": "DOI:10.1016/j.cmet.2018.04.009",
+    "time": "2026-12-07T09:03:18.287908+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "source": "Europe PMC最近邻/版本核验",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41565-023-01577-y&format=json&resultType=core&pageSize=5",
+    "query": "DOI:10.1038/s41565-023-01577-y",
+    "time": "2026-12-07T09:03:18.287908+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "source": "Europe PMC最近邻/版本核验",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pone.0206456&format=json&resultType=core&pageSize=5",
+    "query": "DOI:10.1371/journal.pone.0206456",
+    "time": "2026-12-07T09:03:18.286928+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "source": "Europe PMC最近邻/版本核验",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-46407-4&format=json&resultType=core&pageSize=5",
+    "query": "DOI:10.1038/s41467-024-46407-4",
+    "time": "2026-12-07T09:03:18.286928+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "source": "Europe PMC最近邻/版本核验",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.64898%2F2026.06.04.730112&format=json&resultType=core&pageSize=5",
+    "query": "DOI:10.64898/2026.06.04.730112",
+    "time": "2026-12-07T09:03:18.287908+08:00",
+    "status": 200,
+    "count": 1,
+    "included": "见候选决定",
+    "scope": "仅所列请求；HTTP200不等同取得全文。原刊多为机器人检查/跳转页。"
+  },
+  {
+    "source": "Web search",
+    "time": "2026-12-07T08:58–09:02+08:00",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "query": [
+      "microswimmer nanomotor propulsion December 2026",
+      "\"nitric oxide\" cancer December 2026 nanomotor",
+      "\"micromotor\" \"December\" \"2026\" cancer",
+      "\"nitric oxide\" cancer \"December 2026\" donor",
+      "\"microswimmer\" \"November\" \"2026\" propulsion"
+    ],
+    "status": "发现检索成功；4个主选DOI web打开失败",
+    "count": "显示结果非精确总数",
+    "included": 0,
+    "scope": "主要返回旧工作或未来卷期，不据搜索日期确定首发；新闻仅作线索"
+  }
+]

@@ -853,5 +853,98 @@
     "status": "增量",
     "authors": "Suo J, Wang Z, Cai M, Ma Y, Chen S, Zhang S.",
     "note": "检测方法优化：α-ketoamide响应单元DPNO与4-MBN内标共接60 nm金球；以谱峰比率缓解探针量/热点差异。属于已有比率SERS/α-ketoamide策略拓展，不宜称第一次检测ONOO−。"
+  },
+  {
+    "id": "R04-01",
+    "title": "Collective Behavior of Magnetotactic Bacterial Microrobots in Biomimetic Complex Blood Vessel Structures Revealed by Quantum Magnetometry",
+    "zh": "用量子磁测量读取仿生血管中磁趋细菌的群体富集",
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "date": "2026-11-30",
+    "doi": "10.1002/smll.76980",
+    "url": "https://doi.org/10.1002/smll.76980",
+    "authors": "Guo W, Wang Y, Yao F, Jiang D, Chen X, Ge C, Wang J, Zhao C, Zeng W, Yan Y, Du G, Li S.",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "生物鞭毛/磁场控制",
+    "no_role": "无",
+    "therapy": "无（血管模型）",
+    "version": [
+      "正式发表"
+    ],
+    "status": "日期边界首次纳入",
+    "report": "0004",
+    "report_url": "reports/2026-12-07.html",
+    "note": "测量与环境耦合创新：以金刚石NV磁测读出不透明全血中的细菌群体再分布。作者将其定位为局部、时间分辨的群体检测；摘要证据不支持单菌轨迹或细胞数绝对定量。"
+  },
+  {
+    "id": "R04-02",
+    "title": "SpiroSperm: Magnetically Controlled Autofluorescent Flexible Algae-Based Sperm Microrobots and Their In Vitro Multienvironmental Adaptability",
+    "zh": "SpiroSperm：磁控柔性藻基仿精子微机器人",
+    "journal": "ACS applied materials & interfaces",
+    "date": "2026-12-04",
+    "doi": "10.1021/acsami.6c19328",
+    "url": "https://doi.org/10.1021/acsami.6c19328",
+    "authors": "Zhang M, Zhang T, Yu W, An X, Li J, Song L, Ren S, Zhang J, Tao R, Wang C, Zhang Q, Li J.",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "旋转磁场",
+    "no_role": "无",
+    "therapy": "无（递送平台）",
+    "version": [
+      "正式发表"
+    ],
+    "status": "本期增量",
+    "report": "0004",
+    "report_url": "reports/2026-12-07.html",
+    "note": "结构与制备创新：用天然藻模板构建磁性头部和柔性尾部，并保留自发荧光、可降解及海藻酸盐载药功能。磁性头/柔性鞭毛本身已有先例；新增贡献主要是模板整合与多环境适应，不能评为新推进原理。"
+  },
+  {
+    "id": "R04-03",
+    "title": "A Propulsion-to-Retention Janus Particle for Accurate Detection of Early-Stage Colonic Inflammation",
+    "zh": "从推进切换到滞留的Janus粒子用于早期结肠炎定位",
+    "journal": "Advanced materials (Deerfield Beach, Fla.)",
+    "date": "2026-12-02",
+    "doi": "10.1002/adma.75893",
+    "url": "https://doi.org/10.1002/adma.75893",
+    "authors": "Pan Z, Li X, Zhu Y, Zhang Z, Han W, Zhu Z, Liang L, Wang B, Liu H, Nie D, Zhou P, Chen H, Yu M, Gan Y.",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "脲酶催化（作者归因）",
+    "no_role": "无",
+    "therapy": "无（结肠炎诊断）",
+    "version": [
+      "正式发表"
+    ],
+    "status": "本期增量",
+    "report": "0004",
+    "report_url": "reports/2026-12-07.html",
+    "note": "结构与时序策略：一侧脲酶促进穿黏液，另一侧巯基在ROS环境交联聚集/黏附，把输运与滞留串联。作者的“推进—滞留”解释具有设计价值；摘要不能独立证明脲酶驱动的具体泳动机制或各模块贡献。"
+  },
+  {
+    "id": "R04-04",
+    "title": "Loss of arginase 2 promotes lung metastasis in immunocompetent hosts via a nitric oxide synthase 2-dependent Th17 response",
+    "zh": "ARG2缺失通过NOS2依赖Th17反应促进肺转移",
+    "journal": "Cell reports",
+    "date": "2026-12-04",
+    "doi": "10.1016/j.celrep.2026.118403",
+    "url": "https://doi.org/10.1016/j.celrep.2026.118403",
+    "authors": "Chou ST, Wang X, Yang J, Hwang Y, Wang J, Ding Y, Algood H, Rathmell JC, Edwards DN, Chen J.",
+    "tags": [
+      "NO肿瘤治疗",
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：内源NOS2/促转移情境",
+    "therapy": "机制/免疫干预",
+    "version": [
+      "正式发表（关联预印本）"
+    ],
+    "status": "版本更新，不计全新原创",
+    "report": "0004",
+    "report_url": "reports/2026-12-07.html",
+    "note": "肿瘤代谢—免疫机制研究：将肿瘤细胞ARG2缺失、NOS2上调、胞质线粒体DNA、STING–NF-κB和Th17相关转移联系起来。NOS2删除和RORγt药理干预提供因果支持；本期是6月预印本的正式发表更新，摘要不能确认新增实验。"
   }
 ]

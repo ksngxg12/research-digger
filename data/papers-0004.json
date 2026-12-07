@@ -1,0 +1,140 @@
+[
+  {
+    "doi": "10.1002/smll.76980",
+    "zh": "用量子磁测量读取仿生血管中磁趋细菌的群体富集",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "生物鞭毛/磁场控制",
+    "no_role": "无",
+    "therapy": "无（血管模型）",
+    "innovation": "测量与环境耦合创新：以金刚石NV磁测读出不透明全血中的细菌群体再分布。作者将其定位为局部、时间分辨的群体检测；摘要证据不支持单菌轨迹或细胞数绝对定量。",
+    "problem": "血液不透明使光学追踪受限。叶脉仿生微流控与光纤耦合NV探头把分叉角、灌流和磁驱动放在同一平台。能回答局部富集如何依赖环境，尚不能证明体内主动靶向或治疗收益。",
+    "results": "相同流量及磁场下，代表性几何的终点磁响应为5.74–35.00 µT，锐角分支高于直角和钝角。增大全血流量提高主通道输送却降低局部富集与流量归一化滞留；增大磁场可部分恢复。摘要未给磁场幅值、流速、菌数校准、样本量、误差和速度，不能计算BL/s或跨论文效率排名。µT是探头磁响应，不能直接等同菌数/肿瘤富集倍数。出处：原始摘要。",
+    "limits": "分析限制：磁矩分布、菌体取向和探头距离可能改变读数；这不等于作者已漏做校准。需全文核查无菌/死菌、无磁场、磁性颗粒、相同菌输入量及血细胞背景。尚无体内分布、清除或疗效证据。作者摘要未列局限。",
+    "experiment": "保持菌数与磁矩分布，旋转取向并用独立计数标定NV信号；再按几何×流量×磁场做因子设计，比较输入归一化滞留。若信号变化主要由取向导致，群体富集解释须修正。",
+    "neighbors": [
+      "10.1038/s41467-024-46407-4"
+    ],
+    "inherit": "最接近的torque-focusing工作已处理空间选择性磁驱动；本作新增不透明血管网络的局部群体读出与几何/冲刷约束，并未重复证明其小鼠肿瘤结果。",
+    "comparison": "旧作旋转场+静磁选择场，含肿瘤球和小鼠；摘要报告聚焦驱动比无驱动/全局驱动提高肿瘤积累，具体效应量未核。本作重点是血液芯片检测，没有体内肿瘤终点。",
+    "id": "R04-01",
+    "title": "Collective Behavior of Magnetotactic Bacterial Microrobots in Biomimetic Complex Blood Vessel Structures Revealed by Quantum Magnetometry",
+    "authors": "Guo W, Wang Y, Yao F, Jiang D, Chen X, Ge C, Wang J, Zhao C, Zeng W, Yan Y, Du G, Li S.",
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "date": "2026-11-30",
+    "url": "https://doi.org/10.1002/smll.76980",
+    "report": "0004",
+    "report_url": "reports/2026-12-07.html",
+    "version": "正式发表",
+    "status": "日期边界首次纳入",
+    "note": "测量与环境耦合创新：以金刚石NV磁测读出不透明全血中的细菌群体再分布。作者将其定位为局部、时间分辨的群体检测；摘要证据不支持单菌轨迹或细胞数绝对定量。",
+    "date_note": "Crossref在线日与Europe PMC一致",
+    "institution": "Key Laboratory of Optoelectronic Technology and Systems (Ministry of Education), College of Optoelectronic Engineering, Chongqing University, Chongqing, China.；College of Telecommunication and Information Engineering, Nanjing University of Posts and Telecommunications, Nanjing, China.；College of Chemistry and Chemical Engineering, Hunan University, Changsha, China.；Key Laboratory of Translational Research For Cancer Metastasis and Individualized Treatment, Chongqing University Cancer Hospital, Chongqing, China.",
+    "corresponding": "未核实，末位作者不自动等同通讯作者"
+  },
+  {
+    "doi": "10.1021/acsami.6c19328",
+    "zh": "SpiroSperm：磁控柔性藻基仿精子微机器人",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "旋转磁场",
+    "no_role": "无",
+    "therapy": "无（递送平台）",
+    "innovation": "结构与制备创新：用天然藻模板构建磁性头部和柔性尾部，并保留自发荧光、可降解及海藻酸盐载药功能。磁性头/柔性鞭毛本身已有先例；新增贡献主要是模板整合与多环境适应，不能评为新推进原理。",
+    "problem": "简易制备兼具柔性、磁控和可视化的机器人。作者报告旋转场推进、无需整体掉头的双向运动及狭窄弯曲通道、黏性介质等适应性。生物模板不等于活藻自推进；本作驱动标签为外加旋转磁场。",
+    "results": "摘要仅定性报告逆流、黏性介质、微物体操作及模拟体内空间导航；Rb1装入海藻酸盐层并展示释放。尺寸、速度、磁场频率/幅值、最大可抗流速、介质黏度、载药量、释放百分比、样本量和误差均未提供。不能把多环境演示当生理血流或肿瘤递送验证。出处：原始摘要。",
+    "limits": "分析限制：需核磁性头部力矩与尾部非互易变形关系、转频失步、背景流漂移和跟踪误差。没有肿瘤模型或主动运动独立治疗收益；降解产物安全与长期清除也未由摘要定量建立。作者摘要未列局限。",
+    "experiment": "在相同磁性头、尺寸及表面化学下比较柔性尾、固定尾和仅头部；扫描频率与黏度，PIV测流并记录鞭毛相位。另一实验固定载药量比较推进与静置进入黏液通道的通量，排除释放差异。",
+    "neighbors": [
+      "10.1371/journal.pone.0206456"
+    ],
+    "inherit": "2018年软仿精子已通过头部摆动切换平面/螺旋波；本作应按藻模板、多功能材料和复杂通道拓展评价，不能因外形仿精子就认定采用了相同波形机制。",
+    "comparison": "旧作磁头+超薄柔性尾，在1和5 Pa·s流体、较低驱动频率下，平面切换为螺旋推进平均速度分别提高2及1.2倍（摘要；具体频率未核）。本作未披露相同条件数值，不能比较优劣。",
+    "id": "R04-02",
+    "title": "SpiroSperm: Magnetically Controlled Autofluorescent Flexible Algae-Based Sperm Microrobots and Their In Vitro Multienvironmental Adaptability",
+    "authors": "Zhang M, Zhang T, Yu W, An X, Li J, Song L, Ren S, Zhang J, Tao R, Wang C, Zhang Q, Li J.",
+    "journal": "ACS applied materials & interfaces",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1021/acsami.6c19328",
+    "report": "0004",
+    "report_url": "reports/2026-12-07.html",
+    "version": "正式发表",
+    "status": "本期增量",
+    "note": "结构与制备创新：用天然藻模板构建磁性头部和柔性尾部，并保留自发荧光、可降解及海藻酸盐载药功能。磁性头/柔性鞭毛本身已有先例；新增贡献主要是模板整合与多环境适应，不能评为新推进原理。",
+    "date_note": "Crossref在线日与Europe PMC一致",
+    "institution": "Department of Electronic Engineering, Ocean University of China, Qingdao266100, China.；Department of Orthopaedics, Peking University Third Hospital, Engineering Research Center of Bone and Joint Precision Medicine, Ministry of Education, Beijing100191, China.；Department of Biomedical Engineering, City University of Hong Kong, Hong Kong SAR 999077, China.；Hong Kong Center for Cerebro-Cardiovascular Health Engineering (COCHE) , Hong Kong SAR 999077, China.；Qingdao Haier Smart Technology R&D Co., Ltd. , Qingdao266101, P.R. China.；National Engineering Research Center of Digital Home Networking , Qingdao266101, P.R.China.；Shandong Key Laboratory of Intelligent Chip and System , Qingdao266100, China.",
+    "corresponding": "未核实，末位作者不自动等同通讯作者"
+  },
+  {
+    "doi": "10.1002/adma.75893",
+    "zh": "从推进切换到滞留的Janus粒子用于早期结肠炎定位",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "脲酶催化（作者归因）",
+    "no_role": "无",
+    "therapy": "无（结肠炎诊断）",
+    "innovation": "结构与时序策略：一侧脲酶促进穿黏液，另一侧巯基在ROS环境交联聚集/黏附，把输运与滞留串联。作者的“推进—滞留”解释具有设计价值；摘要不能独立证明脲酶驱动的具体泳动机制或各模块贡献。",
+    "problem": "完整黏液屏障同时妨碍递送和病灶滞留。ANT用于口服、非吸收型炎症成像；迁移至肿瘤需先验证肿瘤黏液、尿素、ROS和选择性，不能把DSS结肠炎当结直肠癌治疗。",
+    "results": "小鼠和猪DSS结肠炎含3天DSS早期模型，NIR-II/MRI/内镜诊断AUC 0.95–0.98；人离体活检NIR-II区分炎症/非炎症黏膜AUC 0.96。摘要没有样本量、置信区间、盲法、阈值或外部验证；AUC不是肿瘤抑制率。尺寸、速度、尿素、给药剂量/频次与清除时间未披露。出处：原始摘要。",
+    "limits": "分析限制：须核脲酶阴性、活性匹配但无不对称、无巯基及非交联组，排除pH/氨、黏液改变与探针装载差异。病灶荧光增强可以来自交联滞留，不能直接归因主动运动。人离体活检不能证明口服人体定位或安全。作者摘要未列局限。",
+    "experiment": "用脲酶有/无×可交联巯基有/无2×2，匹配探针与粒径，在流动黏液模型先测穿透，再测洗脱后滞留；同步pH及氨。以肿瘤与炎症邻近黏膜比较选择性，若两者均黏附则不能称肿瘤特异。",
+    "neighbors": [
+      "10.1038/s41565-023-01577-y"
+    ],
+    "inherit": "近邻尿素马达已在膀胱癌测试局部给药和组织穿透。本作新增口服黏液屏障后的ROS交联滞留；解剖部位、燃料、给药路径和诊断/治疗终点不同。",
+    "comparison": "2024近邻为介孔硅脲酶纳米机器人、原位小鼠膀胱癌、膀胱灌注；摘要报告PET肿瘤积累约8倍、放射碘治疗肿瘤体积约减少90%。本作AUC与该富集/抑瘤数字不可排名；两篇摘要不足以审定运动独立效应。",
+    "id": "R04-03",
+    "title": "A Propulsion-to-Retention Janus Particle for Accurate Detection of Early-Stage Colonic Inflammation",
+    "authors": "Pan Z, Li X, Zhu Y, Zhang Z, Han W, Zhu Z, Liang L, Wang B, Liu H, Nie D, Zhou P, Chen H, Yu M, Gan Y.",
+    "journal": "Advanced materials (Deerfield Beach, Fla.)",
+    "date": "2026-12-02",
+    "url": "https://doi.org/10.1002/adma.75893",
+    "report": "0004",
+    "report_url": "reports/2026-12-07.html",
+    "version": "正式发表",
+    "status": "本期增量",
+    "note": "结构与时序策略：一侧脲酶促进穿黏液，另一侧巯基在ROS环境交联聚集/黏附，把输运与滞留串联。作者的“推进—滞留”解释具有设计价值；摘要不能独立证明脲酶驱动的具体泳动机制或各模块贡献。",
+    "date_note": "Crossref在线日与Europe PMC一致",
+    "institution": "School of Pharmacy, Shenyang Pharmaceutical University, Shenyang, People's Republic of China.；State Key Laboratory of Drug Research and Center of Pharmaceutics, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, People's Republic of China.；University of Chinese Academy of Sciences, Beijing, People's Republic of China.；Endoscopy Center and Endoscopy Research Institute, Zhongshan Hospital, Fudan University, Shanghai, People's Republic of China.；Shanghai Collaborative Innovation Center of Endoscopy, Shanghai, People's Republic of China.；School of Chinese Materia Medica, Nanjing University of Chinese Medicine, Nanjing, People's Republic of China.；State Key Laboratory of Chemical Biology, Molecular Imaging Center, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, People's Republic of China.；NMPA Key Laboratory for Quality Research and Evaluation of Pharmaceutical Excipients, National Institutes for Food and Drug Control, Beijing, People's Republic of China.",
+    "corresponding": "未核实，末位作者不自动等同通讯作者"
+  },
+  {
+    "doi": "10.1016/j.celrep.2026.118403",
+    "zh": "ARG2缺失通过NOS2依赖Th17反应促进肺转移",
+    "tags": [
+      "NO肿瘤治疗",
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：内源NOS2/促转移情境",
+    "therapy": "机制/免疫干预",
+    "innovation": "肿瘤代谢—免疫机制研究：将肿瘤细胞ARG2缺失、NOS2上调、胞质线粒体DNA、STING–NF-κB和Th17相关转移联系起来。NOS2删除和RORγt药理干预提供因果支持；本期是6月预印本的正式发表更新，摘要不能确认新增实验。",
+    "problem": "解释肿瘤内源代谢如何影响早期转移及免疫。NO作用是肿瘤细胞内源NOS2相关信号和促转移环境，非推进也非递送。与上期中性粒细胞Nos2抗肿瘤作用并不构成直接矛盾：细胞来源、暴露位置及模型不同。",
+    "results": "原位4T1模型CRISPR代谢筛选：ARG2缺失增强自发肺转移，但原发瘤增长及静脉注射后的肺转移灶扩增未显著改变。NOS2删除减弱免疫变化和转移；Th17共注射提高转移负担；RORγt抑制降低Th17及肺转移。正式摘要未披露NO实际浓度/通量、检测和校准、效应量、n、误差、给药剂量或观察期，不能据此推定促瘤NO阈值。出处：正式及预印本原始摘要。",
+    "limits": "分析限制：遗传NOS2依赖不等于已隔离NO全部作用；需核酶活恢复、NO清除和暴露时序。STING激活不能默认抗瘤；该模型的免疫链路不能泛化所有癌种。未审正文/SI，不能判断转移早期具体步骤或试剂选择性是否已充分控制。作者摘要未列局限。",
+    "experiment": "在ARG2缺失背景比较NOS2野生型恢复与催化失活恢复，加入NO清除并独立定量NO；同步胞质mtDNA/STING和Th17趋化。再以肿瘤细胞与髓系细胞特异Nos2操纵比较，避免用全身供体替代细胞来源。",
+    "neighbors": [
+      "10.64898/2026.06.04.730112",
+      "10.1016/j.cmet.2018.04.009"
+    ],
+    "inherit": "同题同作者6月8日预印本与正式摘要的核心链路一致，标记同一研究、未经同行评审旧版本，不重复计数；2018肾癌工作说明ARG2抑瘤也可经PLP/多胺机制，不能一律归因NO。",
+    "comparison": "6月预印本（未经同行评审、所取元数据未给可核版本号）报告免疫完整/RAG1缺失差异及NOS2救援，正式摘要核心一致，未做全文版本差分；2018 ccRCC近邻通过代谢/基因组/转录组关联ARG2降低与PLP保留及避免多胺毒性，癌种和终点不同，不能当Th17机制重复。",
+    "id": "R04-04",
+    "title": "Loss of arginase 2 promotes lung metastasis in immunocompetent hosts via a nitric oxide synthase 2-dependent Th17 response",
+    "authors": "Chou ST, Wang X, Yang J, Hwang Y, Wang J, Ding Y, Algood H, Rathmell JC, Edwards DN, Chen J.",
+    "journal": "Cell reports",
+    "date": "2026-12-04",
+    "url": "https://doi.org/10.1016/j.celrep.2026.118403",
+    "report": "0004",
+    "report_url": "reports/2026-12-07.html",
+    "version": "正式发表（关联预印本）",
+    "status": "版本更新，不计全新原创",
+    "note": "肿瘤代谢—免疫机制研究：将肿瘤细胞ARG2缺失、NOS2上调、胞质线粒体DNA、STING–NF-κB和Th17相关转移联系起来。NOS2删除和RORγt药理干预提供因果支持；本期是6月预印本的正式发表更新，摘要不能确认新增实验。",
+    "date_note": "Europe PMC电子日12-04；Crossref仅12月，无精确在线日；预印本元数据首次日06-08。",
+    "institution": "Program in Cancer Biology, Vanderbilt University, Nashville, TN, USA.；Department of Medicine, Division of Rheumatology and Immunology, Vanderbilt University Medical Center, Nashville, TN, USA; Department of Biochemistry and Molecular Biology, University of Kansas Medical Center, Kansas City, KS, USA.；Center for Quantitative Sciences, Vanderbilt University Medical Center, Nashville, TN, USA; Department of Biostatistics, Vanderbilt University Medical Center, Nashville, TN, USA.；Department of Medicine, Division of Rheumatology and Immunology, Vanderbilt University Medical Center, Nashville, TN, USA.；Department of Computer Science, Vanderbilt University, Nashville, TN, USA.；Department of Pathology, Microbiology, and Immunology, Vanderbilt University Medical Center, Nashville, TN, USA.；Department of Pathology, Microbiology, and Immunology, Vanderbilt University Medical Center, Nashville, TN, USA; Department of Medicine, Division of Infectious Disease, Vanderbilt University Medical Center, Nashville, TN, USA; Vanderbilt Center for Immunobiology, Vanderbilt University Medical Center, Nashville, TN, USA; Vanderbilt Institute for Infection, Immunology, and Inflammation, Nashville, TN, USA; Veterans Affairs Medical Center, Tennessee Valley Healthcare System, Nashville, TN, USA.；Department of Pathology, Microbiology, and Immunology, Vanderbilt University Medical Center, Nashville, TN, USA; Vanderbilt-Ingram Cancer Center, Nashville, TN, USA; Vanderbilt Center for Immunobiology, Vanderbilt University Medical Center, Nashville, TN, USA; Ben May Department for Cancer Research, University of Chicago, Chicago, IL, USA; Vanderbilt Institute for Infection, Immunology, and Inflammation, Nashville, TN, USA.；Department of Medicine, Division of Rheumatology and Immunology, Vanderbilt University Medical Center, Nashville, TN, USA; Vanderbilt-Ingram Cancer Center, Nashville, TN, USA.；Program in Cancer Biology, Vanderbilt University, Nashville, TN, USA; Department of Medicine, Division of Rheumatology and Immunology, Vanderbilt University Medical Center, Nashville, TN, USA; Vanderbilt-Ingram Cancer Center, Nashville, TN, USA; Vanderbilt Institute for Infection, Immunology, and Inflammation, Nashville, TN, USA; Department of Cell and Developmental Biology, Vanderbilt University, Nashville, TN, USA; Veterans Affairs Medical Center, Tennessee Valley Healthcare System, Nashville, TN, USA. Electronic address: jin.chen@vumc.org.",
+    "corresponding": "Jin Chen（元数据Electronic address）"
+  }
+]
