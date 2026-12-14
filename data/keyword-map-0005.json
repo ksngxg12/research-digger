@@ -1,0 +1,54 @@
+{
+  "created_at": "2026-12-14T01:03:10.819767+00:00",
+  "increment_start": "2026-12-07T09:07:08.171919+08:00",
+  "backfill_start": "2026-11-14",
+  "end_date": "2026-12-14",
+  "routes": {
+    "A": {
+      "question": "运动因果与环境",
+      "query": "(micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (propulsion OR self-diffusiophoresis OR self-electrophoresis OR hydrodynamics OR \"Brownian motion\" OR chemotaxis OR confinement OR \"complex fluid\" OR \"collective behavior\" OR \"active matter\" OR navigation)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    },
+    "B": {
+      "question": "肿瘤运动独立收益",
+      "query": "(micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (cancer OR tumor OR tumour OR neoplasm OR oncology)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    },
+    "C1": {
+      "question": "NO推进/递送，不限肿瘤",
+      "query": "(micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    },
+    "C2": {
+      "question": "NO肿瘤剂量与机制，不限马达",
+      "query": "(\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (cancer OR tumor OR tumour OR neoplasm OR oncology)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    },
+    "C3": {
+      "question": "供体、生成、释放和检测",
+      "query": "(\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (donor OR generation OR release OR detection OR flux OR sensor) AND ((cancer OR tumor OR tumour OR neoplasm OR oncology) OR physiological OR serum OR plasma)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    }
+  },
+  "reason": "延续五路线；增加nanorobot/nanobot/NOS2/RSNO/ONOO相关术语；TITLE_ABS降低参考文献噪声；代谢底物L-arginine命中后必须验证NO角色。"
+}

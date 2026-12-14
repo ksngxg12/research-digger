@@ -946,5 +946,123 @@
     "report": "0004",
     "report_url": "reports/2026-12-07.html",
     "note": "肿瘤代谢—免疫机制研究：将肿瘤细胞ARG2缺失、NOS2上调、胞质线粒体DNA、STING–NF-κB和Th17相关转移联系起来。NOS2删除和RORγt药理干预提供因果支持；本期是6月预印本的正式发表更新，摘要不能确认新增实验。"
+  },
+  {
+    "id": "R05-01",
+    "title": "Upstream swimming and dynamic modes of ellipsoidal squirmers in Poiseuille flow",
+    "zh": "圆管泊肃叶流中椭球游动体的逆流模式",
+    "journal": "Journal of Fluid Mechanics",
+    "date": "2026-12-02",
+    "doi": "10.1017/jfm.2026.12310",
+    "url": "https://doi.org/10.1017/jfm.2026.12310",
+    "authors": "YuXiang Ying; Tongxiao Jiang; Geng Guan; Jingru Quan; Xiaoke Ku; Jianzhong Lin",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "理论滑移边界（squirmer）",
+    "no_role": "无",
+    "therapy": "无（流体理论）",
+    "status": "补充发现：12-02首发",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "理论与环境拓展：三维格子Boltzmann模拟将椭球长宽比、推进强度α和推进类型β放在圆管流中研究。贡献是形状—剪切—曲率耦合，并非发现全新推进原理。",
+    "version": [
+      "正式发表"
+    ]
+  },
+  {
+    "id": "R05-02",
+    "title": "Hierarchically Responsive\nNanorobot Swarm for Active\nTargeting Therapy of Bladder Cancer",
+    "zh": "分级响应纳米机器人群用于膀胱癌靶向治疗",
+    "journal": "ACS Nano",
+    "date": "2026-12-10",
+    "doi": "10.1021/acsnano.6c10870",
+    "url": "https://doi.org/10.1021/acsnano.6c10870",
+    "authors": "Bai S, Duan X, He Z, Peng Z, Chen T, Ma X, Gao C, Wu A.",
+    "tags": [
+      "马达肿瘤治疗"
+    ],
+    "drive": "脲酶催化（作者归因）",
+    "no_role": "无",
+    "therapy": "化疗（吉西他滨）",
+    "status": "本期增量",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "策略整合：Janus金/介孔有机硅表面组合脲酶、DNase与neurotensin，再用GSH响应释放吉西他滨。新增点是输运、DNA响应、受体识别及胞内释放的分级安排；不能仅凭组合称新推进机制。",
+    "version": [
+      "正式发表"
+    ]
+  },
+  {
+    "id": "R05-03",
+    "title": "Ultrasound-propelled microrobots for therapeutic gas delivery and gas–sonodynamic therapy",
+    "zh": "超声推进微机器人递送治疗气体并实施气体—声动力治疗",
+    "journal": "Nature Communications",
+    "date": "2026-12-09",
+    "doi": "10.1038/s41467-026-80084-9",
+    "url": "https://doi.org/10.1038/s41467-026-80084-9",
+    "authors": "Hong Han; Xiaotian Ma; Jounghyun Yoo; Songsong Tang; Hung Dong Truong; Peter Serles; Kaiyu Zhao; Ernesto Criado-Hidalgo; Daniel D. Tang; Young-Jun Kim; Chen Gong; Jin Qu; Jiahong Li; Camilla Fezzi; Junhang Zhang; Claire L. Hays; Rachel J. Reyes Segura; Zhiyang Jin; Ann Liu; Mikhail G. Shapiro; Julia R. Greer; Qifa Zhou; Wei Gao",
+    "tags": [
+      "基础研究",
+      "马达肿瘤治疗",
+      "NO肿瘤治疗"
+    ],
+    "drive": "超声微泡推进/磁导航",
+    "no_role": "NO递送与联合治疗（非NO推进）",
+    "therapy": "气体/声动力联合",
+    "status": "本期增量",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "在既有声学水凝胶腔内微泡平台上，把同一气泡扩为推进器、超声显影与O2/H2储库；另负载Rose Bengal和BNN6。新增是气体储存—外场释放的功能耦合，NO并非已证实推进燃料。",
+    "version": [
+      "正式发表（同行评审接受稿，尚待最终版）"
+    ]
+  },
+  {
+    "id": "R05-04",
+    "title": "Electrochemical in situ real-time detection of nitric oxide at Cu porphyrazine modified microsensors",
+    "zh": "Cu卟啉嗪修饰微电极原位实时检测NO",
+    "journal": "Nitric Oxide",
+    "date": "2026-12-11",
+    "doi": "10.1016/j.niox.2026.12.002",
+    "url": "https://doi.org/10.1016/j.niox.2026.12.002",
+    "authors": "Ribeiro LMA, Saraiva DPM, Silva HN, Toyama MM, Toma SH, Nakamura M, Hennemann BL, Araki K, Toma HE, Bertotti M.",
+    "tags": [
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：定量检测技术",
+    "therapy": "无（检测技术）",
+    "status": "本期增量",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "检测材料与界面改进：四钌化铜四吡啶基卟啉嗪多层复合物配Nafion，改善电荷转移并抑制阴离子干扰。不是首次电化学测NO；迁移价值在局部实时读出。",
+    "version": [
+      "正式发表"
+    ]
+  },
+  {
+    "id": "R05-05",
+    "title": "Protein Thiols Promote Direct Assembly of Dinitrosyl Iron Complexes from Fe(II) and NO",
+    "zh": "蛋白巯基促进Fe(II)与NO直接组装DNIC",
+    "journal": "Inorganic Chemistry",
+    "date": "2026-12-08",
+    "doi": "10.1021/acs.inorgchem.6c04675",
+    "url": "https://doi.org/10.1021/acs.inorgchem.6c04675",
+    "authors": "M Medeiros N, M V F Pinho A, N Dos Prazeres J, Truzzi DR.",
+    "tags": [
+      "NO化学/生物学",
+      "NO肿瘤治疗"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：蛋白捕获/化学去向",
+    "therapy": "无（机制/迁移分析）",
+    "status": "本期增量",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "机制拓展：从低分子巯基转向蛋白，证明蛋白巯基参与初始DNIC组装而非仅稳定预形成复合物。NO在此为铁亚硝酰代谢物来源，无肿瘤疗效或推进证据。",
+    "version": [
+      "正式发表"
+    ]
   }
 ]

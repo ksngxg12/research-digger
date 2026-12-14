@@ -1,0 +1,214 @@
+[
+  {
+    "doi": "10.1017/jfm.2026.12310",
+    "zh": "圆管泊肃叶流中椭球游动体的逆流模式",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "理论滑移边界（squirmer）",
+    "no_role": "无",
+    "therapy": "无（流体理论）",
+    "status": "补充发现：12-02首发",
+    "access": "原始摘要及出版元数据；正文/SI未取得",
+    "innovation": "理论与环境拓展：三维格子Boltzmann模拟将椭球长宽比、推进强度α和推进类型β放在圆管流中研究。贡献是形状—剪切—曲率耦合，并非发现全新推进原理。",
+    "problem": "稳定逆流为何取决于形状和壁面？细长体降低稳定逆流所需临界推进强度；圆管中pusher仍可发生螺旋反转，说明方管角点不是反转的必要条件。无肿瘤实验。",
+    "results": "摘要报告逆流速度随α增加、随β增加而下降；puller(β>0)较neutral(β=0)速度略低却能耗更低、流体效率更高。未提供α/β范围、长宽比、Re、速度单位、网格收敛与误差，不能给实验速度或按效率排名。出处：原始摘要。",
+    "limits": "作者摘要未列局限。分析：理想滑移边界不自动代表具体化学马达，需核壁面分辨率、有限惯性和流量定义。结论只能用于所模拟几何与参数，不能推定真实血管逆流。",
+    "experiment": "分析推断：固定功率与尺寸比较长宽比×β，复现网格收敛后加入热噪声；若逆流阈值排序对噪声不稳健，向纳米尺度迁移需修正。",
+    "inherit": "继承剪切与壁面相互作用决定轨迹的框架，新增有限长宽比与圆管曲率的系统耦合。",
+    "neighbors": [
+      {
+        "doi": "10.1103/PhysRevLett.108.218104",
+        "title": "Nonlinear Dynamics of a Microswimmer in Poiseuille Flow (2012)",
+        "system": "球形游动体、圆管泊肃叶流；偶极近似及MPCD",
+        "result": "已出现swinging/tumbling及pusher/puller稳定轨迹；本期椭球与LBM参数不同，不比较速度数值",
+        "evidence": "旧作原始预印本摘要；正式DOI检索交叉核对"
+      }
+    ],
+    "id": "R05-01",
+    "title": "Upstream swimming and dynamic modes of ellipsoidal squirmers in Poiseuille flow",
+    "date": "2026-12-02",
+    "journal": "Journal of Fluid Mechanics",
+    "authors": "YuXiang Ying; Tongxiao Jiang; Geng Guan; Jingru Quan; Xiaoke Ku; Jianzhong Lin",
+    "institution": "Zhejiang University；Ningbo University",
+    "corresponding": "未核实；不以末位作者自动代替",
+    "url": "https://doi.org/10.1017/jfm.2026.12310",
+    "version": "正式发表",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "理论与环境拓展：三维格子Boltzmann模拟将椭球长宽比、推进强度α和推进类型β放在圆管流中研究。贡献是形状—剪切—曲率耦合，并非发现全新推进原理。"
+  },
+  {
+    "doi": "10.1021/acsnano.6c10870",
+    "zh": "分级响应纳米机器人群用于膀胱癌靶向治疗",
+    "tags": [
+      "马达肿瘤治疗"
+    ],
+    "drive": "脲酶催化（作者归因）",
+    "no_role": "无",
+    "therapy": "化疗（吉西他滨）",
+    "status": "本期增量",
+    "access": "仅原始摘要/元数据；全文/SI未取得",
+    "innovation": "策略整合：Janus金/介孔有机硅表面组合脲酶、DNase与neurotensin，再用GSH响应释放吉西他滨。新增点是输运、DNA响应、受体识别及胞内释放的分级安排；不能仅凭组合称新推进机制。",
+    "problem": "膀胱腔内药物接触、渗透与细胞摄取需连续完成。作者报告尿素催化运动、动态群集、向富DNA区域迁移及配体促进黏附。主动运动的独立治疗贡献尚不能由摘要确认；DNase降解/黏度改变也须排查。",
+    "results": "摘要：原位小鼠膀胱癌模型抑瘤率92.88%，载荷吉西他滨、膀胱内给药。摘要未给抑瘤率参照组/计算式、n、误差、给药剂量/频率、观察期、粒径、速度、尿素浓度、趋化指数或长期清除。不能把此率当运动增益。",
+    "limits": "作者摘要未列局限。分析待核：DNase响应是否排除底物降解引起的扩散/对流；不同组酶活、药量、表面电性及释放是否匹配；群集和富集不能代替体内轨迹。",
+    "experiment": "分析推断：相同药量/释放与配体密度下做活性/失活脲酶×活性/失活DNase 2×2，加反转DNA梯度与PIV；先测方向漂移与穿透，再测肿瘤终点。",
+    "inherit": "继承尿素驱动膀胱递送，新增DNA响应导航与配体/GSH释放；近邻载荷不同，需按机制与对照比较。",
+    "neighbors": [
+      {
+        "doi": "10.1038/s41565-023-01577-y",
+        "title": "Urease-powered nanobots for radionuclide bladder cancer therapy (2024)",
+        "system": "脲酶膀胱癌局部递送；载荷为放射性核素",
+        "result": "同属尿素燃料/膀胱场景，载荷与疗法不同，不把抑瘤率跨论文排名",
+        "evidence": "既有正式历史摘要证据＋本期Crossref参考列表；本期原刊打开失败"
+      }
+    ],
+    "id": "R05-02",
+    "title": "Hierarchically Responsive\nNanorobot Swarm for Active\nTargeting Therapy of Bladder Cancer",
+    "date": "2026-12-10",
+    "journal": "ACS Nano",
+    "authors": "Bai S, Duan X, He Z, Peng Z, Chen T, Ma X, Gao C, Wu A.",
+    "institution": "Ningbo Key Laboratory of Biomedical Imaging Probe Materials and Technology, Zhejiang International Cooperation Base of Biomedical Materials Technology and Application, Zhejiang Engineering Research Center for Biomedical Materials at Ningbo Cixi Institute of Biomedical Engineering, Laboratory of Advanced Theranostic Materials and Technology, Ningbo Institute of Materials Technology and Engineering, Chinese Academy of Sciences, Ningbo315201, China.；University of Chinese Academy of Sciences, Beijing100049, China.",
+    "corresponding": "未核实；不以末位作者自动代替",
+    "url": "https://doi.org/10.1021/acsnano.6c10870",
+    "version": "正式发表",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "策略整合：Janus金/介孔有机硅表面组合脲酶、DNase与neurotensin，再用GSH响应释放吉西他滨。新增点是输运、DNA响应、受体识别及胞内释放的分级安排；不能仅凭组合称新推进机制。"
+  },
+  {
+    "doi": "10.1038/s41467-026-80084-9",
+    "zh": "超声推进微机器人递送治疗气体并实施气体—声动力治疗",
+    "tags": [
+      "基础研究",
+      "马达肿瘤治疗",
+      "NO肿瘤治疗"
+    ],
+    "drive": "超声微泡推进/磁导航",
+    "no_role": "NO递送与联合治疗（非NO推进）",
+    "therapy": "气体/声动力联合",
+    "status": "本期增量",
+    "access": "接受稿全文PDF（16页）及SI在线图注部分；SI图像/视频和源数据未全面审阅",
+    "innovation": "在既有声学水凝胶腔内微泡平台上，把同一气泡扩为推进器、超声显影与O2/H2储库；另负载Rose Bengal和BNN6。新增是气体储存—外场释放的功能耦合，NO并非已证实推进燃料。",
+    "problem": "气体易扩散、局部暴露难控制。用低/高声学区间安排运动与释气，磁场控制方向。体内研究是雌鼠原位MB49膀胱癌局部给药；H2递送与O2+NO肿瘤方案须区分。",
+    "results": "全文Fig.1–2/Methods：外径约30 µm、腔约14 µm；470 kHz、140 kPa峰峰值约2700 µm/s（90体长/s，补图6每条件n=20）。此运动条件不等同治疗声场。Fig.3：Griess在所测声压中300 kPa信号最高；测NO使用90 µl PBS+10 µl 0.5 mM H2O2，体积混合后不能仍称0.5 mM。该读数为间接产物，不是局部游离NO浓度；DAF-FM是细胞相关信号，DHR也不独立定量ONOO−。Methods/Fig.4：每鼠100 µl/2000个，n=5/组，Day0/2/4/6膀胱内给药；治疗480 kHz、1000 kPa峰峰值、20%占空、PRF1 kHz、5 min，Day15终点。NO绝对通量和单机器人BNN6实载量未在本次提取中确证，不补数。",
+    "limits": "作者明认：现分组不能独立确定O2负载及超声本身贡献；需规模化、声学标定、局部暴露、重复剂量与清除研究。分析：ROS-only/NO-only组成及气体负载不同，不足以隔离主动运动效应；需等化学暴露的运动关闭组。8周残余投影面积下降是结构退化证据，不等同全身清除质量平衡。",
+    "experiment": "分析推断：用相同气体、BNN6、RB和释放曲线的可动/固定机器人，外加US-only及空气/O2对照；电极+探针正交测NO，记录细胞死亡与局部暴露。固定方式若改变声场，应先标定。",
+    "inherit": "双线：继承2024声学马达，新增O2/H2储存释放；与本期无马达NO电极比较，可把间接Griess/DAF读数连接到局部电化学测量，但在超声场中仍须抗伪影标定。",
+    "neighbors": [
+      {
+        "doi": "10.1126/scirobotics.adp3593",
+        "title": "Imaging-guided bioresorbable acoustic hydrogel microrobots (2024)",
+        "system": "同组腔内微泡/声学水凝胶平台；原文参考58",
+        "result": "本期全文回述旧作双孔90°速度2043±280 µm/s，不能写成本期新测结果；旧作实验条件未独立复核",
+        "evidence": "本期全文引用及原组PDF搜索片段；旧全文未审"
+      },
+      {
+        "doi": "10.1016/j.niox.2026.12.002",
+        "title": "Electrochemical in situ real-time detection of nitric oxide at Cu porphyrazine modified microsensors (2026)",
+        "system": "无马达、Nafion/配合物微电极，作为同期技术近邻",
+        "result": "LOD 1 nM不代表在声场/肿瘤中已验证；不能用传感器能力补填本作实际NO值",
+        "evidence": "原始摘要；同期独立研究，不计旧工作"
+      }
+    ],
+    "id": "R05-03",
+    "title": "Ultrasound-propelled microrobots for therapeutic gas delivery and gas–sonodynamic therapy",
+    "date": "2026-12-09",
+    "journal": "Nature Communications",
+    "authors": "Hong Han; Xiaotian Ma; Jounghyun Yoo; Songsong Tang; Hung Dong Truong; Peter Serles; Kaiyu Zhao; Ernesto Criado-Hidalgo; Daniel D. Tang; Young-Jun Kim; Chen Gong; Jin Qu; Jiahong Li; Camilla Fezzi; Junhang Zhang; Claire L. Hays; Rachel J. Reyes Segura; Zhiyang Jin; Ann Liu; Mikhail G. Shapiro; Julia R. Greer; Qifa Zhou; Wei Gao",
+    "institution": "California Institute of Technology；University of Southern California；HHMI",
+    "corresponding": "Wei Gao（原刊核实）",
+    "url": "https://doi.org/10.1038/s41467-026-80084-9",
+    "version": "正式发表（同行评审接受稿，尚待最终版）",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "在既有声学水凝胶腔内微泡平台上，把同一气泡扩为推进器、超声显影与O2/H2储库；另负载Rose Bengal和BNN6。新增是气体储存—外场释放的功能耦合，NO并非已证实推进燃料。"
+  },
+  {
+    "doi": "10.1016/j.niox.2026.12.002",
+    "zh": "Cu卟啉嗪修饰微电极原位实时检测NO",
+    "tags": [
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：定量检测技术",
+    "therapy": "无（检测技术）",
+    "status": "本期增量",
+    "access": "原始摘要/元数据；全文/SI未取得",
+    "innovation": "检测材料与界面改进：四钌化铜四吡啶基卟啉嗪多层复合物配Nafion，改善电荷转移并抑制阴离子干扰。不是首次电化学测NO；迁移价值在局部实时读出。",
+    "problem": "NO快速氧化和电活性干扰妨碍定量。SECM在铜基底亚硝酸盐电还原过程中检测原位生成NO。未在肿瘤或马达上证明；需验证蛋白吸附、ROS/RNS、超声与外场伪影。",
+    "results": "摘要：线性范围0.005–29 µmol/L，LOD 1 nmol/L。LOD低于最低线性点5 nM，不等同1 nM已可准确量化。未给电位、校准标准制备、响应时间、空间分辨、n、误差或长期漂移；不能称已测组织NO通量。",
+    "limits": "作者摘要未列局限。分析：Nafion对阴离子屏蔽不代表排除所有中性干扰；铜底物体系可能不代表肿瘤介质。电流到浓度及通量需分别校准和传质模型。",
+    "experiment": "分析推断：在PBS/含蛋白培养基和声场开关下，对标准NO作加标回收、响应时间及漂移测试，再与化学发光或独立电极交叉；固定马达距离扫描时核查电极耗NO扰动。",
+    "inherit": "与已有活细胞芯片电化学NO测量同属原位检测；本作配合物/Nafion界面创新，不能因LOD单值就认定优于细胞验证平台。",
+    "neighbors": [
+      {
+        "doi": "10.3390/nano15060417",
+        "title": "On-Chip Electrochemical Sensor Based on 3D Graphene Assembly Decorated Ultrafine RuCu Alloy Nanocatalyst for In Situ Detection of NO in Living Cells (2025)",
+        "system": "3D石墨烯/RuCu、微流控芯片、活细胞NO",
+        "result": "旧作已有活细胞原位检测；本期Cu基底NO示范不自动获得相同生物有效性；条件不一致不排名",
+        "evidence": "原刊摘要/页面；本次未逐图复核"
+      }
+    ],
+    "id": "R05-04",
+    "title": "Electrochemical in situ real-time detection of nitric oxide at Cu porphyrazine modified microsensors",
+    "date": "2026-12-11",
+    "journal": "Nitric Oxide",
+    "authors": "Ribeiro LMA, Saraiva DPM, Silva HN, Toyama MM, Toma SH, Nakamura M, Hennemann BL, Araki K, Toma HE, Bertotti M.",
+    "institution": "Department of Fundamental Chemistry, Institute of Chemistry, University of São Paulo, Av. Prof. Lineu Prestes 748, São Paulo, SP, 05508-000, Brazil. Electronic address: leomaribeiro01@gmail.com.；Department of Fundamental Chemistry, Institute of Chemistry, University of São Paulo, Av. Prof. Lineu Prestes 748, São Paulo, SP, 05508-000, Brazil.；Department of Fundamental Chemistry, Institute of Chemistry, University of São Paulo, Av. Prof. Lineu Prestes 748, São Paulo, SP, 05508-000, Brazil; Research Center - Engines and Vehicles Division, Mauá Institute of Technology, Praça Mauá 1, São Caetano do Sul, SP, 09580-900, Brazil.",
+    "corresponding": "Leonardo M. A. Ribeiro（元数据Electronic address，未核全文标记）",
+    "url": "https://doi.org/10.1016/j.niox.2026.12.002",
+    "version": "正式发表",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "检测材料与界面改进：四钌化铜四吡啶基卟啉嗪多层复合物配Nafion，改善电荷转移并抑制阴离子干扰。不是首次电化学测NO；迁移价值在局部实时读出。"
+  },
+  {
+    "doi": "10.1021/acs.inorgchem.6c04675",
+    "zh": "蛋白巯基促进Fe(II)与NO直接组装DNIC",
+    "tags": [
+      "NO化学/生物学",
+      "NO肿瘤治疗"
+    ],
+    "drive": "无马达",
+    "no_role": "NO相邻：蛋白捕获/化学去向",
+    "therapy": "无（机制/迁移分析）",
+    "status": "本期增量",
+    "access": "原始摘要/元数据；全文/SI未取得",
+    "innovation": "机制拓展：从低分子巯基转向蛋白，证明蛋白巯基参与初始DNIC组装而非仅稳定预形成复合物。NO在此为铁亚硝酰代谢物来源，无肿瘤疗效或推进证据。",
+    "problem": "蛋白构型如何影响NO/Fe去向？以BSA和酵母Trx1对照GSH，用UV-vis、EPR和巯基氧化态联合研究。可迁移到含铁材料/蛋白冠NO暴露研究，前提是可利用Fe(II)、蛋白还原状态及NO供给条件相近。",
+    "results": "摘要：pH7.4，两种蛋白均促进蛋白结合DNIC形成且快于GSH；速率与巯基酸性相关，并伴随蛋白巯基氧化，支持thiyl自由基路径。未给速率常数、蛋白/Fe/NO浓度、NO通量、n、误差与温度，不外推肿瘤阈值。",
+    "limits": "作者摘要未列局限。分析：EPR可见DNIC不直接给游离NO浓度，也须核EPR静默物种与计量回收；巯基氧化关联不足以单独证明自由基为唯一通路。没有细胞/肿瘤因果验证。",
+    "experiment": "分析推断：比较野生型/巯基封闭或突变蛋白，匹配pH与Fe(II)，同时测NO电极、EPR和游离巯基质量平衡；再在材料蛋白冠中重复，检验DNIC形成是否改变治疗而非只改变探针信号。",
+    "inherit": "继承低分子巯基组装动力学；新增蛋白自身促进初始组装。肿瘤内DNIC也可能缓冲氧化压力，不能将更多DNIC等同更强杀伤。",
+    "neighbors": [
+      {
+        "doi": "10.1021/acs.inorgchem.9b02338",
+        "title": "Dynamics of Dinitrosyl Iron Complex (DNIC) Formation with Low Molecular Weight Thiols (2019)",
+        "system": "低分子巯基组装动力学；本期参考3",
+        "result": "本期新增蛋白与GSH直接比较；旧作速率和条件未取得，不编造倍率",
+        "evidence": "Crossref原始参考列表＋原刊目录；正文未审"
+      },
+      {
+        "doi": "10.1016/j.niox.2018.03.003",
+        "title": "Nitric Oxide Reduces Oxidative Stress in Cancer Cells by Forming Dinitrosyliron Complexes (2018)",
+        "system": "癌细胞NO/DNIC与氧化压力；本期参考10",
+        "result": "仅用于提示可能保护性情境；本次未取得摘要/正文，不能反推具体剂量及本作效应",
+        "evidence": "原始参考列表题名/DOI；证据不足明确保留"
+      }
+    ],
+    "id": "R05-05",
+    "title": "Protein Thiols Promote Direct Assembly of Dinitrosyl Iron Complexes from Fe(II) and NO",
+    "date": "2026-12-08",
+    "journal": "Inorganic Chemistry",
+    "authors": "M Medeiros N, M V F Pinho A, N Dos Prazeres J, Truzzi DR.",
+    "institution": "Departamento de Bioquímica, Instituto de Química de São Paulo, Universidade de São Paulo, Caixa Postal 26077, CEP 05513-970São Paulo, SP, Brasil.",
+    "corresponding": "未核实；不以末位作者自动代替",
+    "url": "https://doi.org/10.1021/acs.inorgchem.6c04675",
+    "version": "正式发表",
+    "report": "0005",
+    "report_url": "reports/2026-12-14.html",
+    "note": "机制拓展：从低分子巯基转向蛋白，证明蛋白巯基参与初始DNIC组装而非仅稳定预形成复合物。NO在此为铁亚硝酰代谢物来源，无肿瘤疗效或推进证据。"
+  }
+]

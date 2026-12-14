@@ -1,0 +1,307 @@
+[
+  {
+    "route": "A",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28propulsion+OR+self-diffusiophoresis+OR+self-electrophoresis+OR+hydrodynamics+OR+%22Brownian+motion%22+OR+chemotaxis+OR+confinement+OR+%22complex+fluid%22+OR+%22collective+behavior%22+OR+%22active+matter%22+OR+navigation%29%29+AND+FIRST_PDATE%3A%5B2026-11-14+TO+2026-12-14%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (propulsion OR self-diffusiophoresis OR self-electrophoresis OR hydrodynamics OR \"Brownian motion\" OR chemotaxis OR confinement OR \"complex fluid\" OR \"collective behavior\" OR \"active matter\" OR navigation)) AND FIRST_PDATE:[2026-11-14 TO 2026-12-14]",
+    "time": "2026-12-14T01:03:10.823767+00:00",
+    "count": 11,
+    "status": "success",
+    "included": 1,
+    "scope": "FIRST_PDATE 11-14至12-14；TITLE_ABS；取回全部返回记录，题名初筛，非全文筛查"
+  },
+  {
+    "route": "B",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29+AND+FIRST_PDATE%3A%5B2026-11-14+TO+2026-12-14%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (cancer OR tumor OR tumour OR neoplasm OR oncology)) AND FIRST_PDATE:[2026-11-14 TO 2026-12-14]",
+    "time": "2026-12-14T01:03:10.825286+00:00",
+    "count": 3,
+    "status": "success",
+    "included": 1,
+    "scope": "FIRST_PDATE 11-14至12-14；TITLE_ABS；取回全部返回记录，题名初筛，非全文筛查"
+  },
+  {
+    "route": "C1",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29%29+AND+FIRST_PDATE%3A%5B2026-11-14+TO+2026-12-14%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite)) AND FIRST_PDATE:[2026-11-14 TO 2026-12-14]",
+    "time": "2026-12-14T01:03:10.826305+00:00",
+    "count": 0,
+    "status": "success",
+    "included": 0,
+    "scope": "FIRST_PDATE 11-14至12-14；TITLE_ABS；取回全部返回记录，题名初筛，非全文筛查"
+  },
+  {
+    "route": "C2",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29+AND+FIRST_PDATE%3A%5B2026-11-14+TO+2026-12-14%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (cancer OR tumor OR tumour OR neoplasm OR oncology)) AND FIRST_PDATE:[2026-11-14 TO 2026-12-14]",
+    "time": "2026-12-14T01:03:10.828290+00:00",
+    "count": 75,
+    "status": "success",
+    "included": 0,
+    "scope": "FIRST_PDATE 11-14至12-14；TITLE_ABS；取回全部返回记录，题名初筛，非全文筛查"
+  },
+  {
+    "route": "C3",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29+AND+%28donor+OR+generation+OR+release+OR+detection+OR+flux+OR+sensor%29+AND+%28%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29+OR+physiological+OR+serum+OR+plasma%29%29+AND+FIRST_PDATE%3A%5B2026-11-14+TO+2026-12-14%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (donor OR generation OR release OR detection OR flux OR sensor) AND ((cancer OR tumor OR tumour OR neoplasm OR oncology) OR physiological OR serum OR plasma)) AND FIRST_PDATE:[2026-11-14 TO 2026-12-14]",
+    "time": "2026-12-14T01:03:10.828795+00:00",
+    "count": 30,
+    "status": "success",
+    "included": 2,
+    "scope": "FIRST_PDATE 11-14至12-14；TITLE_ABS；取回全部返回记录，题名初筛，非全文筛查"
+  },
+  {
+    "source": "cr-10_1021_acs_inorgchem_6c04675.json",
+    "url": "https://api.crossref.org/works/10.1021/acs.inorgchem.6c04675",
+    "query": "https://api.crossref.org/works/10.1021/acs.inorgchem.6c04675",
+    "time": "2026-12-14T01:05:42.580192+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "cr-10_1016_j_niox_2026_12_002.json",
+    "url": "https://api.crossref.org/works/10.1016/j.niox.2026.12.002",
+    "query": "https://api.crossref.org/works/10.1016/j.niox.2026.12.002",
+    "time": "2026-12-14T01:05:42.578182+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "oa-10_1038_s41467_026_80084_9.json",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-80084-9",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-80084-9",
+    "time": "2026-12-14T01:05:45.298118+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "oa-cites-10_1038_s41467_026_80084_9.json",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7249688902%2Cfrom_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-14&per-page=100",
+    "query": {
+      "filter": "cites:W7249688902,from_publication_date:2026-12-07,to_publication_date:2026-12-14",
+      "per-page": 100
+    },
+    "time": "2026-12-14T01:05:47.893822+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "oa-author-10_1038_s41467_026_80084_9.json",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5079273603%2Cfrom_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-14&per-page=100",
+    "query": {
+      "filter": "author.id:A5079273603,from_publication_date:2026-12-07,to_publication_date:2026-12-14",
+      "per-page": 100
+    },
+    "time": "2026-12-14T01:05:52.213206+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "oa-10_1021_acsnano_6c10870.json",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1021/acsnano.6c10870",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1021/acsnano.6c10870",
+    "time": "2026-12-14T01:05:58.591182+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "oa-cites-10_1021_acsnano_6c10870.json",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7250243217%2Cfrom_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-14&per-page=100",
+    "query": {
+      "filter": "cites:W7250243217,from_publication_date:2026-12-07,to_publication_date:2026-12-14",
+      "per-page": 100
+    },
+    "time": "2026-12-14T01:06:04.492435+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "oa-author-10_1021_acsnano_6c10870.json",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5021213624%2Cfrom_publication_date%3A2026-12-07%2Cto_publication_date%3A2026-12-14&per-page=100",
+    "query": {
+      "filter": "author.id:A5021213624,from_publication_date:2026-12-07,to_publication_date:2026-12-14",
+      "per-page": 100
+    },
+    "time": "2026-12-14T01:06:08.077556+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "arxiv.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3Amicroswimmer+OR+all%3Amicromotor+OR+all%3A%22active+colloid%22%29+AND+submittedDate%3A%5B202612070000+TO+202612140100%5D&max_results=100",
+    "query": {
+      "search_query": "(all:microswimmer OR all:micromotor OR all:\"active colloid\") AND submittedDate:[202612070000 TO 202612140100]",
+      "max_results": 100
+    },
+    "time": "2026-12-14T01:06:14.212385+00:00",
+    "status": 200,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "chemrxiv.html",
+    "url": "https://chemrxiv.org/engage/chemrxiv/search-dashboard?searchText=nitric%20oxide",
+    "query": "https://chemrxiv.org/engage/chemrxiv/search-dashboard?searchText=nitric%20oxide",
+    "time": "2026-12-14T01:06:29.308453+00:00",
+    "status": 403,
+    "count": "单项/响应见原始文件",
+    "included": "见主选/近邻",
+    "scope": "不是逐刊穷尽检索"
+  },
+  {
+    "source": "Europe PMC近邻",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "query": "10.1016/j.niox.2018.03.003",
+    "time": "2026-12-14T01:06:53.705613+00:00",
+    "status": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "count": "未知",
+    "included": 0
+  },
+  {
+    "source": "Europe PMC近邻",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "query": "10.1038/s41565-023-01577-y",
+    "time": "2026-12-14T01:06:53.705613+00:00",
+    "status": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "count": "未知",
+    "included": 0
+  },
+  {
+    "source": "Europe PMC近邻",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "query": "10.1016/j.niox.2009.07.002",
+    "time": "2026-12-14T01:06:53.702805+00:00",
+    "status": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "count": "未知",
+    "included": 0
+  },
+  {
+    "source": "Europe PMC近邻",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "query": "10.1021/acs.inorgchem.9b02338",
+    "time": "2026-12-14T01:06:53.704276+00:00",
+    "status": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "count": "未知",
+    "included": 0
+  },
+  {
+    "source": "Europe PMC近邻",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "query": "10.1038/s41467-024-54293-z",
+    "time": "2026-12-14T01:06:53.707147+00:00",
+    "status": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=15)",
+    "count": "未知",
+    "included": 0
+  },
+  {
+    "source": "Crossref元数据与参考回溯",
+    "url": "https://api.crossref.org/works/10.1002/anie.8344680",
+    "query": "DOI 10.1002/anie.8344680；读取reference列表",
+    "time": "2026-12-14T01:04:27.363561+00:00",
+    "status": 200,
+    "count": 1,
+    "included": "主选5项；其余候补/日期核验",
+    "scope": "在线日期与参考列表；未提供精确日时不补造"
+  },
+  {
+    "source": "Crossref元数据与参考回溯",
+    "url": "https://api.crossref.org/works/10.1016/j.niox.2026.12.002",
+    "query": "DOI 10.1016/j.niox.2026.12.002；读取reference列表",
+    "time": "2026-12-14T01:05:45.209913+00:00",
+    "status": 200,
+    "count": 1,
+    "included": "主选5项；其余候补/日期核验",
+    "scope": "在线日期与参考列表；未提供精确日时不补造"
+  },
+  {
+    "source": "Crossref元数据与参考回溯",
+    "url": "https://api.crossref.org/works/10.1017/jfm.2026.12310",
+    "query": "DOI 10.1017/jfm.2026.12310；读取reference列表",
+    "time": "2026-12-14T01:04:27.377373+00:00",
+    "status": 200,
+    "count": 1,
+    "included": "主选5项；其余候补/日期核验",
+    "scope": "在线日期与参考列表；未提供精确日时不补造"
+  },
+  {
+    "source": "Crossref元数据与参考回溯",
+    "url": "https://api.crossref.org/works/10.1021/acsnano.6c10870",
+    "query": "DOI 10.1021/acsnano.6c10870；读取reference列表",
+    "time": "2026-12-14T01:04:27.285309+00:00",
+    "status": 200,
+    "count": 1,
+    "included": "主选5项；其余候补/日期核验",
+    "scope": "在线日期与参考列表；未提供精确日时不补造"
+  },
+  {
+    "source": "Crossref元数据与参考回溯",
+    "url": "https://api.crossref.org/works/10.1021/acs.inorgchem.6c04675",
+    "query": "DOI 10.1021/acs.inorgchem.6c04675；读取reference列表",
+    "time": "2026-12-14T01:05:45.076334+00:00",
+    "status": 200,
+    "count": 1,
+    "included": "主选5项；其余候补/日期核验",
+    "scope": "在线日期与参考列表；未提供精确日时不补造"
+  },
+  {
+    "source": "Crossref元数据与参考回溯",
+    "url": "https://api.crossref.org/works/10.1038/s41467-026-80084-9",
+    "query": "DOI 10.1038/s41467-026-80084-9；读取reference列表",
+    "time": "2026-12-14T01:04:27.163862+00:00",
+    "status": 200,
+    "count": 1,
+    "included": "主选5项；其余候补/日期核验",
+    "scope": "在线日期与参考列表；未提供精确日时不补造"
+  },
+  {
+    "source": "Crossref元数据与参考回溯",
+    "url": "https://api.crossref.org/works/10.1103/qjmt-jmc4",
+    "query": "DOI 10.1103/qjmt-jmc4；读取reference列表",
+    "time": "2026-12-14T01:04:27.305951+00:00",
+    "status": 200,
+    "count": 1,
+    "included": "主选5项；其余候补/日期核验",
+    "scope": "在线日期与参考列表；未提供精确日时不补造"
+  },
+  {
+    "source": "Web检索/原刊",
+    "url": "https://www.nature.com/articles/s41467-026-80084-9",
+    "query": "nanomotor December 2026 cancer；nitric oxide cancer 2026 December；microswimmer propulsion December 2026 hydrodynamics；具体题名/DOI与近邻检索",
+    "time": "2026-12-14 09:02–09:10 +08:00",
+    "status": "搜索成功；Nature原刊重试成功；ACS/APS打开失败；Cambridge原刊摘要成功",
+    "count": "搜索引擎不提供可靠精确总数",
+    "included": "Nature增量1；JFM补充1；其余见候选决定",
+    "scope": "新闻只发现；不据新闻发布日期定首发"
+  },
+  {
+    "source": "Nature全文及SI",
+    "url": "https://www.nature.com/articles/s41467-026-80084-9_reference.pdf",
+    "query": "接受稿16页全文；SI补图6/17/18/20图注与测量限制",
+    "time": "2026-12-14 09:07–09:10 +08:00",
+    "status": "PDF全文成功下载/提取并渲染首张核对；SI通过web读取部分图注",
+    "count": 1,
+    "included": 1,
+    "scope": "未全面核SI图像、视频及源数据；原始PDF在本地证据包，不转载到网站"
+  }
+]
