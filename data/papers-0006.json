@@ -1,0 +1,273 @@
+[
+  {
+    "doi": "10.1002/smll.77183",
+    "zh": "环境反馈下奔跑—翻滚粒子的旋转活晶体",
+    "date": "2026-12-16",
+    "status": "正式版本更新",
+    "priority": true,
+    "date_basis": "Wiley 首发日与 Crossref 一致。同题 arXiv:2604.16163v1 于 04-17 提交，未经同行评审。正式版增加共同作者 Nuno A. M. Araújo，按题名与核心机制合并，未逐段做版本差分。",
+    "source": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77183?af=R",
+    "preprint": "https://arxiv.org/abs/2604.16163v1",
+    "access": "原刊正文与图注，补充文件未审阅",
+    "version": "正式发表（关联预印本）",
+    "corresponding": "Giorgio Volpe",
+    "institution": "伦敦大学学院、里斯本大学物理系及理论与计算物理中心",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "模型自推进／环境力矩",
+    "no_role": "无 NO",
+    "therapy": "无治疗",
+    "innovation": "机制与理论。动态布朗障碍改变周边粒子的取向，以时间滞后和反馈维持整体旋转。模型无需单粒子内禀手性，也无需预设静态圆形容器。",
+    "problem": "解释无手性活性粒子在拥挤环境中何时形成可持续旋转的团簇。中等障碍覆盖率有利于凝聚，长持续时间的轨迹提供旋转条件。支持模型内因果的证据包括无障碍及环境力矩归零对照。",
+    "results": "Fig. 2：粒子半径 0.7 μm，298 K，活性覆盖率 1.5%。无障碍或力矩为零时平均团簇约 5 个粒子或更少。力矩强度 3 kBT 时，平均最大团簇约 65 粒子；α=1 与 α=2 的峰值障碍覆盖率分别约 17.5% 与 12.5%。图 2a 和 2b 分别为 60 和 20 次独立模拟，阴影为标准误。成团与持续旋转是不同读出。",
+    "limits": "正文给出模型和参数扫掠。分析判断：模型力矩是显式规则，真实流体里的水动力、碰撞取向和台面微漂移可能产生相似旋转。模拟的覆盖率峰值不能直接作芯片设计常数。",
+    "experiment": "同尺寸主动粒子在同一覆盖率下比较移动与固定障碍，逐批反转台面方向并加入静止示踪点；联合读出晶体尺寸、角速度符号寿命及边缘取向滞后。",
+    "inherit": "继承光驱动活晶体的集体自组织问题，将关注点移至弱手性条件下的动态障碍与旋转维持。",
+    "neighbors": [
+      {
+        "doi": "10.1126/science.1230020",
+        "title": "Living crystals of light-activated colloidal surfers（2013）",
+        "system": "光激活胶体的实验活晶体",
+        "result": "照明控制自推进和动态聚集；关光后晶体解体",
+        "evidence": "原始摘要与图示线索。该体系不测本作环境力矩或 Lévy 参数，无可比角速率。"
+      }
+    ],
+    "id": "R06-01",
+    "title": "Spinning Living Crystals of Run‐and‐Tumble Particles with Environmental Feedback",
+    "journal": "Small",
+    "url": "https://doi.org/10.1002/smll.77183",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-01",
+    "note": "解释无手性活性粒子在拥挤环境中何时形成可持续旋转的团簇。中等障碍覆盖率有利于凝聚，长持续时间的轨迹提供旋转条件。支持模型内因果的证据包括无障碍及环境力矩归零对照。",
+    "authors": "Maks Pečnik Bambič, Nuno A. M. Araújo, Giorgio Volpe"
+  },
+  {
+    "doi": "10.34133/bmef.0351",
+    "zh": "双模态抗血管生成的生物杂化磁趋细菌微机器人",
+    "date": "2026-12-14",
+    "status": "日期边界首次纳入",
+    "priority": true,
+    "date_basis": "BME Frontiers 原刊和 Crossref 标 12-14，未给出可核时分，与上次截止当天重叠。",
+    "source": "https://spj.science.org/doi/10.34133/bmef.0351",
+    "access": "原刊正文、方法和图注，补充材料及视频未逐项审阅",
+    "version": "正式发表",
+    "corresponding": "Haitao Chen、Xiaoxiao Chen、Yuanyuan Zhao",
+    "institution": "中国科学院电工研究所等，完整单位见原刊作者栏",
+    "tags": [
+      "马达肿瘤治疗"
+    ],
+    "drive": "细菌鞭毛／磁引导",
+    "no_role": "无 NO",
+    "therapy": "抗 VEGF／磁热／光热",
+    "innovation": "材料与治疗组合。AMB-1 提供游动与磁响应，金纳米棒用于连接抗 VEGF 抗体并参与光热。与既有 AMB-1 单一磁热或光热平台相比，新增药理抑制血管生成与双外场热损伤的组合。",
+    "problem": "在全身给药后聚集到靶区，将血管生成抑制与已成血管破坏结合。磁场下体外轨迹和体内富集证据成立到不同层级：前者测运动，后者以 T2 MRI、铁染色和 ICP-MS 读出，后者还可由磁捕获或标记铁解释。",
+    "results": "Fig. 3：体外约 21 μm/s，105 个 3A；10 G 定向场和 10 G、10 Hz 旋转场用于轨迹控制。Fig. 4：HUVEC 残余活性在磁热、光热、双场分别 53.4%、34.6%、7.3%（n=4，体外）。Fig. 5：富集读出 n=3。Fig. 6–7：皮下 4T1、雄性 BALB/c 裸鼠，各组 n=4，尾静脉给药。联合治疗时瘤区温度约 54 °C，双场单用约 45 °C；作者报告第 14 天抑制率 100%。",
+    "limits": "作者指出 3A 单用未抑制体内肿瘤，可能与抗体表面负载量有关。分析判断：体内组间温度不同，无法从抑瘤率拆出鞭毛游动的独立贡献，且裸鼠的巨噬细胞与细胞因子变化不能证明完整适应性免疫。14 天体重和组织学只覆盖短期。",
+    "experiment": "先在灌流模型比较能游动和失去运动但保持活性、磁矩、表面载荷的对照，同场同流量测活菌空间分布。将分布和热剂量匹配后再比较内皮效应，核对磁捕获与鞭毛各自贡献。",
+    "inherit": "复用 AMB-1 磁响应平台，新增抗 VEGF 与双外场组合。场强、载荷和模型均不同，不能从终点抑瘤率比较推进效率。",
+    "neighbors": [
+      {
+        "doi": "10.1039/d2bm01029a",
+        "title": "Magnetotactic bacteria AMB-1 with active deep tumor penetrability for magnetic hyperthermia of hypoxic tumors（2022）",
+        "system": "同菌株，MRI 引导磁热，重点为肿瘤缺氧区",
+        "result": "报道深部迁移与磁热抑瘤",
+        "evidence": "原始摘要及本作参考文献，未提取可比热剂量。"
+      },
+      {
+        "doi": "10.1038/nnano.2016.137",
+        "title": "Magneto-aerotactic bacteria deliver drug-containing nanoliposomes to tumour hypoxic regions（2016）",
+        "system": "MC-1 与载药脂质体，HCT116 异种移植瘤周给药",
+        "result": "磁引导后最多 55% 进入缺氧区，约 70 个脂质体/菌",
+        "evidence": "原始摘要；菌株、给药与本作不同。"
+      }
+    ],
+    "id": "R06-02",
+    "title": "Biohybrid Magnetotactic Bacteria Microrobots for Dual-Modality Anti-Angiogenic Cancer Therapy",
+    "journal": "BME Frontiers",
+    "url": "https://doi.org/10.34133/bmef.0351",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-02",
+    "note": "在全身给药后聚集到靶区，将血管生成抑制与已成血管破坏结合。磁场下体外轨迹和体内富集证据成立到不同层级：前者测运动，后者以 T2 MRI、铁染色和 ICP-MS 读出，后者还可由磁捕获或标记铁解释。",
+    "authors": "Changyou Chen, Xiaoxiao Chen, Haitao Chen, Haoyu Zhao, Pingping Wang, Malka N. Halgamuge, Chuanfang Chen, Yuanyuan Zhao, Weidong Pan"
+  },
+  {
+    "doi": "10.1039/d6tb02459a",
+    "zh": "磁热推进的纳米马达用于肿瘤深层递送",
+    "date": "2026-12-14",
+    "status": "日期边界首次纳入",
+    "priority": false,
+    "date_basis": "PubMed 原始电子日与 Europe PMC 同为 12-14，Crossref 仅有 2027 年且无精确日，RSC 原刊受限。以标明日期类型的 PubMed 数据暂列边界，待原刊独立复核。",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43185893/",
+    "access": "原始摘要与 Crossref 元数据，原刊正文和补充材料未取得",
+    "version": "期刊电子记录（原刊待核）",
+    "corresponding": "摘要单位列 Hanqing Qian、Xiaolian Sun 电邮，通讯标注未独立确认",
+    "institution": "中国药科大学、南京医科大学附属江宁医院",
+    "tags": [
+      "马达肿瘤治疗",
+      "基础研究"
+    ],
+    "drive": "交变磁场／作者归因自热泳",
+    "no_role": "无 NO",
+    "therapy": "磁热／DOX 化疗",
+    "innovation": "驱动与多功能结合。以交变磁场加热 Fe₃O₄ Janus 结构，将热泳、药物释放和 Fenton 反应集中在同一外场触发。",
+    "problem": "摘要称可提高生理介质中的运动、肿瘤渗透及摄取。对照细节不可得，无法分离运动与同一外场引发的温升、释放或组织通透变化。",
+    "results": "摘要给出 Fe₃O₄–介孔 SiO₂–DOX 结构和推进归因。尺寸、速度、有效扩散、场强/频率、释药、给药、动物分组和效应量未由摘要核定。",
+    "limits": "分析判断：区域磁热会使流体对流，黏度也随温度变化；两者再叠加体内热损伤，使总体治疗终点无法鉴别单粒子热泳。原刊日期与对照仍需核实。",
+    "experiment": "在封闭薄层中用惰性示踪做流速校正，比较吸热相同的对称／Janus 颗粒；给定相同的溶液温度和释药量，再比较基质内迁移。",
+    "inherit": "沿用非对称加热产生热泳的策略，将近红外加热换为 AMF 磁热。摘要不足以比较在同等吸收能量下的驱动效率。",
+    "neighbors": [
+      {
+        "doi": "10.1002/smll.202306208",
+        "title": "Light-Driven Biomimetic Nanomotors for Enhanced Photothermal Therapy（2023 在线）",
+        "system": "近红外自热泳，带 4T1 同源膜包覆的 Janus 金颗粒",
+        "result": "原摘要关联肿瘤归巢、摄取与深部光热疗效",
+        "evidence": "原刊及 PubMed 摘要；缺少与本作匹配的温度史、场输入和载药条件。"
+      }
+    ],
+    "id": "R06-03",
+    "title": "Magneto-thermally propelled nanomotors for active deep tumor delivery",
+    "journal": "Journal of Materials Chemistry B",
+    "url": "https://doi.org/10.1039/d6tb02459a",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-03",
+    "note": "摘要称可提高生理介质中的运动、肿瘤渗透及摄取。对照细节不可得，无法分离运动与同一外场引发的温升、释放或组织通透变化。",
+    "authors": "Hongxiang Huang, Xiaojing Wu, Cong Wang, Hanqing Qian, Xiaolian Sun"
+  },
+  {
+    "doi": "10.1016/j.mtbio.2026.103914",
+    "zh": "ROS 响应自降解纳米马达递送 NO 至糖尿病伤口深层",
+    "date": "2026-12-04",
+    "status": "30 天回查补充",
+    "priority": true,
+    "date_basis": "PMC 全文作者栏和 PubMed 原始电子日期均为 12-04。Europe PMC 的另一 PMC 索引项列 12-01，早于全文记载的 12-03 接受日，以原始日期为准。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S2590006426011592",
+    "access": "原刊正文及图注，未全面审阅补充材料",
+    "version": "正式发表",
+    "corresponding": "Zhoujiang Chen、Jinming Zhang、Liang Zou",
+    "institution": "成都大学及附属医院、成都中医药大学",
+    "tags": [
+      "NO化学/生物学",
+      "基础研究"
+    ],
+    "drive": "ROS 响应降解／增强扩散",
+    "no_role": "NO 递送（非肿瘤）",
+    "therapy": "伤口修复与血管再生",
+    "innovation": "材料结构与 NO 递送。氧化响应基质负责反应和运动，S-亚硝化细胞外基质保留近细胞释放载荷。技术迁移限于解耦载体运输与供体释放，伤口促血管生成须与肿瘤情境分开。",
+    "problem": "降低载荷在组织表面的截留，延后 NO 释放。无 ECM-SNO 的 NM 也显示 H₂O₂ 依赖的扩散增强；现有证据支持 ROS 响应与运动关联，未定位主要推进力，也不要求 NO 作为推进来源。",
+    "results": "Fig. 1I：Griess 累计读数在 PBS 24 h 约 0.30 nmol、H₂O₂ 24 h 约 0.66 nmol；1 mM H₂O₂ 预处理后加 5 mM GSH，5/9 h 约 0.96/1.34 nmol。Fig. 1K–L：NM/ECM-SNO 在 0/1/5 mM H₂O₂ 下有效扩散系数 6.69/11.6/16.5 μm²/s。Fig. 3：24 h 染料标记基质相对游离载荷穿透深度 9.5 倍（n=3，p<0.001）。Fig. 4：第 14 天伤口残余面积 1.6±1.0%。",
+    "limits": "作者指出组织深层可利用 GSH 未定量。分析判断：Griess 量到的是累积亚硝酸盐相关信号，不能换算游离 NO 峰值；标记跟踪的是载荷，不能直接说明完整马达在组织中自推进。降解导致粒径变化也可能改变有效扩散。",
+    "experiment": "同步测同一批颗粒的水动力粒径、惰性示踪和单粒子轨迹。用不同颜色追踪壳与载荷，以 NO 电极或化学发光正交校准释放，在仿基质中验证运输与释放能否时序分离。",
+    "inherit": "与肿瘤 NO 纳米凝胶共享反应驱动、深层递送的框架；本作将促运动的氧化响应与近细胞 NO 载荷分离。",
+    "neighbors": [
+      {
+        "doi": "10.1016/j.jconrel.2024.06.021",
+        "title": "Nanogel-based nitric oxide-driven nanomotor for deep tissue penetration and enhanced tumor therapy（2024）",
+        "system": "肿瘤微环境驱动 NO 生成，Ce6 载荷，2D/3D 与体内模型",
+        "result": "原文摘要报道摄取和肿瘤渗透增强",
+        "evidence": "原始摘要加本作引文 17；Ce6 荧光亦不能代替局部绝对 NO 通量。"
+      }
+    ],
+    "id": "R06-04",
+    "title": "ROS-responsive self-sacrificing nanomotors enable deep-tissue nitric oxide delivery for diabetic wound healing",
+    "journal": "Materials Today Bio",
+    "url": "https://doi.org/10.1016/j.mtbio.2026.103914",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-04",
+    "note": "降低载荷在组织表面的截留，延后 NO 释放。无 ECM-SNO 的 NM 也显示 H₂O₂ 依赖的扩散增强；现有证据支持 ROS 响应与运动关联，未定位主要推进力，也不要求 NO 作为推进来源。",
+    "authors": "Zhoujiang Chen, Ji Wang, Jinming Zhang, Runlan Li, Xiaoyue Zeng, Zilin Zhu, Huan Wang, Wei Li, Hanmei Li, Liang Zou, Ya Liu"
+  },
+  {
+    "doi": "10.1016/j.jcis.2026.142222",
+    "zh": "层状双氢氧化物以微波增强 ROS／NO 协同化学动力治疗",
+    "date": "2026-12-16",
+    "status": "本周增量",
+    "priority": true,
+    "date_basis": "Europe PMC 的 MED 日期。Crossref 卷期为 2027 年 5 月，未给提前在线日。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0021979726023994",
+    "access": "原始摘要和 Crossref 元数据，原刊正文及补充材料未取得",
+    "version": "正式发表",
+    "corresponding": "摘要作者单位列有 Qiong Wu、Xianwei Meng 电邮，通讯标注未查到",
+    "institution": "中国科学院理化技术研究所、中国科学院大学、首都医科大学附属北京世纪坛医院",
+    "tags": [
+      "NO肿瘤治疗",
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO 联合治疗（非马达）",
+    "therapy": "微波／化学动力",
+    "innovation": "治疗组合。以 LDH、角蛋白衍生 NO 供体 KSNO 和其他载荷共同调节氧化还原，借微波进一步放大反应。可迁移问题是如何分离温升、NO 暴露和缺氧下的反应通量。",
+    "problem": "提高化学动力疗法在高 GSH 与短寿命自由基条件下的作用。摘要支持联合平台在 4T1 模型的效应，NO 单独贡献、RNS 路径以及 IDO/TPP 的贡献仍待全文对照确认。",
+    "results": "摘要报告微波后细胞内 ROS、NO 释放和 GSH 耗竭的读出分别增加至约 1.2、1.7、1.3 倍，4T1 活性从 66% 降至 50%。4T1 荷瘤鼠中联合组报告抑瘤率 91.4%。摘要未给 NO 校准、绝对浓度、剂量、鼠数、观察期或该比例的计算参照。",
+    "limits": "分析判断：摘要的 NO 倍数无法确认为直接绝对测量。以相同热史、ROS 背景和药载量核实供体增量后，才能判断疗效收益是否依赖 NO；ONOO⁻ 中间体需要独立证据。",
+    "experiment": "做有／无 KSNO 与微波／等温非微波组合，匹配颗粒、剂量与温度时间曲线，同时量化 NO、ROS 和存活率。先核对供体去除是否改变其他组分释放。",
+    "inherit": "延续含 NO 供体的氧化治疗增敏路线。与原论文引文中的辐照平台相比，本期用微波温升增强化学动力过程，能量沉积与剂量尺度不同。",
+    "neighbors": [
+      {
+        "doi": "10.1002/advs.202413518",
+        "title": "Nitric Oxide-Releasing Nanoscale Metal-Organic Layer Overcomes Hypoxia and Reactive Oxygen Species Diffusion Barriers to Enhance Cancer Radiotherapy（2025 卷期）",
+        "system": "SNAP/含 Hf 的纳米金属有机层、放疗",
+        "result": "报道持续 NO 释放与缺氧缓解，结合辐射增强作用",
+        "evidence": "原刊摘要及本作引文。无统一游离 NO 通量或治疗终点，不能定量排名。"
+      }
+    ],
+    "id": "R06-05",
+    "title": "Multifunctional layered double hydroxide for microwave-enhanced chemodynamic therapy via glutathione depletion and reactive oxygen species/nitric oxide amplification",
+    "journal": "Journal of Colloid and Interface Science",
+    "url": "https://doi.org/10.1016/j.jcis.2026.142222",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-05",
+    "note": "提高化学动力疗法在高 GSH 与短寿命自由基条件下的作用。摘要支持联合平台在 4T1 模型的效应，NO 单独贡献、RNS 路径以及 IDO/TPP 的贡献仍待全文对照确认。",
+    "authors": "Changsong Tian, Qiong Wu, Zengzhen Chen, Longfei Tan, Changhui Fu, Xiangling Ren, Jiqing Zhang, Xianwei Meng"
+  },
+  {
+    "doi": "10.1016/j.redox.2026.104519",
+    "zh": "NOSIP–ARG1 轴介导放射后巨噬细胞代谢重编程",
+    "date": "2026-12-11",
+    "status": "30 天回查补充",
+    "priority": false,
+    "date_basis": "Europe PMC 的 MED 日期。Crossref 卷期为 2027 年 2 月，无提前在线日。",
+    "source": "https://www.sciencedirect.com/science/article/pii/S2213231726005185",
+    "access": "原始摘要与 Crossref 元数据，正文和补充材料未取得",
+    "version": "正式发表",
+    "corresponding": "摘要作者单位列有 Kunyu Yang、Chao Wan、Yan Hu 电邮，通讯标注未查到",
+    "institution": "华中科技大学同济医学院附属协和医院肿瘤中心等",
+    "tags": [
+      "NO肿瘤治疗",
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO 相邻：内源合成／放疗免疫",
+    "therapy": "放疗／PD-L1 阻断／机制",
+    "innovation": "免疫代谢机制。摘要支持从放射激活 NF-κB、上调 NOSIP 到 ARG1 降解的分子链，并提出精氨酸代谢转向 NO 的解释。",
+    "problem": "解释放疗如何影响非肿瘤细胞的精氨酸竞争。摘要报告吞噬和肿瘤细胞 DNA 损伤增强，PD-L1 上调构成反馈；患者相关性不能单独支持治疗归因。",
+    "results": "摘要定位 ARG1 的 K75 位点与 K48 型泛素链，报告高 NOSIP⁺/ARG1⁺ 巨噬细胞比例与肺腺癌患者 CD8⁺ 浸润和生存相关。放疗剂量、NO 读出与单位、样本数和效应量未由摘要核定。",
+    "limits": "分析判断：链条中精氨酸通量和局部 NO 暴露需独立校验；不能由内源空间生成推定外源供体剂量，也不能推广到 ARG2 缺失的肿瘤细胞。",
+    "experiment": "在同一肿瘤共培养中分别扰动巨噬细胞 NOSIP 和肿瘤细胞 NOS2，追踪来源特异的 NO 或标记精氨酸通量，并分开读出吞噬与迁移。",
+    "inherit": "把旧作的放射—iNOS⁺巨噬细胞表型具体化为 NOSIP 对 ARG1 的调控，同时提供与历期 ARG2/NOS2 促转移研究并读的细胞类型维度。",
+    "neighbors": [
+      {
+        "doi": "10.1016/j.ccr.2013.09.014",
+        "title": "Low-dose irradiation programs macrophage differentiation to an iNOS⁺/M1 phenotype that orchestrates effective T cell immunotherapy（2013）",
+        "system": "低剂量局部放疗、巨噬细胞及 T 细胞免疫",
+        "result": "报告 iNOS⁺ 巨噬细胞变化和效应 T 细胞进入",
+        "evidence": "原始摘要及本作引文；未评估 NOSIP–ARG1 位点。"
+      },
+      {
+        "doi": "10.1016/j.celrep.2026.118403",
+        "title": "Loss of arginase 2 promotes lung metastasis in immunocompetent hosts via a nitric oxide synthase 2-dependent Th17 response（2026）",
+        "system": "肿瘤细胞 ARG2 缺失、免疫完整模型",
+        "result": "NOS2 与 Th17 相关的肺转移增加",
+        "evidence": "第0004期原始摘要；不同酶亚型、细胞来源与终点。"
+      }
+    ],
+    "id": "R06-06",
+    "title": "The NOSIP-ARG1 axis mediates radiation-induced metabolic reprogramming in macrophages to enhance anti-tumor immunity",
+    "journal": "Redox Biology",
+    "url": "https://doi.org/10.1016/j.redox.2026.104519",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-06",
+    "note": "解释放疗如何影响非肿瘤细胞的精氨酸竞争。摘要报告吞噬和肿瘤细胞 DNA 损伤增强，PD-L1 上调构成反馈；患者相关性不能单独支持治疗归因。",
+    "authors": "Jiacheng Wang, Weidong Zhong, Zheng Yang, Lingyi Kong, Wenwen Wei, Xiao Yang, Zhiyun Liao, Yue Deng, Yijun Wang, Zhiyuan Zhou, Minqi Zhou, Wenqian Yuan, Yajie Sun, Kunyu Yang, Chao Wan, Yan Hu"
+  }
+]

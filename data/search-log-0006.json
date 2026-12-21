@@ -1,0 +1,500 @@
+[
+  {
+    "route": "A",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28propulsion+OR+self-diffusiophoresis+OR+self-electrophoresis+OR+hydrodynamics+OR+%22Brownian+motion%22+OR+chemotaxis+OR+confinement+OR+%22complex+fluid%22+OR+%22collective+behavior%22+OR+%22active+matter%22+OR+navigation%29%29+AND+FIRST_PDATE%3A%5B2026-11-21+TO+2026-12-21%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (propulsion OR self-diffusiophoresis OR self-electrophoresis OR hydrodynamics OR \"Brownian motion\" OR chemotaxis OR confinement OR \"complex fluid\" OR \"collective behavior\" OR \"active matter\" OR navigation)) AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+    "time": "2026-12-21T01:03:10.562829+00:00",
+    "count": 9,
+    "status": "success",
+    "included": 0,
+    "scope": "近 30 天首次发表索引；日期随后核对。全量返回，完成题名初筛。"
+  },
+  {
+    "route": "B",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29+AND+FIRST_PDATE%3A%5B2026-11-21+TO+2026-12-21%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (cancer OR tumor OR tumour OR neoplasm OR oncology)) AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+    "time": "2026-12-21T01:03:10.564866+00:00",
+    "count": 4,
+    "status": "success",
+    "included": 2,
+    "scope": "近 30 天首次发表索引；日期随后核对。全量返回，完成题名初筛。"
+  },
+  {
+    "route": "C1",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28micromotor+OR+nanomotor+OR+microswimmer+OR+microrobot+OR+nanorobot+OR+nanobot+OR+%22micro-+and+nanomotor%22+OR+%22active+colloid%22+OR+%22self-propelled+particle%22+OR+%22Janus+particle%22+OR+%22biohybrid+microrobot%22%29+AND+%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29%29+AND+FIRST_PDATE%3A%5B2026-11-21+TO+2026-12-21%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite)) AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+    "time": "2026-12-21T01:03:10.565820+00:00",
+    "count": 1,
+    "status": "success",
+    "included": 1,
+    "scope": "近 30 天首次发表索引；日期随后核对。全量返回，完成题名初筛。"
+  },
+  {
+    "route": "C2",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29+AND+%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29%29+AND+FIRST_PDATE%3A%5B2026-11-21+TO+2026-12-21%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (cancer OR tumor OR tumour OR neoplasm OR oncology)) AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+    "time": "2026-12-21T01:03:10.567807+00:00",
+    "count": 67,
+    "status": "success",
+    "included": 2,
+    "scope": "近 30 天首次发表索引；日期随后核对。全量返回，完成题名初筛。"
+  },
+  {
+    "route": "C3",
+    "source": "Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28%22nitric+oxide%22+OR+%22S-nitrosothiol%22+OR+RSNO+OR+GSNO+OR+%22S-nitroso-N-acetylpenicillamine%22+OR+diazeniumdiolate+OR+NONOate+OR+%22L-arginine%22+OR+%22nitric+oxide+synthase%22+OR+iNOS+OR+NOS2+OR+peroxynitrite%29+AND+%28donor+OR+generation+OR+release+OR+detection+OR+flux+OR+sensor%29+AND+%28%28cancer+OR+tumor+OR+tumour+OR+neoplasm+OR+oncology%29+OR+physiological+OR+serum+OR+plasma%29%29+AND+FIRST_PDATE%3A%5B2026-11-21+TO+2026-12-21%5D&format=json&resultType=core&pageSize=1000",
+    "query": "TITLE_ABS:((\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (donor OR generation OR release OR detection OR flux OR sensor) AND ((cancer OR tumor OR tumour OR neoplasm OR oncology) OR physiological OR serum OR plasma)) AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+    "time": "2026-12-21T01:03:10.568817+00:00",
+    "count": 32,
+    "status": "success",
+    "included": 2,
+    "scope": "近 30 天首次发表索引；日期随后核对。全量返回，完成题名初筛。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_1002_smll_77183.json",
+    "url": "https://api.crossref.org/works/10.1002/smll.77183",
+    "query": "https://api.crossref.org/works/10.1002/smll.77183",
+    "time": "2026-12-21T09:05:06.799479+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 1,
+    "scope": "DOI、出版日期、原始参考文献；返回参考条目 77 条。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_34133_bmef_0351.json",
+    "url": "https://api.crossref.org/works/10.34133/bmef.0351",
+    "query": "https://api.crossref.org/works/10.34133/bmef.0351",
+    "time": "2026-12-21T09:05:06.800496+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 1,
+    "scope": "DOI、出版日期、原始参考文献；返回参考条目 53 条。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_1039_d6tb02459a.json",
+    "url": "https://api.crossref.org/works/10.1039/d6tb02459a",
+    "query": "https://api.crossref.org/works/10.1039/d6tb02459a",
+    "time": "2026-12-21T09:05:06.802304+08:00",
+    "status": 429,
+    "count": "未知",
+    "included": 0,
+    "scope": "访问受限。版本用 arXiv 摘要页，生物医学采用 MED/PMC 与具名原刊替代。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_1016_j_jcis_2026_142222.json",
+    "url": "https://api.crossref.org/works/10.1016/j.jcis.2026.142222",
+    "query": "https://api.crossref.org/works/10.1016/j.jcis.2026.142222",
+    "time": "2026-12-21T09:05:06.803317+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 1,
+    "scope": "DOI、出版日期、原始参考文献；返回参考条目 46 条。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_1016_j_redox_2026_104519.json",
+    "url": "https://api.crossref.org/works/10.1016/j.redox.2026.104519",
+    "query": "https://api.crossref.org/works/10.1016/j.redox.2026.104519",
+    "time": "2026-12-21T09:05:06.806315+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 1,
+    "scope": "DOI、出版日期、原始参考文献；返回参考条目 76 条。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_1016_j_mtbio_2026_103914.json",
+    "url": "https://api.crossref.org/works/10.1016/j.mtbio.2026.103914",
+    "query": "https://api.crossref.org/works/10.1016/j.mtbio.2026.103914",
+    "time": "2026-12-21T09:05:06.808315+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 1,
+    "scope": "DOI、出版日期、原始参考文献；返回参考条目 36 条。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_1002_anie_8344680.json",
+    "url": "https://api.crossref.org/works/10.1002/anie.8344680",
+    "query": "https://api.crossref.org/works/10.1002/anie.8344680",
+    "time": "2026-12-21T09:05:06.809316+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 0,
+    "scope": "DOI、出版日期、原始参考文献；返回参考条目 56 条。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_1016_j_bioadv_2026_215083.json",
+    "url": "https://api.crossref.org/works/10.1016/j.bioadv.2026.215083",
+    "query": "https://api.crossref.org/works/10.1016/j.bioadv.2026.215083",
+    "time": "2026-12-21T09:05:06.812328+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 0,
+    "scope": "DOI、出版日期、原始参考文献；返回参考条目 56 条。"
+  },
+  {
+    "source": "Crossref DOI与参考文献",
+    "name": "cr-10_1002_advs_77848.json",
+    "url": "https://api.crossref.org/works/10.1002/advs.77848",
+    "query": "https://api.crossref.org/works/10.1002/advs.77848",
+    "time": "2026-12-21T09:05:09.838659+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 0,
+    "scope": "DOI、出版日期、原始参考文献；返回参考条目 49 条。"
+  },
+  {
+    "source": "arXiv API",
+    "name": "turn.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3Amicroswimmer+OR+all%3Amicromotor+OR+all%3A%22active+colloid%22+OR+all%3A%22run-and-tumble%22+OR+all%3A%22living+crystal%22%29+AND+submittedDate%3A%5B202612140000+TO+202612210100%5D&max_results=100",
+    "query": {
+      "search_query": "(all:microswimmer OR all:micromotor OR all:\"active colloid\" OR all:\"run-and-tumble\" OR all:\"living crystal\") AND submittedDate:[202612140000 TO 202612210100]",
+      "max_results": 100
+    },
+    "time": "2026-12-21T09:05:09.857954+08:00",
+    "status": 429,
+    "count": "未知",
+    "included": 0,
+    "scope": "访问受限。版本用 arXiv 摘要页，生物医学采用 MED/PMC 与具名原刊替代。"
+  },
+  {
+    "source": "ChemRxiv",
+    "name": "chemrxiv.html",
+    "url": "https://chemrxiv.org/engage/chemrxiv/search-dashboard?searchText=nitric+oxide",
+    "query": {
+      "searchText": "nitric oxide"
+    },
+    "time": "2026-12-21T09:05:09.878944+08:00",
+    "status": 403,
+    "count": "未知",
+    "included": 0,
+    "scope": "访问受限。版本用 arXiv 摘要页，生物医学采用 MED/PMC 与具名原刊替代。"
+  },
+  {
+    "source": "Europe PMC 开放全文",
+    "name": "pmc-mtb.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13864980/fullTextXML",
+    "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13864980/fullTextXML",
+    "time": "2026-12-21T09:05:09.885506+08:00",
+    "status": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=19)",
+    "count": "未知",
+    "included": 0,
+    "scope": "访问受限。版本用 arXiv 摘要页，生物医学采用 MED/PMC 与具名原刊替代。"
+  },
+  {
+    "source": "Europe PMC 扩展C1",
+    "name": "motor-expanded.json",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%28%28nanomotor%2A+OR+micromotor%2A+OR+microrobot%2A+OR+nanorobot%2A+OR+microswimmer%2A+OR+%22self-propelled%22+OR+%22micro%2Fnanomotor%22%29+AND+%28%22nitric+oxide%22+OR+%22S-nitrosated%22+OR+%22S-nitrosothiol%22+OR+BNN6%29%29+AND+FIRST_PDATE%3A%5B2026-11-21+TO+2026-12-21%5D&resultType=core&format=json&pageSize=1000",
+    "query": {
+      "query": "TITLE_ABS:((nanomotor* OR micromotor* OR microrobot* OR nanorobot* OR microswimmer* OR \"self-propelled\" OR \"micro/nanomotor\") AND (\"nitric oxide\" OR \"S-nitrosated\" OR \"S-nitrosothiol\" OR BNN6)) AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+      "resultType": "core",
+      "format": "json",
+      "pageSize": 1000
+    },
+    "time": "2026-12-21T09:05:09.913750+08:00",
+    "status": 200,
+    "count": 2,
+    "included": 1,
+    "scope": "两条索引为同篇伤口工作，合并为一，见日期更正。"
+  },
+  {
+    "source": "PubMed MeSH",
+    "name": "pubmed.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22Nitric+Oxide%22%5BMeSH+Terms%5D+OR+%22nitric+oxide%22%5BTitle%2FAbstract%5D%29+AND+%28%22Neoplasms%22%5BMeSH+Terms%5D+OR+tumor%5BTitle%2FAbstract%5D%29+AND+2026%2F12%2F14%3A2026%2F12%2F21%5Bepdat%5D&retmode=json&retmax=100",
+    "query": {
+      "db": "pubmed",
+      "term": "(\"Nitric Oxide\"[MeSH Terms] OR \"nitric oxide\"[Title/Abstract]) AND (\"Neoplasms\"[MeSH Terms] OR tumor[Title/Abstract]) AND 2026/12/14:2026/12/21[epdat]",
+      "retmode": "json",
+      "retmax": 100
+    },
+    "time": "2026-12-21T09:05:10.277298+08:00",
+    "status": 200,
+    "count": 3,
+    "included": 1,
+    "scope": "电子日期与 MeSH/自由词结合；三条中仅 LDH 高相关。"
+  },
+  {
+    "source": "arXiv 版本核验",
+    "name": "arxiv-version.xml",
+    "url": "https://export.arxiv.org/api/query?id_list=2604.16163",
+    "query": {
+      "id_list": "2604.16163"
+    },
+    "time": "2026-12-21T09:05:10.426142+08:00",
+    "status": 429,
+    "count": "未知",
+    "included": 0,
+    "scope": "访问受限。版本用 arXiv 摘要页，生物医学采用 MED/PMC 与具名原刊替代。"
+  },
+  {
+    "source": "OpenAlex 种子定位",
+    "name": "oa-10_1002_smll_77183.json",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1002/smll.77183",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1002/smll.77183",
+    "time": "2026-12-21T09:05:10.912360+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 0,
+    "scope": "种子元数据定位，用于查后引和作者；纳入统计以各发现路线为准。"
+  },
+  {
+    "source": "OpenAlex 种子定位",
+    "name": "oa-10_34133_bmef_0351.json",
+    "url": "https://api.openalex.org/works/https://doi.org/10.34133/bmef.0351",
+    "query": "https://api.openalex.org/works/https://doi.org/10.34133/bmef.0351",
+    "time": "2026-12-21T09:05:12.418028+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 0,
+    "scope": "种子元数据定位，用于查后引和作者；纳入统计以各发现路线为准。"
+  },
+  {
+    "source": "OpenAlex 种子定位",
+    "name": "oa-10_1016_j_jcis_2026_142222.json",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.jcis.2026.142222",
+    "query": "https://api.openalex.org/works/https://doi.org/10.1016/j.jcis.2026.142222",
+    "time": "2026-12-21T09:05:12.719908+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 0,
+    "scope": "种子元数据定位，用于查后引和作者；纳入统计以各发现路线为准。"
+  },
+  {
+    "source": "OpenAlex 后引",
+    "name": "cites-10_1002_smll_77183.json",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7154967611%2Cfrom_publication_date%3A2026-12-14%2Cto_publication_date%3A2026-12-21&per-page=100",
+    "query": {
+      "filter": "cites:W7154967611,from_publication_date:2026-12-14,to_publication_date:2026-12-21",
+      "per-page": 100
+    },
+    "time": "2026-12-21T09:05:31.789532+08:00",
+    "status": 200,
+    "count": 0,
+    "included": 0,
+    "scope": "三种子窗口各 0；索引更新延迟可能漏收。"
+  },
+  {
+    "source": "OpenAlex 作者线索",
+    "name": "author-10_1002_smll_77183.json",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5018646835%2Cfrom_publication_date%3A2026-12-14%2Cto_publication_date%3A2026-12-21&per-page=100",
+    "query": {
+      "filter": "author.id:A5018646835,from_publication_date:2026-12-14,to_publication_date:2026-12-21",
+      "per-page": 100
+    },
+    "time": "2026-12-21T09:05:31.790562+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 0,
+    "scope": "首选元数据标记的通讯作者，否则末位作者；仅作者标识线索。除种子外一篇冷冻消融疫苗，未发现可纳入的新研究。"
+  },
+  {
+    "source": "OpenAlex 后引",
+    "name": "cites-10_34133_bmef_0351.json",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7239824874%2Cfrom_publication_date%3A2026-12-14%2Cto_publication_date%3A2026-12-21&per-page=100",
+    "query": {
+      "filter": "cites:W7239824874,from_publication_date:2026-12-14,to_publication_date:2026-12-21",
+      "per-page": 100
+    },
+    "time": "2026-12-21T09:05:31.793561+08:00",
+    "status": 200,
+    "count": 0,
+    "included": 0,
+    "scope": "三种子窗口各 0；索引更新延迟可能漏收。"
+  },
+  {
+    "source": "OpenAlex 作者线索",
+    "name": "author-10_34133_bmef_0351.json",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5164388922%2Cfrom_publication_date%3A2026-12-14%2Cto_publication_date%3A2026-12-21&per-page=100",
+    "query": {
+      "filter": "author.id:A5164388922,from_publication_date:2026-12-14,to_publication_date:2026-12-21",
+      "per-page": 100
+    },
+    "time": "2026-12-21T09:05:31.798883+08:00",
+    "status": 200,
+    "count": 0,
+    "included": 0,
+    "scope": "首选元数据标记的通讯作者，否则末位作者；仅作者标识线索。除种子外一篇冷冻消融疫苗，未发现可纳入的新研究。"
+  },
+  {
+    "source": "OpenAlex 后引",
+    "name": "cites-10_1016_j_jcis_2026_142222.json",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7252613366%2Cfrom_publication_date%3A2026-12-14%2Cto_publication_date%3A2026-12-21&per-page=100",
+    "query": {
+      "filter": "cites:W7252613366,from_publication_date:2026-12-14,to_publication_date:2026-12-21",
+      "per-page": 100
+    },
+    "time": "2026-12-21T09:05:31.799882+08:00",
+    "status": 200,
+    "count": 0,
+    "included": 0,
+    "scope": "三种子窗口各 0；索引更新延迟可能漏收。"
+  },
+  {
+    "source": "OpenAlex 作者线索",
+    "name": "author-10_1016_j_jcis_2026_142222.json",
+    "url": "https://api.openalex.org/works?filter=author.id%3AA5169355818%2Cfrom_publication_date%3A2026-12-14%2Cto_publication_date%3A2026-12-21&per-page=100",
+    "query": {
+      "filter": "author.id:A5169355818,from_publication_date:2026-12-14,to_publication_date:2026-12-21",
+      "per-page": 100
+    },
+    "time": "2026-12-21T09:05:31.808159+08:00",
+    "status": 200,
+    "count": 2,
+    "included": 0,
+    "scope": "首选元数据标记的通讯作者，否则末位作者；仅作者标识线索。除种子外一篇冷冻消融疫苗，未发现可纳入的新研究。"
+  },
+  {
+    "name": "wound.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13864039/fullTextXML",
+    "time": "2026-12-21T09:06:54.706075+08:00",
+    "status": 500,
+    "bytes": 19606,
+    "source": "Europe PMC 伤口 JATS",
+    "query": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13864039/fullTextXML",
+    "count": "无有效内容",
+    "included": 0,
+    "scope": "核对日期、版本及原文获取。"
+  },
+  {
+    "name": "wound-pmc.html",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864039/",
+    "time": "2026-12-21T09:06:54.707068+08:00",
+    "status": 200,
+    "bytes": 223373,
+    "source": "PMC 伤口全文",
+    "query": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864039/",
+    "count": 1,
+    "included": 1,
+    "scope": "核对日期、版本及原文获取。"
+  },
+  {
+    "name": "pubmed-details.xml",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43211449,43193662,43190314,43181245,43182561,43185893&retmode=xml",
+    "time": "2026-12-21T09:06:54.708565+08:00",
+    "status": 200,
+    "bytes": 105980,
+    "source": "PubMed 原始 XML",
+    "query": "efetch IDs 43211449,43193662,43190314,43181245,43182561,43185893",
+    "count": 6,
+    "included": 4,
+    "scope": "核对日期、版本及原文获取。"
+  },
+  {
+    "name": "wound-publisher.html",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2590006426011592",
+    "time": "2026-12-21T09:06:54.710591+08:00",
+    "status": 403,
+    "bytes": 832980,
+    "source": "ScienceDirect 原刊直连",
+    "query": "https://www.sciencedirect.com/science/article/pii/S2590006426011592",
+    "count": "无有效内容",
+    "included": 0,
+    "scope": "核对日期、版本及原文获取。"
+  },
+  {
+    "name": "rsc.html",
+    "url": "https://pubs.rsc.org/en/content/articlelanding/2026/tb/d6tb02459a",
+    "time": "2026-12-21T09:06:54.711612+08:00",
+    "status": 403,
+    "bytes": 5219,
+    "source": "RSC 原刊",
+    "query": "https://pubs.rsc.org/en/content/articlelanding/2026/tb/d6tb02459a",
+    "count": "无有效内容",
+    "included": 0,
+    "scope": "核对日期、版本及原文获取。"
+  },
+  {
+    "name": "arxiv-browser.html",
+    "url": "https://arxiv.org/abs/2604.16163",
+    "time": "2026-12-21T09:06:54.713607+08:00",
+    "status": 200,
+    "bytes": 41671,
+    "source": "arXiv 版本页",
+    "query": "arXiv:2604.16163",
+    "count": 1,
+    "included": 1,
+    "scope": "核对日期、版本及原文获取。"
+  },
+  {
+    "source": "Crossref RSC 重试",
+    "url": "https://api.crossref.org/works/10.1039/d6tb02459a",
+    "query": "DOI 10.1039/d6tb02459a",
+    "time": "2026-12-21T09:06:02.508490+08:00",
+    "status": 200,
+    "count": 1,
+    "included": 1,
+    "scope": "电子年仅显示 2027，PubMed ArticleDate 为 2026-12-14，正文待原刊复核。"
+  },
+  {
+    "source": "Web 综合发现",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.77183?af=R",
+    "query": [
+      "\"December 2026\" nanomotor microrobot tumor cancer propulsion published Dec 15 16 17 18 19 2026",
+      "\"December 2026\" \"nitric oxide\" cancer therapy nanomotor nitric oxide donor photodynamic December 15 16 17 18 2026",
+      "microswimmer active colloid propulsion confinement \"December 2026\" December 15 16 17 18 2026 published",
+      "\"December 2026\" \"nitric oxide\" \"cancer\" nitrosylation NOS2 published December 17 18 nanotherapy"
+    ],
+    "time": "2026-12-21 09:02–09:04 +08（按执行时段）",
+    "status": "成功",
+    "count": "无可靠总命中数",
+    "included": 1,
+    "scope": "补回正式版活晶体，物理数据库覆盖有限。医药搜索结果另与 DOI 和电子日期核对。"
+  },
+  {
+    "source": "Web 窗口扩展与版本检查",
+    "url": "https://arxiv.org/abs/2604.16163",
+    "query": [
+      "after:2026-12-14 before:2026-12-22 nitric oxide NO release cancer nitric oxide donor tumor nanomedicine December 2026 journal",
+      "\"2026\" \"December\" \"nitric oxide\" tumor therapy site:pubmed.ncbi.nlm.nih.gov December 15 16 17 18 19 2026 cancer",
+      "\"Spinning Living Crystals of Run-and-Tumble Particles with Environmental Feedback\" preprint arxiv authors",
+      "after:2026-12-14 before:2026-12-22 nanomotor microrobot glioblastoma cancer nanorobot chemotherapy December 2026 research"
+    ],
+    "time": "2026-12-21 09:03–09:05 +08（按执行时段）",
+    "status": "成功",
+    "count": "无可靠总命中数",
+    "included": "1 项版本关联，已计",
+    "scope": "活晶体关联 04-17 arXiv v1；硅藻胶质瘤原刊只有卷期，候补。"
+  },
+  {
+    "source": "Web 具名期刊 DOI 与全文核验",
+    "url": "https://spj.science.org/doi/10.34133/bmef.0351",
+    "query": [
+      "\"Magneto-thermally propelled nanomotors for active deep tumor delivery\" Huang RSC first published",
+      "\"Biohybrid Magnetotactic Bacteria Microrobots\" 0351 cancer Wen Date full text",
+      "\"Multifunctional layered double hydroxide for microwave-enhanced chemodynamic therapy\" Tian",
+      "\"The NOSIP-ARG1 axis\" Wang Redox radiation 104519 PMC"
+    ],
+    "time": "2026-12-21 09:04–09:08 +08（按执行时段）",
+    "status": "BME Frontiers 成功；RSC 与两 Elsevier 定点正文受限",
+    "count": "无可靠总命中数",
+    "included": "具名核验 4 项，已计",
+    "scope": "BME Frontiers Fig. 3–7 和方法；原刊受限项改用 PubMed 原始摘要、日期和 Crossref。"
+  },
+  {
+    "source": "Web 近邻文献与图表查证",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38866242/",
+    "query": [
+      "\"living crystals of light-activated colloidal surfers\" DOI Palacci",
+      "van Hest nitric oxide nanogel nanomotor tumor endogenous nitric oxide \"nanogel\" propulsion tumor DOI",
+      "magneto-aerotactic bacteria deliver drug-containing nanoliposomes tumour hypoxic regions 2016 doi; NIR self thermophoresis tumor Tu chemodynamic nanomotor DOI",
+      "Tu near-infrared responsive nanomotor self thermophoresis chemodynamic photothermal therapy tumor Tu nanomotors DOI penetration",
+      "\"Low-dose irradiation programs macrophage differentiation\" Klug pubmed 10.1016 j.ccr 2013",
+      "\"Magnetotactic bacteria AMB-1 with active deep tumor penetrability\" d2bm01029a primary RSC"
+    ],
+    "time": "2026-12-21 09:06–09:13 +08（按执行时段）",
+    "status": "成功",
+    "count": "无可靠总命中数",
+    "included": "仅用于最近邻与证据核验",
+    "scope": "原始摘要、原刊与本作参考交叉核对。Wiley、BME Frontiers 与伤口正文成功，未逐项审查补充数据。"
+  }
+]

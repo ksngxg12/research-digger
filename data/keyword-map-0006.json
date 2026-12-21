@@ -1,0 +1,80 @@
+{
+  "created_at": "2026-12-21T01:03:10.555848+00:00",
+  "increment_start": "2026-12-14T09:11:28.939836+08:00",
+  "backfill_start": "2026-11-21",
+  "end_date": "2026-12-21",
+  "routes": {
+    "A": {
+      "question": "运动因果与环境",
+      "query": "(micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (propulsion OR self-diffusiophoresis OR self-electrophoresis OR hydrodynamics OR \"Brownian motion\" OR chemotaxis OR confinement OR \"complex fluid\" OR \"collective behavior\" OR \"active matter\" OR navigation)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    },
+    "B": {
+      "question": "肿瘤运动独立收益",
+      "query": "(micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (cancer OR tumor OR tumour OR neoplasm OR oncology)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    },
+    "C1": {
+      "question": "NO推进/递送，不限肿瘤",
+      "query": "(micromotor OR nanomotor OR microswimmer OR microrobot OR nanorobot OR nanobot OR \"micro- and nanomotor\" OR \"active colloid\" OR \"self-propelled particle\" OR \"Janus particle\" OR \"biohybrid microrobot\") AND (\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    },
+    "C2": {
+      "question": "NO肿瘤剂量与机制，不限马达",
+      "query": "(\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (cancer OR tumor OR tumour OR neoplasm OR oncology)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    },
+    "C3": {
+      "question": "供体、生成、释放和检测",
+      "query": "(\"nitric oxide\" OR \"S-nitrosothiol\" OR RSNO OR GSNO OR \"S-nitroso-N-acetylpenicillamine\" OR diazeniumdiolate OR NONOate OR \"L-arginine\" OR \"nitric oxide synthase\" OR iNOS OR NOS2 OR peroxynitrite) AND (donor OR generation OR release OR detection OR flux OR sensor) AND ((cancer OR tumor OR tumour OR neoplasm OR oncology) OR physiological OR serum OR plasma)",
+      "sources": [
+        "Europe PMC",
+        "Crossref出版/参考列表",
+        "OpenAlex后引/作者"
+      ]
+    }
+  },
+  "reason": "保持与历期可比的 TITLE_ABS 五路线和整日重叠。补充带通配符的 C1 与 S-nitrosated/BNN6，捕捉词形和供体名。active colloid 扩展至 run-and-tumble/living crystal，用原刊/预印本补回数据库物理覆盖。",
+  "route_F": {
+    "question": "相似体系、后引与作者去重",
+    "sources": [
+      "Crossref 原始引文",
+      "OpenAlex 后引与作者",
+      "PubMed/原刊近邻论文"
+    ]
+  },
+  "additional_queries": {
+    "turn.xml": {
+      "search_query": "(all:microswimmer OR all:micromotor OR all:\"active colloid\" OR all:\"run-and-tumble\" OR all:\"living crystal\") AND submittedDate:[202612140000 TO 202612210100]",
+      "max_results": 100
+    },
+    "motor-expanded.json": {
+      "query": "TITLE_ABS:((nanomotor* OR micromotor* OR microrobot* OR nanorobot* OR microswimmer* OR \"self-propelled\" OR \"micro/nanomotor\") AND (\"nitric oxide\" OR \"S-nitrosated\" OR \"S-nitrosothiol\" OR BNN6)) AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+      "resultType": "core",
+      "format": "json",
+      "pageSize": 1000
+    },
+    "pubmed.json": {
+      "db": "pubmed",
+      "term": "(\"Nitric Oxide\"[MeSH Terms] OR \"nitric oxide\"[Title/Abstract]) AND (\"Neoplasms\"[MeSH Terms] OR tumor[Title/Abstract]) AND 2026/12/14:2026/12/21[epdat]",
+      "retmode": "json",
+      "retmax": 100
+    }
+  }
+}

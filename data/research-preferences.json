@@ -6,16 +6,17 @@
     "NO驱动/递送/联合/相邻研究"
   ],
   "experimental_conditions": "用户未提供，不预设实验设备或生物安全条件",
-  "increment_start": "2026-12-07T09:07:08.171919+08:00",
-  "overlap": "12-07整日重叠，只有日期者不虚构时刻",
-  "backfill_start": "2026-11-14",
-  "search_cutoff": "2026-12-14T09:11:28.939836+08:00",
+  "increment_start": "2026-12-14T09:11:28.939836+08:00",
+  "overlap": "12-14整日重叠；无可靠发表时刻的条目单列",
+  "backfill_start": "2026-11-21",
+  "search_cutoff": "2026-12-21T09:15:40.8308987+08:00",
   "formal_history": [
     "0001",
     "0002",
     "0003",
     "0004",
-    "0005"
+    "0005",
+    "0006"
   ],
   "draft_history": "2026-11-09待修订，非正式报告",
   "repository": "https://github.com/ksngxg12/research-digger"

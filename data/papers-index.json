@@ -1064,5 +1064,147 @@
     "version": [
       "正式发表"
     ]
+  },
+  {
+    "id": "R06-01",
+    "title": "Spinning Living Crystals of Run‐and‐Tumble Particles with Environmental Feedback",
+    "zh": "环境反馈下奔跑—翻滚粒子的旋转活晶体",
+    "journal": "Small",
+    "date": "2026-12-16",
+    "doi": "10.1002/smll.77183",
+    "url": "https://doi.org/10.1002/smll.77183",
+    "authors": "Maks Pečnik Bambič, Nuno A. M. Araújo, Giorgio Volpe",
+    "tags": [
+      "基础研究"
+    ],
+    "drive": "模型自推进／环境力矩",
+    "no_role": "无 NO",
+    "therapy": "无治疗",
+    "status": "正式版本更新",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-01",
+    "note": "解释无手性活性粒子在拥挤环境中何时形成可持续旋转的团簇。中等障碍覆盖率有利于凝聚，长持续时间的轨迹提供旋转条件。支持模型内因果的证据包括无障碍及环境力矩归零对照。",
+    "version": [
+      "正式发表（关联预印本）"
+    ]
+  },
+  {
+    "id": "R06-02",
+    "title": "Biohybrid Magnetotactic Bacteria Microrobots for Dual-Modality Anti-Angiogenic Cancer Therapy",
+    "zh": "双模态抗血管生成的生物杂化磁趋细菌微机器人",
+    "journal": "BME Frontiers",
+    "date": "2026-12-14",
+    "doi": "10.34133/bmef.0351",
+    "url": "https://doi.org/10.34133/bmef.0351",
+    "authors": "Changyou Chen, Xiaoxiao Chen, Haitao Chen, Haoyu Zhao, Pingping Wang, Malka N. Halgamuge, Chuanfang Chen, Yuanyuan Zhao, Weidong Pan",
+    "tags": [
+      "马达肿瘤治疗"
+    ],
+    "drive": "细菌鞭毛／磁引导",
+    "no_role": "无 NO",
+    "therapy": "抗 VEGF／磁热／光热",
+    "status": "日期边界首次纳入",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-02",
+    "note": "在全身给药后聚集到靶区，将血管生成抑制与已成血管破坏结合。磁场下体外轨迹和体内富集证据成立到不同层级：前者测运动，后者以 T2 MRI、铁染色和 ICP-MS 读出，后者还可由磁捕获或标记铁解释。",
+    "version": [
+      "正式发表"
+    ]
+  },
+  {
+    "id": "R06-03",
+    "title": "Magneto-thermally propelled nanomotors for active deep tumor delivery",
+    "zh": "磁热推进的纳米马达用于肿瘤深层递送",
+    "journal": "Journal of Materials Chemistry B",
+    "date": "2026-12-14",
+    "doi": "10.1039/d6tb02459a",
+    "url": "https://doi.org/10.1039/d6tb02459a",
+    "authors": "Hongxiang Huang, Xiaojing Wu, Cong Wang, Hanqing Qian, Xiaolian Sun",
+    "tags": [
+      "马达肿瘤治疗",
+      "基础研究"
+    ],
+    "drive": "交变磁场／作者归因自热泳",
+    "no_role": "无 NO",
+    "therapy": "磁热／DOX 化疗",
+    "status": "日期边界首次纳入",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-03",
+    "note": "摘要称可提高生理介质中的运动、肿瘤渗透及摄取。对照细节不可得，无法分离运动与同一外场引发的温升、释放或组织通透变化。",
+    "version": [
+      "期刊电子记录（原刊待核）"
+    ]
+  },
+  {
+    "id": "R06-04",
+    "title": "ROS-responsive self-sacrificing nanomotors enable deep-tissue nitric oxide delivery for diabetic wound healing",
+    "zh": "ROS 响应自降解纳米马达递送 NO 至糖尿病伤口深层",
+    "journal": "Materials Today Bio",
+    "date": "2026-12-04",
+    "doi": "10.1016/j.mtbio.2026.103914",
+    "url": "https://doi.org/10.1016/j.mtbio.2026.103914",
+    "authors": "Zhoujiang Chen, Ji Wang, Jinming Zhang, Runlan Li, Xiaoyue Zeng, Zilin Zhu, Huan Wang, Wei Li, Hanmei Li, Liang Zou, Ya Liu",
+    "tags": [
+      "NO化学/生物学",
+      "基础研究"
+    ],
+    "drive": "ROS 响应降解／增强扩散",
+    "no_role": "NO 递送（非肿瘤）",
+    "therapy": "伤口修复与血管再生",
+    "status": "30 天回查补充",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-04",
+    "note": "降低载荷在组织表面的截留，延后 NO 释放。无 ECM-SNO 的 NM 也显示 H₂O₂ 依赖的扩散增强；现有证据支持 ROS 响应与运动关联，未定位主要推进力，也不要求 NO 作为推进来源。",
+    "version": [
+      "正式发表"
+    ]
+  },
+  {
+    "id": "R06-05",
+    "title": "Multifunctional layered double hydroxide for microwave-enhanced chemodynamic therapy via glutathione depletion and reactive oxygen species/nitric oxide amplification",
+    "zh": "层状双氢氧化物以微波增强 ROS／NO 协同化学动力治疗",
+    "journal": "Journal of Colloid and Interface Science",
+    "date": "2026-12-16",
+    "doi": "10.1016/j.jcis.2026.142222",
+    "url": "https://doi.org/10.1016/j.jcis.2026.142222",
+    "authors": "Changsong Tian, Qiong Wu, Zengzhen Chen, Longfei Tan, Changhui Fu, Xiangling Ren, Jiqing Zhang, Xianwei Meng",
+    "tags": [
+      "NO肿瘤治疗",
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO 联合治疗（非马达）",
+    "therapy": "微波／化学动力",
+    "status": "本周增量",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-05",
+    "note": "提高化学动力疗法在高 GSH 与短寿命自由基条件下的作用。摘要支持联合平台在 4T1 模型的效应，NO 单独贡献、RNS 路径以及 IDO/TPP 的贡献仍待全文对照确认。",
+    "version": [
+      "正式发表"
+    ]
+  },
+  {
+    "id": "R06-06",
+    "title": "The NOSIP-ARG1 axis mediates radiation-induced metabolic reprogramming in macrophages to enhance anti-tumor immunity",
+    "zh": "NOSIP–ARG1 轴介导放射后巨噬细胞代谢重编程",
+    "journal": "Redox Biology",
+    "date": "2026-12-11",
+    "doi": "10.1016/j.redox.2026.104519",
+    "url": "https://doi.org/10.1016/j.redox.2026.104519",
+    "authors": "Jiacheng Wang, Weidong Zhong, Zheng Yang, Lingyi Kong, Wenwen Wei, Xiao Yang, Zhiyun Liao, Yue Deng, Yijun Wang, Zhiyuan Zhou, Minqi Zhou, Wenqian Yuan, Yajie Sun, Kunyu Yang, Chao Wan, Yan Hu",
+    "tags": [
+      "NO肿瘤治疗",
+      "NO化学/生物学"
+    ],
+    "drive": "无马达",
+    "no_role": "NO 相邻：内源合成／放疗免疫",
+    "therapy": "放疗／PD-L1 阻断／机制",
+    "status": "30 天回查补充",
+    "report": "0006",
+    "report_url": "reports/2026-12-21.html#R06-06",
+    "note": "解释放疗如何影响非肿瘤细胞的精氨酸竞争。摘要报告吞噬和肿瘤细胞 DNA 损伤增强，PD-L1 上调构成反馈；患者相关性不能单独支持治疗归因。",
+    "version": [
+      "正式发表"
+    ]
   }
 ]
